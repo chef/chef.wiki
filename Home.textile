@@ -1,1 +1,1 @@
-"http://wiki.opscode.com/display/chef/Home":http://wiki.opscode.com/display/chef/Home
+Welcome to the chef wiki!

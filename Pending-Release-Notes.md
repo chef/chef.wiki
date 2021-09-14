@@ -1,5 +1,3 @@
-## What's New in 17.5
-
 ### Compliance Phase Improvements
 
 #### InSpec Profiles Within Cookbooks

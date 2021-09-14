@@ -62,7 +62,7 @@ You can now fetch recipes from Amazon's S3 storage when using Chef Solo. To have
 
 ### chef_client_scheduled_task
 
-The `chef_client_scheduled_task` resource now supports setting the scheduled task priority for executing the Chef Infra Client with a new `priority` property. Thanks for this improvement [@gholtiii](https://github.com/gholtiii)!
+The `chef_client_scheduled_task` resource now supports setting the scheduled task priority for execution the Chef Infra Client with a new `priority` property. You can also now set the scheduled task to run with the same splay value during each run using a new `use_consistent_splay` property. With this property set a random splay will still be used for the node, but it will be the same splay during subsequent runs. This ensures that Chef Infra Client always runs with a consistent time between runs (ie. always exactly 30 minutes). Thanks for these improvements [@gholtiii](https://github.com/gholtiii)!
 
 ### ulimit
 

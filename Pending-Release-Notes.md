@@ -6,7 +6,7 @@ Chef InSpec profiles, waivers, and inputs can now be shipped directly in cookboo
 
 #### Cookbook Compliance Directory
 
-Chef Cookbooks can now include InSpec content in a new `compliance` directory that includes `inputs`, `waivers`, and `profiles` directories
+A new `compliance` directory in cookbooks includes InSpec content in `inputs`, `waivers`, and `profiles` directories:
 
 ```
 my_cookbook/
@@ -22,7 +22,13 @@ my_cookbook/
 ├─ metadata.rb
 ```
 
-InSpec content placed in these new directories will be available for execution during the Chef Infra Client Compliance Phase, similar to how cookbooks ship recipes, but the recipes must be included to execute.
+InSpec content placed in these new directories will be available for execution during the Chef Infra Client Compliance Phase, similar to how recipes are shipped in cookbooks but must be executed with `include_recipe` for fine-grained control.
+
+#### Loading InSpec Content in Recipes
+
+#### Chef Infra Resources for InSpec
+
+If you prefer to define your InSpec content directly in cookbooks we're also including new [inspec_input](https://docs.chef.io/resources/inspec_input/) and [inspec_waiver](https://docs.chef.io/resources/inspec_waiver/) resources that allow you to define inputs and waivers dynamically in recipes.
 
 ### Chef Inspec 4.41.20
 

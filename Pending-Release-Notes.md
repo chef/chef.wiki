@@ -2,7 +2,27 @@
 
 ### InSpec Profiles Within Cookbooks
 
-Chef InSpec profiles, waivers, and inputs can now be shipped directly in cookbooks allow you to combine infrastructure and compliance concerns in a single artifact. Bringing infra and compliance together ensures security is always a consideration when making changes to systems and enables collaboration in DevSecOps through shared pipelines.
+Chef InSpec profiles, waivers, and inputs can now be shipped directly in cookbooks allowing you to combine infrastructure and compliance concerns in a single artifact. Bringing infra and compliance together ensures security is always a consideration when making changes to systems and enables collaboration in DevSecOps through shared pipelines. Combining Infra and compliance artifacts also allows for the safe and controlled promotion of compliance content from dev to production using Policyfiles.
+
+#### Cookbook Compliance Directory
+
+Chef Cookbooks can now include InSpec content in a new `compliance` directory that includes `inputs`, `waivers`, and `profiles` directories
+
+```
+my_cookbook/
+├─ compliance/
+│  ├─ inputs/
+│  │  ├─ my_inputs.yml
+│  ├─ profiles/
+│  │  ├─ my_profiles/
+│  │  │  ├─ controls/
+│  │  │  ├─ inspec.yml
+│  ├─ waivers/
+│  │  ├─ control_waiver.yml
+├─ metadata.rb
+```
+
+InSpec content placed in these new directories will be available for execution during the Chef Infra Client Compliance Phase, similar to how cookbooks ship recipes, but the recipes must be included to execute.
 
 ### Chef Inspec 4.41.20
 

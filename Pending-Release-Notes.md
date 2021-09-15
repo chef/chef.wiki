@@ -2,7 +2,7 @@
 
 ### InSpec Profiles Within Cookbooks
 
-Chef InSpec profiles, waivers, and inputs can now be shipped directly in cookbooks allowing you to combine infrastructure and compliance concerns in a single artifact. Bringing infra and compliance together ensures security is always a consideration when making changes to systems and enables collaboration in DevSecOps through shared pipelines. Combining Infra and compliance artifacts also allows for the safe and controlled promotion of compliance content from dev to production using Policyfiles.
+You can now ship Chef InSpec profiles, waivers, and inputs directly in cookbooks allowing you to combine infrastructure and compliance concerns in a single artifact. Bringing infra and compliance together ensures security is always considered when making systems changes and enables collaboration in DevSecOps through shared pipelines. Combining Infra and compliance artifacts also allows for the safe and controlled promotion of compliance content from development to production using Policyfiles.
 
 #### Cookbook Compliance Directory
 
@@ -28,7 +28,7 @@ InSpec content placed in these new directories will be available for execution d
 
 #### Chef Infra Resources for InSpec
 
-If you prefer to define your InSpec content directly in cookbooks we're also including new [inspec_input](https://docs.chef.io/resources/inspec_input/) and [inspec_waiver](https://docs.chef.io/resources/inspec_waiver/) resources that allow you to define inputs and waivers dynamically in recipes.
+If you prefer to define your InSpec content directly in cookbooks, we also include new [inspec_input](https://docs.chef.io/resources/inspec_input/) and [inspec_waiver](https://docs.chef.io/resources/inspec_waiver/) resources that allow you to define inputs and waivers dynamically in recipes.
 
 ### Chef Inspec 4.41.20
 
@@ -45,7 +45,7 @@ Chef InSpec has been updated from 4.41.2 to 4.41.20 with the following improveme
 
 ## Secrets Management Beta
 
-Our secrets management beta within Chef Infra Client has been updated to support HashiCorp Vault and Akeyless Vault secrets. These can fetched using the new `secrets` helper using either AWS IAM authentication or token based authentication.
+Our secrets management beta within Chef Infra Client has been updated to support HashiCorp Vault and Akeyless Vault secrets. These can be fetched using the new `secrets` helper using either AWS IAM authentication or token-based authentication.
 
 ### Fetching Secrets From HashiCorp Vault Using AWS IAM
 
@@ -82,13 +82,13 @@ secret(name: "/secret/data/my_secret",
 
 ## Fetching Chef Solo Recipes from AWS S3
 
-You can now fetch recipes from Amazon's S3 storage when using Chef Solo. To have Chef Solo fetch recipes from AWS S3 pass a S3 URL with the `--recipe-url` command line flag such as `s3://my-private-bucket/setup-0.1.0.tgz`. Thanks for this improvement [@tecracer-theinen](https://github.com/tecracer-theinen)!
+You can now fetch recipes from Amazon's S3 storage when using Chef Solo. To have Chef Solo fetch recipes from AWS S3, pass an S3 URL with the `--recipe-url` command line flag, such as `s3://my-private-bucket/setup-0.1.0.tgz`. Thanks for this improvement [@tecracer-theinen](https://github.com/tecracer-theinen)!
 
 ## Resource Updates
 
 ### chef_client_scheduled_task
 
-The `chef_client_scheduled_task` resource now supports setting the scheduled task priority for execution the Chef Infra Client with a new `priority` property. You can also now set the scheduled task to run with the same splay value during each run using a new `use_consistent_splay` property. With this property set a random splay will still be used for the node, but it will be the same splay during subsequent runs. This ensures that Chef Infra Client always runs with a consistent time between runs (ie. always exactly 30 minutes). Thanks for these improvements [@gholtiii](https://github.com/gholtiii)!
+The `chef_client_scheduled_task` resource now supports setting the scheduled task priority for the execution of the Chef Infra Client with a new `priority` property. You can also now set the scheduled task to run with the same splay value during each run using a new `use_consistent_splay` property. With this property set, a random splay will still be used for the node, but it will be the same splay during subsequent runs. This ensures that Chef Infra Client always runs with a consistent time between runs (i.e., always exactly 30 minutes). Thanks for these improvements [@gholtiii](https://github.com/gholtiii)!
 
 ### mount
 

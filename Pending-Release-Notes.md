@@ -94,6 +94,10 @@ The `chef_client_scheduled_task` resource now supports setting the scheduled tas
 
 The `mount` resource no longer strips trailing `/` values when the mount point is just `/`. Thanks for this fix [@jiokmiso](https://github.com/jiokmiso)!
 
+### registry_key
+
+The `registry_key` resource has been updated to allow lazily evaluating the data passed to the `values` property. Thanks for reporting this [@ sjethvani](https://github.com/sjethvani)!
+
 ### ulimit
 
 The `ulimit` resource now supports setting `sensitive true` to prevent logging ulimit data as it is written to disk.

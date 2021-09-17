@@ -6,6 +6,7 @@
 - Yaml recipes can now end in `.yaml` and `.yml`.
 - The data collector for sending data to Automate now respects attribute `allowlist` and `denylist` configurations.
 - An edge condition in the deprecations system could cause failures running Chef Infra Client.
+- Chef Vault has been updated to allow storing key data.
 
 ## Resource Updates
 
@@ -81,19 +82,10 @@ Chef Infra Client packages are now produced for Apple's macOS Monterey preview r
 
 The Chef Infra Server 11 era Policyfile Compatibility Mode has been deprecated. Users will need to upgrade to a newer release of Chef Infra Server 12+ that support Policyfiles natively. With Chef Infra Server upgraded `policy_document_native_api` can be removed from the `client.rb` config file or set to `true`.
 
+### Attribute Whitelists
+
+The attribute whitelist feature has been deprecated in favor of attribute allowlists. Users will need to update whitelist configs in their `client.rb` configuration file to be `allowlist` configurations.
+
 TODO
 
-chef-vault 4.1.0 -> 4.1.4
-
 inspec-core (4.38.9) -> inspec-core (4.41.20)
-
-Deprecations
-
-
-    class PolicyfileCompatMode < Base
-      target 35
-    end
-
-    class AttributeWhitelistConfiguration < Base
-      target 34
-    end

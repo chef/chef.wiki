@@ -8,7 +8,7 @@
 - An edge condition in the deprecations system could cause failures running Chef Infra Client.
 - Chef Vault has been updated to allow storing key data.
 
-## Chef InSpec
+## Chef InSpec 4.41.20
 
 Chef InSpec has been updated from 4.38.9 to 4.41.20 with the following improvements:
 

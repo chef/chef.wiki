@@ -33,17 +33,16 @@ The `windows_user_privilege` resource no longer fails with an error stating that
 
 OpenSSL has been updated from 1.0.2y to 1.0.2za on non-macOS systems to resolve [CVE-2021-3712](https://nvd.nist.gov/vuln/detail/CVE-2021-3712).
 
-#### OpenSSL 1.1.1l
+### OpenSSL 1.1.1l
 
 OpenSSL has been updated from 1.1.1k to 1.1.1l on macOS systems to resolve the following CVEs:
 
 - [CVE-2021-3711](https://nvd.nist.gov/vuln/detail/CVE-2021-3711)
 - [CVE-2021-3712](https://nvd.nist.gov/vuln/detail/CVE-2021-3712)
 
-#### libarchive 3.5.2
+### libarchive 3.5.2
 
 Updated the libarchive library that powers the `archive_file` resource from 3.5.1 to 3.5.2 to resolve security vulnerabilities in libarchive's handling of symbolic links.
-
 
 ## Package Improvements
 

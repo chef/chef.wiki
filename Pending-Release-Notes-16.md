@@ -61,7 +61,7 @@ The `ulimit` resource now supports setting `sensitive true` to prevent logging u
 
 ### windows_security_policy
 
-The `windows_security_policy` resource now supports setting `AuditPolicyChange` and `LockoutDuration`.
+The `windows_security_policy` resource has been refactored to improve reliability and now supports setting `AuditPolicyChange` and `LockoutDuration`.
 
 ### windows_uac
 

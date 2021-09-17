@@ -22,7 +22,8 @@ Updated the chef_client_config resource to properly format the `client.rb` confi
 
 ### homebrew_cask
 
-The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in their name. Thanks for this fix [@byplayer](https://github.com/byplayer)!
+The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in their name. Thanks for this fix [@byplayer](https://github.com/byplayer)! The resource also now passes the `homebrew_path` when creating or deleting taps. This change prevents failures when running homebrew in a non-standard location or on an M1 system. Thanks for this fix [@mattlqx](https://github.com/mattlqx)!
+
 
 ### mount
 

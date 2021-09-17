@@ -75,7 +75,11 @@ Updated the libarchive library that powers the `archive_file` resource from 3.5.
 
 Chef Infra Client packages are now produced for Apple's macOS Monterey preview release on Intel architecture in addition to M1 architecture.
 
+## Deprecations
 
+### Policyfile Compatibility Mode
+
+The Chef Infra Server 11 era Policyfile Compatibility Mode has been deprecated. Users will need to upgrade to a newer release of Chef Infra Server 12+ that support Policyfiles natively. With Chef Infra Server upgraded `policy_document_native_api` can be removed from the `client.rb` config file or set to `true`.
 
 TODO
 

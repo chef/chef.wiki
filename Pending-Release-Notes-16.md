@@ -28,6 +28,10 @@ The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in thei
 
 The `mount` resource no longer strips trailing `/` values when the mount point is just `/`. Thanks for this fix [@jiokmiso](https://github.com/jiokmiso)!
 
+#### powershell_package
+
+Updated the powershell_package resource to allow passing an array of install options via the `options` property. Thanks for reporting this issue [@kimbernator](https://github.com/kimbernator)
+
 ### systemd_unit
 
 The `systemd_unit` resource now generates valid unit files when passing a hash of data. Thanks for reporting this issue [@gregkare](https://github.com/gregkare)

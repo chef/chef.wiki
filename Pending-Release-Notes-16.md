@@ -28,7 +28,7 @@ The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in thei
 
 The `mount` resource no longer strips trailing `/` values when the mount point is just `/`. Thanks for this fix [@jiokmiso](https://github.com/jiokmiso)!
 
-#### powershell_package
+### powershell_package
 
 Updated the powershell_package resource to allow passing an array of install options via the `options` property. Thanks for reporting this issue [@kimbernator](https://github.com/kimbernator)
 

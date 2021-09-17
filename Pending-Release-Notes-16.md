@@ -40,7 +40,7 @@ The `systemd_unit` resource now generates valid unit files when passing a hash o
 
 The `ulimit` resource now supports setting `sensitive true` to prevent logging ulimit data as it is written to disk.
 
-#### windows_security_policy
+### windows_security_policy
 
 The `windows_security_policy` resource now supports setting `AuditPolicyChange` and `LockoutDuration`.
 

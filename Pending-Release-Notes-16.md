@@ -56,3 +56,16 @@ Chef Infra Client packages are now produced for Apple's macOS Monterey preview r
 TODO
 
 chef-vault 4.1.0 -> 4.1.4
+
+inspec-core (4.38.9) -> inspec-core (4.41.20)
+
+Deprecations
+
+
+    class PolicyfileCompatMode < Base
+      target 35
+    end
+
+    class AttributeWhitelistConfiguration < Base
+      target 34
+    end

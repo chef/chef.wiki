@@ -50,3 +50,9 @@ Updated the libarchive library that powers the `archive_file` resource from 3.5.
 ### Intel macOS Monterey Packages
 
 Chef Infra Client packages are now produced for Apple's macOS Monterey preview release on Intel architecture in addition to M1 architecture.
+
+
+
+TODO
+
+chef-vault 4.1.0 -> 4.1.4

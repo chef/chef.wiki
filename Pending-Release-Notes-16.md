@@ -16,11 +16,11 @@ The `archive_file` resource has been improved by upgrading the `libarchive` libr
   - Support for the deflate algorithm in symbolic link decompression with zip files.
   - Various bug fixes when working with CAB, ZIP, 7zip, and RAR files.
 
-#### chef_client_config
+### chef_client_config
 
 Updated the chef_client_config resource to properly format the `client.rb` config when the user sets the `ohai_optional_plugins` or `ohai_disabled_plugins` properties. Thanks for reporting this issue [@caneylan](https://github.com/caneylan). The resource can now also set the new `policy_persist_run_list` configuration with the `client.rb` file by setting the `policy_persist_run_list` property to `true`.
 
-#### homebrew_cask
+### homebrew_cask
 
 The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in their name. Thanks for this fix [@byplayer](https://github.com/byplayer)!
 
@@ -28,7 +28,7 @@ The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in thei
 
 The `mount` resource no longer strips trailing `/` values when the mount point is just `/`. Thanks for this fix [@jiokmiso](https://github.com/jiokmiso)!
 
-#### systemd_unit
+### systemd_unit
 
 The `systemd_unit` resource now generates valid unit files when passing a hash of data. Thanks for reporting this issue [@gregkare](https://github.com/gregkare)
 

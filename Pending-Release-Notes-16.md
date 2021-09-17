@@ -40,6 +40,10 @@ The `systemd_unit` resource now generates valid unit files when passing a hash o
 
 The `ulimit` resource now supports setting `sensitive true` to prevent logging ulimit data as it is written to disk.
 
+#### windows_security_policy
+
+The `windows_security_policy` resource now supports setting `AuditPolicyChange` and `LockoutDuration`.
+
 ### windows_uac
 
 The `windows_uac` resource now sets the proper registry key value when using the `consent_behavior_users` property. Thanks for reporting this [@ahembree](https://github.com/ahembree)!

@@ -45,8 +45,8 @@ OpenSSL has been updated from 1.1.1k to 1.1.1l on macOS systems to resolve the f
 Updated the libarchive library that powers the `archive_file` resource from 3.5.1 to 3.5.2 to resolve security vulnerabilities in libarchive's handling of symbolic links.
 
 
-### Package Improvements
+## Package Improvements
 
-#### Intel macOS Monterey Packages
+### Intel macOS Monterey Packages
 
 Chef Infra Client packages are now produced for Apple's macOS Monterey preview release on Intel architecture in addition to M1 architecture.

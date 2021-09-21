@@ -1,10 +1,10 @@
 ## Bug Fixes
 
 - Removed ERROR logs when retrying failed communication with the Chef Infra Server.
-- A number of Ruby failures on Windows have been resolved.
+- Several Ruby failures on Windows have been resolved.
 - The `cookbook_name` variable is now available in templates as expected.
-- Yaml recipes can now end in `.yaml` and `.yml`.
-- The data collector for sending data to Automate now respects attribute `allowlist` and `denylist` configurations.
+- YAML recipes can now end in `.yaml` and `.yml`.
+- The data collector for sending data to Chef Automate now respects attribute `allowlist` and `denylist` configurations.
 - An edge condition in the deprecations system could cause failures running Chef Infra Client.
 - Chef Vault has been updated to allow storing key data.
 
@@ -12,28 +12,28 @@
 
 Chef InSpec has been updated from 4.38.9 to 4.41.20 with the following improvements:
 
-- New Open Policy Agent resources `opa_cli` and `opa_api`
-- New `mongodb_session` resource
+- New Open Policy Agent resources `opa_cli` and `opa_api`.
+- New `mongodb_session` resource.
 - The `mssql_session` resource now allows named connections by no longer forcing a port.
 - The PostgreSQL resources (`postgres_session`, `postgres_conf`, `postgres_hba_conf`, and `postgres_ident_conf`) now work with Windows.
-- Fixed a bug where the year in an expiration date was misinterpreted in waiver files
+- Fixed a bug where the year in an expiration date was misinterpreted in waiver files.
 - Added support for Alibaba Cloud Linux 3 to the Chef InSpec `service` resource.
 - Replaced the WMI command-line (WMIC) utility in the Chef InSpec `security_identifier` resource with Common Information Model (CIM) cmdlets as the WMIC utility will be deprecated soon.
-- Fixed range based filtering in filter tables
+- Fixed range-based filtering in filter tables.
 - Fixed an issue in the Chef InSpec `apache_conf` resource when the ServerRoot is not specified in the Apache configuration file.
 - Fixed an error in the Chef InSpec `postgres_session` resource where the resource was unable to connect to a database.
 - Fixed an error in the Chef InSpec `apache_conf` resource where it would overwrite any Apache configurations from the main Apache configuration file with configurations from any included configuration files.
 - Fixed an error where the Chef InSpec `security_policy` resource returned a comma-separated string of local groups (rather than SIDs) instead of an array.
-- Updated the git fetcher to handle profiles that have a default git branch that is not `master`.
+- Updated the Git fetcher to handle profiles with a default Git branch that is not `master`.
 
 ## Resource Updates
 
 ### archive_file
 
-The `archive_file` resource has been improved by upgrading the `libarchive` library it uses, which includes the following improvements:
-  - Support for PWB and v7 binary CPIO formats.
-  - Support for the deflate algorithm in symbolic link decompression with zip files.
-  - Various bug fixes when working with CAB, ZIP, 7zip, and RAR files.
+We improved the `archive_file` resource has by upgrading the `libarchive` library it uses, which includes the following improvements:
+- Support for PWB and v7 binary CPIO formats.
+- Support for the deflate algorithm in symbolic link decompression with zip files.
+- Various bug fixes when working with CAB, ZIP, 7zip, and RAR files.
 
 ### chef_client_config
 
@@ -41,7 +41,7 @@ Updated the chef_client_config resource to properly format the `client.rb` confi
 
 ### homebrew_cask
 
-The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in their name. Thanks for this fix [@byplayer](https://github.com/byplayer)! The resource also now passes the `homebrew_path` when creating or deleting taps. This change prevents failures when running homebrew in a non-standard location or on an M1 system. Thanks for this fix [@mattlqx](https://github.com/mattlqx)!
+The `homebrew_cask` resource now supports Homebrew Casks with '-' or '@' in their name. Thanks for this fix [@byplayer](https://github.com/byplayer)! The resource also now passes the `homebrew_path` when creating or deleting taps. This change prevents failures when running Homebrew in a non-standard location or on an M1 system. Thanks for this fix [@mattlqx](https://github.com/mattlqx)!
 
 ### mount
 
@@ -96,14 +96,14 @@ Updated the libarchive library that powers the `archive_file` resource from 3.5.
 
 ### Intel macOS Monterey Packages
 
-Chef Infra Client packages are now produced for Apple's macOS Monterey preview release on Intel architecture in addition to M1 architecture.
+We now produce Chef Infra Client packages for Apple's macOS Monterey preview release on Intel architecture in addition to M1 architecture.
 
 ## Deprecations
 
 ### Policyfile Compatibility Mode
 
-The Chef Infra Server 11 era Policyfile Compatibility Mode has been deprecated. Users will need to upgrade to a newer release of Chef Infra Server 12+ that support Policyfiles natively. With Chef Infra Server upgraded `policy_document_native_api` can be removed from the `client.rb` config file or set to `true`.
+The Chef Infra Server 11 era Policyfile Compatibility Mode is now deprecated. Users should upgrade to a newer release of Chef Infra Server 12+ that supports Policyfiles natively. With Chef Infra Server upgraded, you can remove `policy_document_native_api` from the `client.rb` config file or set it to `true`.
 
 ### Attribute Whitelists
 
-The attribute whitelist feature has been deprecated in favor of attribute allowlists. Users will need to update whitelist configs in their `client.rb` configuration file to be `allowlist` configurations.
+We deprecated the attribute whitelist feature in favor of attribute allowlists. Users will need to update whitelist configurations in their `client.rb` configuration file to be `allowlist` configurations.

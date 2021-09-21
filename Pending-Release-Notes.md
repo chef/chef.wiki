@@ -96,7 +96,7 @@ The `mount` resource no longer strips trailing `/` values when the mount point i
 
 ### registry_key
 
-The `registry_key` resource has been updated to allow lazily evaluating the data passed to the `values` property. Thanks for reporting this [@ sjethvani](https://github.com/sjethvani)!
+The `registry_key` resource has been updated to allow lazily evaluating the data passed to the `values` property. Thanks for reporting this [@sjethvani](https://github.com/sjethvani)!
 
 ### ulimit
 

@@ -145,6 +145,10 @@ The `mount` resource no longer strips trailing `/` values when the mount point i
 
 The `registry_key` resource has been updated to allow lazily evaluating the data passed to the `values` property. Thanks for reporting this [@sjethvani](https://github.com/sjethvani)!
 
+### remote_file
+
+The `remote_file` resource has been updated with a new `http_options` option that accepts a Hash of Ruby Net/HTTP options such as `http_retry_count` and `http_retry_delay`.
+
 ### ulimit
 
 The `ulimit` resource now supports setting `sensitive true` to prevent logging ulimit data as it is written to disk.

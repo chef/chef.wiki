@@ -62,6 +62,11 @@ inspec_waiver 'Add waiver entry for control' do
     expiration '2022-01-01'
     action :add
 end
+
+# loading a waiver with content on disk
+inspec_waiver "my-waiver-name" do
+  source "/path/to/my/waiver.toml"
+end
 ```
 
 ### Chef Inspec 4.41.20

@@ -56,25 +56,25 @@ If you prefer to define your InSpec content directly in cookbooks, we also inclu
 ```ruby
 # defining a waiver directly in a recipe with dynamic values
 inspec_waiver 'Add waiver entry for control' do
-    control 'my_inspec_control_01'
-    run_test false
-    justification "The subject of this control is not managed by Chef Infra Client on the systems in policy group \#{node['policy_group']}"
-    expiration '2022-01-01'
-    action :add
+  control 'my_inspec_control_01'
+  run_test false
+  justification "The subject of this control is not managed by Chef Infra Client on the systems in policy group \#{node['policy_group']}"
+  expiration '2022-01-01'
+  action :add
 end
 
 # loading a waiver with content on disk
-inspec_waiver "my-waiver-name" do
-  source "/path/to/my/waiver.toml"
+inspec_waiver 'my-waiver-name' do
+  source '/path/to/my/waiver.toml'
 end
 
 # setting an input directly in a recipe
-inspec_input "setting my input" do
+inspec_input 'setting my input' do
   source( { ssh_custom_path: '/whatever2' })
 end
 
 # setting an input from content on disk
-inspec_input "/path/to/my/input.yml"
+inspec_input '/path/to/my/input.yml'
 ```
 
 ### Chef Inspec 4.41.20

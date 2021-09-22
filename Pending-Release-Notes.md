@@ -114,8 +114,8 @@ The `windows_user_privilege` resource no longer fails with an error stating that
 
 We are now producing packages for the following platforms / architectures:
 
-- Windows 11
-- Windows 2022
+- Windows 11 x64
+- Windows 2022 x64
 - Debian 11 arm64/amd64
 
 ## Security

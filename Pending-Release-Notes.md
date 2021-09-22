@@ -53,6 +53,17 @@ include_profile "my_cookbook::gce_node_profile" if gce?
 
 If you prefer to define your InSpec content directly in cookbooks, we also include new [inspec_input](https://docs.chef.io/resources/inspec_input/) and [inspec_waiver](https://docs.chef.io/resources/inspec_waiver/) resources that allow you to define inputs and waivers dynamically in recipes.
 
+```ruby
+# defining a waiver directly in a recipe with dynamic values
+inspec_waiver 'Add waiver entry for control' do
+    control 'my_inspec_control_01'
+    run_test false
+    justification "The subject of this control is not managed by Chef Infra Client on the systems in policy group \#{node['policy_group']}"
+    expiration '2022-01-01'
+    action :add
+end
+```
+
 ### Chef Inspec 4.41.20
 
 Chef InSpec has been updated from 4.41.2 to 4.41.20 with the following improvements and fixes for Compliance Phase:

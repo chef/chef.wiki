@@ -2,7 +2,7 @@
 
 ### InSpec Profiles Within Cookbooks
 
-You can now ship Chef InSpec profiles, waivers, and inputs directly in cookbooks allowing you to combine infrastructure and compliance concerns in a single artifact. Bringing infra and compliance together ensures security is always considered when making systems changes and enables collaboration in DevSecOps through shared pipelines. Combining Infra and compliance artifacts also allows for the safe and controlled promotion of compliance content from development to production using Policyfiles.
+You can now ship Chef InSpec profiles, waivers, and inputs directly in cookbooks allowing you to combine infrastructure and compliance concerns in a single artifact. Bringing infra and compliance together ensures security is always considered when making changes to your systems and enables collaboration in DevSecOps through shared pipelines. Combining infrastructure and compliance content in cookbook artifacts also allows for the safe and controlled promotion of compliance content from development to production using Policyfiles.
 
 #### Cookbook Compliance Directory
 
@@ -22,9 +22,32 @@ my_cookbook/
 ├─ metadata.rb
 ```
 
-InSpec content placed in these new directories will be available for execution during the Chef Infra Client Compliance Phase, similar to how recipes are shipped in cookbooks but must be executed with `include_recipe` for fine-grained control.
+InSpec content placed in these new directories will be available for execution during the Chef Infra Client Compliance Phase, similar to how recipes are shipped in cookbooks but must be executed with `include_recipe`. This gives you fine grained control of when and how InSpec content runs using Chef Langauge helpers.
 
 #### Loading InSpec Content in Recipes
+
+InSpec content is loaded from Chef Infra recipes using new include helpers in the Chef Language:
+
+- include_profile
+- include_waiver
+- include_input
+
+These helpers behave similarly to the existing `include_recipe` helper, allowing you to include InSpec content from various cookbooks:
+
+```ruby
+# load a single profile from a specific cookbook:
+include_profile "my_cookbook::profile_name"
+
+# load all waivers from a cookbook:
+include_waiver "my_cookbook::.*"
+
+# load all inputs that start with ssh
+include_input "acme_cookbook::ssh.*"
+
+# load a specific profiles depending on cloud:
+include_profile "my_cookbook::ec2_node_profile" if ec2?
+include_profile "my_cookbook::gce_node_profile" if gce?
+```
 
 #### Chef Infra Resources for InSpec
 

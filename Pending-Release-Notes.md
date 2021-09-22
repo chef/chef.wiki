@@ -67,6 +67,14 @@ end
 inspec_waiver "my-waiver-name" do
   source "/path/to/my/waiver.toml"
 end
+
+# setting an input directly in a recipe
+inspec_input "setting my input" do
+  source( { ssh_custom_path: '/whatever2' })
+end
+
+# setting an input from content on disk
+inspec_input "/path/to/my/input.yml"
 ```
 
 ### Chef Inspec 4.41.20

@@ -110,6 +110,14 @@ The `windows_uac` resource now sets the proper registry key value when using the
 
 The `windows_user_privilege` resource no longer fails with an error stating that the `privilege` property needs to be set, even if it is set.
 
+## Packages
+
+We are now producing packages for the following platforms / architectures:
+
+- Windows 11
+- Windows 2022
+- Debian 11 arm64/amd64
+
 ## Security
 
 ### OpenSSL 1.0.2za

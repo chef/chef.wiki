@@ -22,7 +22,7 @@ my_cookbook/
 ├─ metadata.rb
 ```
 
-InSpec content placed in these new directories will be available for execution during the Chef Infra Client Compliance Phase, similar to how recipes are shipped in cookbooks but must be executed with `include_recipe`. This gives you fine grained control of when and how InSpec content runs using Chef Langauge helpers.
+InSpec content placed in these new directories will be available for execution during the Chef Infra Client Compliance Phase, similar to how recipes are shipped in cookbooks but must be executed with `include_recipe`. This gives you fine-grained control of when and how InSpec content runs using Chef Langauge helpers.
 
 #### Loading InSpec Content in Recipes
 
@@ -88,7 +88,7 @@ Chef InSpec has been updated from 4.41.2 to 4.41.20 with the following improveme
 - Fixed an error in the Chef InSpec `postgres_session` resource where the resource was unable to connect to a database.
 - Fixed an error in the Chef InSpec apache_conf resource where it would overwrite any Apache configurations from the main Apache configuration file with configurations from any included configuration files.
 - Fixed an error where the Chef InSpec `security_policy` resource returned a comma-separated string of local groups (rather than SIDs) instead of an array.
-- Updated the git fetcher to handle profiles that have a default git branch that is not `master`.
+- Updated the git fetcher to handle profiles with a default git branch that is not `master`.
 
 ## Secrets Management Beta
 
@@ -135,7 +135,7 @@ You can now fetch recipes from Amazon's S3 storage when using Chef Solo. To have
 
 ### archive_file
 
-The `archive_file` has a new `strip_components` property that allows you to strip any number of leading path elements similar to the `tar --strip_components` behavior. For example, if archive `archive.tar` contained `some/file/name`, then setting `strip_components 2` would extract just `name`. Thanks for this improvement and the large number of new tests [@jasonwbarnett](https://github.com/jasonwbarnett)!
+The `archive_file` has a new `strip_components` property that allows you to strip any number of leading path elements similar to the `tar --strip_components` behavior. For example, if archive `archive.tar` contained `some/file/name`, then setting `strip_components 2` would extract just `name`. Thanks for this improvement and a large number of new tests [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ### chef_client_scheduled_task
 

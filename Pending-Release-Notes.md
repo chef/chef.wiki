@@ -137,6 +137,10 @@ You can now fetch recipes from Amazon's S3 storage when using Chef Solo. To have
 
 The `archive_file` has a new `strip_components` property that allows you to strip any number of leading path elements similar to the `tar --strip_components` behavior. For example, if archive `archive.tar` contained `some/file/name`, then setting `strip_components 2` would extract just `name`. Thanks for this improvement and a large number of new tests [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
+### file
+
+The `file` resource and resources based on the `file` resource now include additional verifiers for YAML and JSON content in files. Set `verify :json` or `verify :yaml` to validate JSON and YAML content. Thanks for this addition [@gogsbread](https://github.com/gogsbread)!
+
 ### chef_client_scheduled_task
 
 The `chef_client_scheduled_task` resource now supports setting the scheduled task priority for the execution of the Chef Infra Client with a new `priority` property. You can also now set the scheduled task to run with the same splay value during each run using a new `use_consistent_splay` property. With this property set, a random splay will still be used for the node, but it will be the same splay during subsequent runs. This ensures that Chef Infra Client always runs with a consistent time between runs (i.e., always exactly 30 minutes). Thanks for these improvements [@gholtiii](https://github.com/gholtiii)!

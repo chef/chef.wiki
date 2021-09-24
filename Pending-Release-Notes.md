@@ -173,10 +173,10 @@ The `windows_user_privilege` resource no longer fails with an error stating that
 
 We are now producing packages for the following platforms / architectures:
 
-- Windows 11 x64
-- Windows 2022 x64
-- Debian 11 arm64/amd64
-- macOS 12 (Monterey) Intel
+- Windows 11 - x64
+- Windows 2022 - x64
+- Debian 11 - amd64 / aarch64
+- macOS 12 (Monterey) - Intel
 
 ## Security
 

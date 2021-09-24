@@ -175,7 +175,7 @@ We are now producing packages for the following platforms / architectures:
 
 - Windows 11 - x64
 - Windows 2022 - x64
-- Debian 11 - amd64 / aarch64
+- Debian 11 - amd64 / arm64
 - macOS 12 (Monterey) - Intel
 
 ## Security

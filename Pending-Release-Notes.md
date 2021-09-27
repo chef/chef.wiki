@@ -3,7 +3,7 @@
 ## New Resources
 
 ## Resource Updates
-
+- updated powershell_package_source resource, several examples and explanations added
 ## Packaging
 
 - Removed FreeBSD 11

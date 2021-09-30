@@ -13,9 +13,11 @@ InSpec has been updated from 4.41.20 to 4.46.13 with the following enhancements:
 
 ### powershell_package_source
 
+The `powershell_package_source` was updated to support authenticating to package sources with a username and password. The existing `url` property has also been renamed to `source_location`, which better describes the purpose of this property. The existing `url` property will continue to function for backwards compatibility with existing cookbook code.
+
 ### openssl_x509_certificate
 
-The `openssl_x509_certificate` resource has been updated to correctly use the provided CA key when signing the new certificate. Thanks for reporting this [@nico-loeber](https://github.com/nico-loeber)!
+The `openssl_x509_certificate` resource was updated to correctly use the provided CA key when signing the new certificate. Thanks for reporting this [@nico-loeber](https://github.com/nico-loeber)!
 
 ## Packaging
 
@@ -40,7 +42,7 @@ OpenSSL has been updated from 1.0.2za to 1.0.2zb to resolve issues with Let's En
 
 ### cacerts
 
-The cacerts bundle has been updated to the 2021-07-25 release which removes older expired root certificate and adds the following new root certiciates:
+The cacerts bundle has been updated to the 2021-07-25 release which removes older expired root certificates and adds the following new root certificates:
 
 * AC RAIZ FNMT-RCM SERVIDORES SEGUROS
 * GlobalSign Root R46

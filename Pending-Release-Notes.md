@@ -19,6 +19,14 @@ The `powershell_package_source` was updated to support authenticating to package
 
 The `openssl_x509_certificate` resource was updated to correctly use the provided CA key when signing the new certificate. Thanks for reporting this [@nico-loeber](https://github.com/nico-loeber)!
 
+## System Detection
+
+## :Tc Ohai Plugin
+
+A new optional Ohai plugin `:Tc` has been added to detect tc qdisc information for network interfaces on Linux systems. Thanks for this new plugin [@MatthewMassey](https://github.com/MatthewMassey)!
+
+To enable this optional plugin set `ohai_optional_plugins [:Tc]` in the [chef_client_config](https://docs.chef.io/resources/chef_client_config/) resource.
+
 ## Packaging
 
 ### Ubuntu 16.04

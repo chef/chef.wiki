@@ -13,7 +13,7 @@ InSpec has been updated from 4.41.20 to 4.46.13 with the following enhancements:
 
 ### powershell_package_source
 
-The `powershell_package_source` was updated to support authenticating to package sources with a username and password. The existing `url` property has also been renamed to `source_location`, which better describes the purpose of this property. The existing `url` property will continue to function for backwards compatibility with existing cookbook code.
+The `powershell_package_source` was updated to support authenticating to package sources with new `user` and `password` properties. The existing `url` property has also been renamed to `source_location`, which better describes the purpose of this property. The existing `url` property will continue to function for backward compatibility with any existing cookbook code.
 
 ### openssl_x509_certificate
 
@@ -23,16 +23,7 @@ The `openssl_x509_certificate` resource was updated to correctly use the provide
 
 ### Ubuntu 16.04
 
-We are now once again producing packages for Ubuntu 16.04. Canonical has extended support for Ubuntu releases for a full 10 years so the previously EOL Ubuntu 16.04 release is no longer EOL.
-
-## Packaging
-
-We are now shipping packages for the following new platforms:
-
-- Debian 11 amd64/arm64
-- Windows 11
-- Windows 2022
-- Ubuntu 16.04 (no longer EOL with vendor)
+We are once again producing packages for Ubuntu 16.04. Canonical, the maker of Ubuntu, has extended support for Ubuntu releases for a full 10 years, so the previously EOL Ubuntu 16.04 release is no longer EOL.
 
 ## Security
 
@@ -51,7 +42,3 @@ The cacerts bundle has been updated to the 2021-07-25 release which removes olde
 * ANF Secure Server Root CA
 * Certum EC-384 CA
 * Certum Trusted Root CA
-
-
-
-

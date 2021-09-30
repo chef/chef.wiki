@@ -1,8 +1,13 @@
 ## Compliance Phase Improvements
 
-## New Resources
+### InSpec 4.46.13
 
-## Resource Updates
+InSpec has been updated from 4.41.20 to 4.46.13 with the following enhancements:
+
+- Added `rocky` and `almalinux` Linux distributions to `service` resource.
+- Added the ability to handle files without headers in the `csv` resource.
+- Added the option to establish connection using a UNIX socket in the `postgres_session` resource.
+- Fixed the `opa_cli` and `opa_api` resources so they are able to verify an empty result.
 
 ## Packaging
 

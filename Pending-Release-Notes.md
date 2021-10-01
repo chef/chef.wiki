@@ -1,4 +1,10 @@
-## Security
+## Compliance Phase Improvements
 
-- Updated cacerts to remove the expired DST Root CA X3 root certificate causing failures with Lets Encrypt certificates
+## New Resources
+
+## Resource Updates
+
+## Packaging
+
+## Security
 

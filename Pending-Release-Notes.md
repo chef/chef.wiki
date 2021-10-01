@@ -21,7 +21,7 @@ The `openssl_x509_certificate` resource was updated to correctly use the provide
 
 ## System Detection
 
-## :Tc Ohai Plugin
+### :Tc Ohai Plugin
 
 A new optional Ohai plugin `:Tc` has been added to detect tc qdisc information for network interfaces on Linux systems. Thanks for this new plugin [@MatthewMassey](https://github.com/MatthewMassey)!
 

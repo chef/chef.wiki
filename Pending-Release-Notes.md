@@ -31,7 +31,9 @@ https://github.com/chef/chef/pull/11898
 
 ## Bug Fixes
 
-Fix failing knife installs on windows
+* Fix failing knife gem installs on windows
+* Fix detection of 32bit Windows applications on 64bit Windows installations in `node['packages']`
+
 
 ## Packaging
 

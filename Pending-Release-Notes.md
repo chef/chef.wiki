@@ -2,7 +2,7 @@
 
 ## Secrets Manager Integration
 
-Our beta secrets manager helper now supports for multiple User Assigned Managed Identities in Azure
+Our beta secrets manager helper now supports for multiple User Assigned Managed Identities in Azure. Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 * https://github.com/chef/chef/pull/12139
 

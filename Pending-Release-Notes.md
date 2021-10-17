@@ -25,6 +25,10 @@ https://github.com/chef/chef/pull/12150
 
 https://github.com/chef/chef/pull/12159
 
+### macos_userdefaults
+
+https://github.com/chef/chef/pull/11898
+
 ## Bug Fixes
 
 Fix failing knife installs on windows

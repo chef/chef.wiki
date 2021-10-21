@@ -31,11 +31,10 @@ https://github.com/chef/chef/pull/11898
 
 ## Bug Fixes
 
-* Fix failing knife gem installs on windows
+* Fix failing knife gem installs on Windows.
 * Fix detection of 32bit Windows applications on 64bit Windows installations in `node['packages']`
-
+* Ruby deprecation warnings in Ohai on Windows and macOS hosts have been resolved.
 
 ## Packaging
 
 ## Security
-

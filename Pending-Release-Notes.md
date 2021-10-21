@@ -13,8 +13,6 @@ Our Target Mode beta for executing Chef Infra on remote systems without the clie
 * https://github.com/chef/ohai/pull/1698
 * https://github.com/chef/chef/pull/12151
 
-## New Resources
-
 ## Resource Updates
 
 ### subversion

@@ -23,6 +23,10 @@ The `chocolatey_source` resource now supports setting up authenticated sources. 
 
 The `cron` resource no longer fails if the cron entry has been commented out in the crontab file. Thanks for this fix [@wheatevo](https://github.com/wheatevo)!
 
+### kernel_module
+
+The `kernel_module` resource now includes an `:enable` action to allow a kernel module to be installed if it was previously disabled. Thanks for this improvement [@qubitrenegade](https://github.com/qubitrenegade)!
+
 ### macos_userdefaults
 
 The `macos_userdefaults` resource has been rewritten from the ground up to use native macOS API calls instead of shelling out to command line tools. This rewrite improves reliability when setting complex data types in the resource.

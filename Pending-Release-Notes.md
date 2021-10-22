@@ -15,17 +15,21 @@ Our Target Mode beta for executing Chef Infra on remote systems without the clie
 
 ## Resource Updates
 
-### subversion
-
-Failures running the `subversion` resource have been resolved. Thanks for this fix [@tomhughes](https://github.com/tomhughes)!
-
 ### chocolatey_source
 
 The `chocolatey_source` resource now supports setting up authenticated sources. See the [chocolatey_source resource documentation](https://docs.chef.io/resources/chocolatey_source/) for more information on the new properties introduced to support user/password or certificate authentication. Thanks for this improvement [@gep13](https://github.com/gep13)!
 
+### cron
+
+The `cron` resource no longer fails if the cron entry has been commented out in the crontab file. Thanks for this fix [@wheatevo](https://github.com/wheatevo)!
+
 ### macos_userdefaults
 
 The `macos_userdefaults` resource has been rewritten from the ground up to use native macOS API calls instead of shelling out to command line tools. This rewrite improves reliability when setting complex data types in the resource.
+
+### subversion
+
+Failures running the `subversion` resource have been resolved. Thanks for this fix [@tomhughes](https://github.com/tomhughes)!
 
 ## Bug Fixes
 

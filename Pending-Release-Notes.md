@@ -4,7 +4,8 @@
 
 ### Improved Azure Key Vault Support
 
-Our beta secrets manager helper now supports for multiple User Assigned Managed Identities in Azure.
+Our beta secrets manager helper now includes support using Azure Key Vault on VMs which have multiple User Assigned Managed Identities. New `client_id`, `object_id`, and `mi_res_id` options have been introduced to allow specifying the correct identity. When these options are omitted the system-assigned identity is used, as previous releases of the helper behaved. See the [Azure docs](https://docs.microsoft.com/en-us/azure/app-service/overview-managed-identity?tabs=dotnet#using-the-rest-protocol) for more information.
+
 
 **Fetching Secret Using Specified `client_id`**
 
@@ -16,6 +17,12 @@ secret(name: "test3", service: :azure_key_vault, config: { client_id: "3fc5c05e-
 
 ```ruby
 secret(name: "test3", service: :azure_key_vault, config: { object_id: "3fc5c05e-604c-44ef-b27b-36da9d78c470" })
+```
+
+**Fetching Secret Using Specified `mi_res_id`**
+
+```ruby
+secret(name: "test3", service: :azure_key_vault, config: { mi_res_id: "3fc5c05e-604c-44ef-b27b-36da9d78c470" })
 ```
 
 Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!

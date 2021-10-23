@@ -30,11 +30,11 @@ Our Target Mode beta for executing Chef Infra on remote systems without the clie
 
 Multiple bugs in Ohai that prevented remote Ohai execution have been resolved. Additionally, initial support for a platform type of `:api` to enable REST APIs as opposed to agent-less OS (e.g. Switches) has been added.
 
-The Chef credential file also now supports specifying `train_protocol` in targets. For example:
+The Chef credential file also now supports specifying `transport_protocol` in targets. For example:
 
 ```toml
 ['remote-target']
-train_protocol = "serial"
+transport_protocol = "serial"
 
 device = "/dev/ttyUSB0"
 # ... and other Transport-specific settings

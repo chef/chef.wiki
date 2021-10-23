@@ -9,13 +9,13 @@ Our beta secrets manager helper now supports for multiple User Assigned Managed 
 **Fetching Secret Using Specified `client_id`**
 
 ```ruby
-my_secret = secret(name: "test3", service: :azure_key_vault, config: { client_id: "3fc5c05e-604c-44ef-b27b-36da9d78c470" })
+secret(name: "test3", service: :azure_key_vault, config: { client_id: "3fc5c05e-604c-44ef-b27b-36da9d78c470" })
 ```
 
 **Fetching Secret Using Specified `object_id`**
 
 ```ruby
-my_secret = secret(name: "test3", service: :azure_key_vault, config: { object_id: "3fc5c05e-604c-44ef-b27b-36da9d78c470" })
+secret(name: "test3", service: :azure_key_vault, config: { object_id: "3fc5c05e-604c-44ef-b27b-36da9d78c470" })
 ```
 
 Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!

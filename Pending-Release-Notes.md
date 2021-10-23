@@ -67,5 +67,5 @@ Failures running the `subversion` resource have been resolved. Thanks for this f
 ## Bug Fixes
 
 * Fix failing knife gem installs on Windows.
-* Fix detection of 32bit Windows applications on 64bit Windows installations in `node['packages']`
+* Fix detection of 32bit Windows applications on 64bit Windows installations in `node['packages']`. Thanks for this fix [@knightorc](https://github.com/knightorc)!
 * Ruby deprecation warnings in Ohai on Windows and macOS hosts have been resolved.

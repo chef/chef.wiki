@@ -1,11 +1,8 @@
-## Compliance Phase Improvements
-
 ## Secrets Manager Integration
 
 ### Improved Azure Key Vault Support
 
 Our beta secrets manager helper now includes support using Azure Key Vault on VMs which have multiple User Assigned Managed Identities. New `client_id`, `object_id`, and `mi_res_id` options have been introduced to allow specifying the correct identity. When these options are omitted the system-assigned identity is used, as previous releases of the helper behaved. See the [Azure docs](https://docs.microsoft.com/en-us/azure/app-service/overview-managed-identity?tabs=dotnet#using-the-rest-protocol) for more information.
-
 
 **Fetching Secret Using Specified `client_id`**
 
@@ -29,10 +26,21 @@ Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ## Target Mode
 
-Our Target Mode beta for executing Chef Infra on remote systems without the client installed has multiple improvements. Thanks [@tecracer-theinen](https://github.com/tecracer-theinen)!
+Our Target Mode beta for executing Chef Infra on remote systems without the client installed has been improved with bug fixes and new functionality.
 
-* https://github.com/chef/ohai/pull/1698
-* https://github.com/chef/chef/pull/12151
+Multiple bugs in Ohai that prevented remote Ohai execution have been resolved. Additionally, initial support for a platform type of `:api` to enable REST APIs as opposed to agent-less OS (e.g. Switches) has been added.
+
+The Chef credential file also now supports specifying `train_protocol` in targets. For example:
+
+```toml
+['remote-target']
+train_protocol = "serial"
+
+device = "/dev/ttyUSB0"
+# ... and other Transport-specific settings
+```
+
+Thanks [@tecracer-theinen](https://github.com/tecracer-theinen) for continually improving the Target Mode experience!
 
 ## Resource Updates
 

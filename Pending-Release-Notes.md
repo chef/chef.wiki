@@ -44,10 +44,6 @@ Thanks [@tecracer-theinen](https://github.com/tecracer-theinen) for continually 
 
 ## Resource Updates
 
-### chef_client_trusted_certificate
-
-The `client_trusted_certificate` resource now supports the `sensitive` property to mask certificate contents in logs. Thanks for this improvement [@jakauppila](http://github.com/jakauppila)!
-
 ### chocolatey_source
 
 The `chocolatey_source` resource now supports setting up authenticated sources. See the [chocolatey_source resource documentation](https://docs.chef.io/resources/chocolatey_source/) for more information on the new properties introduced to support user/password or certificate authentication. Thanks for this improvement [@gep13](https://github.com/gep13)!

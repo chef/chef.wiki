@@ -2,7 +2,7 @@
 
 ### Improved Azure Key Vault Support
 
-Our beta secrets manager helper now includes support using Azure Key Vault on VMs which have multiple User Assigned Managed Identities. New `client_id`, `object_id`, and `mi_res_id` options have been introduced to allow specifying the correct identity. When these options are omitted the system-assigned identity is used, as previous releases of the helper behaved. See the [Azure docs](https://docs.microsoft.com/en-us/azure/app-service/overview-managed-identity?tabs=dotnet#using-the-rest-protocol) for more information.
+The beta secrets manager helper now supports Azure Key Vault on VMs with multiple User Assigned Managed Identities. You can now specify an identity with the  `client_id`, `object_id`, and `mi_res_id` options. The default is the system-assigned identity, which is the same as in past releases. If you omit an option, the secrets manager uses the system-assigned identity. See the [Azure docs](https://docs.microsoft.com/en-us/azure/app-service/overview-managed-identity?tabs=dotnet#using-the-rest-protocol) for more information.
 
 **Fetching Secret Using Specified `client_id`**
 
@@ -26,11 +26,11 @@ Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!
 
 ## Target Mode
 
-Our Target Mode beta for executing Chef Infra on remote systems without the client installed has been improved with bug fixes and new functionality.
+The Target Mode beta, which executes Chef Infra on remote systems without the client installed, has bug fixes and new functionality:
 
-Multiple bugs in Ohai that prevented remote Ohai execution have been resolved. Additionally, initial support for a platform type of `:api` to enable REST APIs as opposed to agent-less OS (e.g. Switches) has been added.
-
-The Chef credential file also now supports specifying `transport_protocol` in targets. For example:
+- Several bugs in Ohai preventing remote Ohai execution were resolved. 
+- Added an `:api` platform type to enable REST APIs instead of agent-less OS (e.g. Switches).
+- Added support for specifying `transport_protocol` on targets to the Chef credential file. For example:
 
 ```toml
 ['remote-target']
@@ -46,7 +46,7 @@ Thanks [@tecracer-theinen](https://github.com/tecracer-theinen) for continually 
 
 ### chef_client_trusted_certificate
 
-The `client_trusted_certificate` resource now supports the `sensitive` property to mask the contents of the certificate from logs. Thanks for this improvement [@jakauppila](http://github.com/jakauppila)!
+The `client_trusted_certificate` resource now supports the `sensitive` property to mask certificate contents in logs. Thanks for this improvement [@jakauppila](http://github.com/jakauppila)!
 
 ### chocolatey_source
 
@@ -54,15 +54,15 @@ The `chocolatey_source` resource now supports setting up authenticated sources. 
 
 ### cron
 
-The `cron` resource no longer fails if the cron entry has been commented out in the crontab file. Thanks for this fix [@wheatevo](https://github.com/wheatevo)!
+The `cron` resource now runs with a commented-out cron entry in the crontab file. Thanks for this fix [@wheatevo](https://github.com/wheatevo)!
 
 ### kernel_module
 
-The `kernel_module` resource now includes an `:enable` action to allow a kernel module to be installed if it was previously disabled. Thanks for this improvement [@qubitrenegade](https://github.com/qubitrenegade)!
+The `kernel_module` resource now includes an `:enable` action, which allows you to install a kernel module that was previously disabled. Thanks for this improvement [@qubitrenegade](https://github.com/qubitrenegade)!
 
 ### macos_userdefaults
 
-The `macos_userdefaults` resource has been rewritten from the ground up to use native macOS API calls instead of shelling out to command line tools. This rewrite improves reliability when setting complex data types in the resource.
+The `macos_userdefaults` resource now uses use native macOS API calls instead of shelling out to command line tools. This complete rewrite makes setting complex data types in the resource more reliable.
 
 ### subversion
 
@@ -70,6 +70,6 @@ Failures running the `subversion` resource have been resolved. Thanks for this f
 
 ## Bug Fixes
 
-* Fix failing knife gem installs on Windows.
-* Fix detection of 32bit Windows applications on 64bit Windows installations in `node['packages']`. Thanks for this fix [@knightorc](https://github.com/knightorc)!
-* Ruby deprecation warnings in Ohai on Windows and macOS hosts have been resolved.
+* Fixed failing knife gem installs on Windows.
+* Fixed detection of 32bit Windows applications on 64bit Windows installations in `node['packages']`. Thanks for this fix [@knightorc](https://github.com/knightorc)!
+* Resolved Ruby deprecation warnings in Ohai on Windows and macOS hosts.

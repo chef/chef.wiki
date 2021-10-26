@@ -29,7 +29,7 @@ Thanks for this improvement [@jasonwbarnett](https://github.com/jasonwbarnett)!
 The Target Mode beta, which executes Chef Infra on remote systems without the client installed, has bug fixes and new functionality:
 
 - Several bugs in Ohai preventing remote Ohai execution were resolved. 
-- Added an `:api` platform type to enable REST APIs instead of agent-less OS (e.g. Switches).
+- Added an `:api` platform type to enable REST APIs instead of operating systems.
 - Added support for specifying `transport_protocol` on targets to the Chef credential file. For example:
 
 ```toml
@@ -54,7 +54,7 @@ The `chocolatey_source` resource now supports setting up authenticated sources. 
 
 ### cron
 
-The `cron` resource now runs with a commented-out cron entry in the crontab file. Thanks for this fix [@wheatevo](https://github.com/wheatevo)!
+Failures running the `cron` resource with a commented-out cron entry have been resolved. Thanks for this fix [@wheatevo](https://github.com/wheatevo)!
 
 ### kernel_module
 

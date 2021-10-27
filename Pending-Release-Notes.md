@@ -7,8 +7,6 @@ Chef InSpec has been updated from 4.46.13 to 4.49.0 with the following updates:
 #### New Features
 
 - Added support for testing Cassandra DB configurations and CQL commands.
-- Added the CLI option `--filter-waived-controls` to increase execution speed when using waivers.
-- Integrated `inspec check` with Cookstyle.
 
 #### Bug Fixes
 

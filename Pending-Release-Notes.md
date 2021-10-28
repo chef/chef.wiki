@@ -23,3 +23,4 @@ The `client_trusted_certificate` resource now supports the `sensitive` property 
 ## Bug Fixes
 
 - Resolved a regression introduced in Chef Infra Client 17.7.22 that caused changes to `node['fdqn']` data in some DNS configurations.
+- Resolved a regression introduced in Chef Infra Client 17.7.22 that could cause `macos_user_defaults` to fail.

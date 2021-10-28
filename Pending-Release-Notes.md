@@ -14,8 +14,6 @@ Chef InSpec has been updated from 4.46.13 to 4.49.0 with the following updates:
 - Fixed the **oracledb_session** resource when invoking a query using OS user and DB role.
 - Additional **oracledb_session** resource fixes.
 
-## New Resources
-
 ## Resource Updates
 
 ### chef_client_trusted_certificate

@@ -22,7 +22,6 @@ Chef InSpec has been updated from 4.46.13 to 4.49.0 with the following updates:
 
 The `client_trusted_certificate` resource now supports the `sensitive` property to mask certificate contents in logs. Thanks for this improvement [@jakauppila](http://github.com/jakauppila)!
 
-## Packaging
+## Bug Fixes
 
-## Security
-
+- Resolved a regression introduced in 17.7.22 that caused changes to `node['fdqn']` data in some DNS configurations.

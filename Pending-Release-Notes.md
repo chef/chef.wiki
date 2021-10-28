@@ -1,3 +1,8 @@
+## Bug Fixes
+
+- Resolved a regression introduced in Chef Infra Client 17.7.22 that caused changes to `node['fdqn']` data in some DNS configurations.
+- Resolved a regression introduced in Chef Infra Client 17.7.22 that could cause `macos_user_defaults` to fail.
+
 ## Compliance Phase Improvements
 
 ### Chef InSpec 4.49.0
@@ -19,8 +24,3 @@ Chef InSpec has been updated from 4.46.13 to 4.49.0 with the following updates:
 ### chef_client_trusted_certificate
 
 The `client_trusted_certificate` resource now supports the `sensitive` property to mask certificate contents in logs. Thanks for this improvement [@jakauppila](http://github.com/jakauppila)!
-
-## Bug Fixes
-
-- Resolved a regression introduced in Chef Infra Client 17.7.22 that caused changes to `node['fdqn']` data in some DNS configurations.
-- Resolved a regression introduced in Chef Infra Client 17.7.22 that could cause `macos_user_defaults` to fail.

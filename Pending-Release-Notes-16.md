@@ -6,7 +6,7 @@
 
 ## System Detection
 
-### RHEL Derivative Detection
+### Improved RHEL Derivative Detection
 
 Ohai now detects XCP-ng 8, Rocky Linux, and Virtuozzo as being part of the `rhel` platform family. 
 

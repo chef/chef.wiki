@@ -14,7 +14,6 @@ Chef InSpec has been updated from 4.46.13 to 4.49.0 with the following updates:
 - Fixed the oracledb_session resource when invoking a query using OS user and DB role.
 - Additional oracledb_session resource fixes.
 
-
 ## Resource Updates
 
 ### chef_client_trusted_certificate
@@ -38,3 +37,7 @@ Ohai now detects XCP-ng 8, Rocky Linux, and Virtuozzo as being part of the `rhel
 Solaris 11.3 support is back due to popular demand. If you've upgraded to Solaris 11.4 Chef Infra Client will continue to work, but this way you'll have a bit longer to plan your upgrade.
 
 ## Security
+
+### ca-certs 10-26-2021
+
+The bundled ca-certs file has been updated to the 10-26-2021 release which includes 3 new CA certs.

@@ -28,16 +28,16 @@ Ohai now detects XCP-ng 8, Rocky Linux, and Virtuozzo as being part of the `rhel
 
 ### Windows Package Detection
 
-32bit applications on 64bit Windows hosts are now properly detected by Ohai in the `node['packages']` attribute. Thanks for this fix [@knightorc](https://github.com/knightorc)!
+32-bit applications on 64-bit Windows hosts are now properly detected by Ohai in the `node['packages']` attribute. Thanks for this fix [@knightorc](https://github.com/knightorc)!
 
 ## Packaging
 
 ### Solaris 11.3 Support
 
-Solaris 11.3 support is back due to popular demand. If you've upgraded to Solaris 11.4 Chef Infra Client will continue to work, but this way you'll have a bit longer to plan your upgrade.
+Solaris 11.3 support is back due to popular demand. If you've upgraded to Solaris 11.4, Chef Infra Client will continue to work, but this way you'll have a bit longer to plan your upgrade.
 
 ## Security
 
-### ca-certs 10-26-2021
+### CA Certificates 10-26-2021
 
-The bundled ca-certs file has been updated to the 10-26-2021 release which includes 3 new CA certs.
+The bundled CA certificates file has been updated to the 10-26-2021 release, which includes 3 new CA certs.

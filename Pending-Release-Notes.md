@@ -1,8 +1,16 @@
 ## Compliance Phase Improvements
 
+### CLI Output
+
+Chef Infra Client will now always show the Compliance Phase output on the CLI when run.
+
 ## New Resources
 
 ## Resource Updates
+
+### All Resources
+
+The umask common property has been updated to accept both Strings and Integers, restoring pre-Chef Infra Client 17 behavior on several resources.
 
 ### chef_client_launchd
 

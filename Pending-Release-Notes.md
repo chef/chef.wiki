@@ -26,7 +26,20 @@ The `rhsm_register` resource has been updated with new properties for managing h
 
 See the [rhsm_register resource documentation](https://docs.chef.io/resources/rhsm_register/) for more information on using these new properties.
 
+### zypper_package
+
+
+
 ## Packaging
+
+### coreutils Dependency
+
+Chef Infra Client RPMs now depend on coreutils. This resolves an issue where Chef Infra Client may install before coreutils when used in a kickstart script, causing the installation of the chef-client symlink to fail.
+
+
+### macOS 10.14 Package Removal
+
+With the release of macOS 12, our N-2 macOS release policy now includes macOS 12, 11, and 10.15. macOS 10.14 packages will no longer be produced.
 
 ## Security
 

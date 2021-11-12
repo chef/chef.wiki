@@ -28,13 +28,13 @@ See the [rhsm_register resource documentation](https://docs.chef.io/resources/rh
 
 ### zypper_package
 
-
+The `zypper_package` resource has been updated to prevent failures removing packages that do not exist on the system or in the Zypper repository.
 
 ## Packaging
 
 ### coreutils Dependency
 
-Chef Infra Client RPMs now depend on coreutils. This resolves an issue where Chef Infra Client may install before coreutils when used in a kickstart script, causing the installation of the chef-client symlink to fail.
+Chef Infra Client RPMs now depend on coreutils. This resolves an issue where Chef Infra Client may install before `coreutils` when used in a kickstart script, causing the installation of the chef-client symlink to fail.
 
 
 ### macOS 10.14 Package Removal

@@ -28,7 +28,7 @@ See the [rhsm_register resource documentation](https://docs.chef.io/resources/rh
 
 ### zypper_package
 
-The `zypper_package` resource has been updated to prevent failures removing packages that do not exist on the system or in the Zypper repository.
+The `zypper_package` resource has been updated to prevent failures when removing packages that do not exist on the system or in available Zypper repositories.
 
 ## Packaging
 

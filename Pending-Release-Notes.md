@@ -4,6 +4,13 @@
 
 Chef Infra Client will now always show the Compliance Phase output on the CLI when run.
 
+### Interval Runs
+
+The Compliance Phase can now be run at less frequent intervals than the main Chef Infra Client Infra Phase. This is helpful if compliance scans impacts the performance of the system and are only necessary on a less frequent cadence. To enable intervals runs set the the following attributes:
+
+* `node['audit']['interval']['enabled']`: Set to true to enable interval runs.
+* `node['audit']['interval']['time']`: The time in minutes between Compliance Phase execution. This defaults to 1440 (once a day).
+
 ## New Resources
 
 ## Resource Updates

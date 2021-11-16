@@ -21,6 +21,10 @@ The `umask` common property has been updated to accept both Strings and Integers
 
 The `chef_client_launchd` resource has been updated to properly handle restarting the Chef Infra Client service when a configuration change is made.
 
+### macos_userdefaults
+
+The `macos_userdefaults` resource has been updated to resolve failures coercing certain data types in properties.
+
 ### rhsm_register
 
 The `rhsm_register` resource has been updated with new properties for managing how a node is registered with RHSM:

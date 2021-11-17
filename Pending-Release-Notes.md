@@ -25,6 +25,10 @@ The `chef_client_launchd` resource has been updated to properly handle restartin
 
 The `macos_userdefaults` resource has been updated to resolve failures coercing certain data types in properties.
 
+### dpkg_package
+
+The `dpkg_package` resource now properly compares versions with the `:upgrade` action to prevent package installation on each Chef Infra Client run.
+
 ### rhsm_register
 
 The `rhsm_register` resource has been updated with new properties for managing how a node is registered with RHSM:

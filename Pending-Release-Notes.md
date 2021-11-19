@@ -11,6 +11,15 @@ The Compliance Phase can now be run at less frequent intervals than the main Che
 * `node['audit']['interval']['enabled']`: Set to true to enable interval runs.
 * `node['audit']['interval']['time']`: The time in minutes between Compliance Phase execution. This defaults to 1440 (once a day).
 
+### InSpec 4.50.3
+
+Chef InSpec has been updated from 4.49.0 to 4.50.3
+
+#### New Features
+
+- Add Windows support to the http resource. (#5697)
+
+
 ## Resource Updates
 
 ### All Resources

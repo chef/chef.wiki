@@ -25,13 +25,17 @@ The `umask` common property has been updated to accept both Strings and Integers
 
 The `chef_client_launchd` resource has been updated to properly handle restarting the Chef Infra Client service when a configuration change is made.
 
-### macos_userdefaults
+### dnf_package
 
-The `macos_userdefaults` resource has been updated to resolve failures coercing certain data types in properties.
+The `dnf_package` resource now supports the `allow_downgrade` property. This removes the previous deprecation warning when using the `allow_downgrade` property with `dnf_package`.
 
 ### dpkg_package
 
 The `dpkg_package` resource now properly compares versions with the `:upgrade` action to prevent package installation on each Chef Infra Client run.
+
+### macos_userdefaults
+
+The `macos_userdefaults` resource has been updated to resolve failures coercing certain data types in properties.
 
 ### rhsm_register
 

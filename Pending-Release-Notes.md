@@ -13,10 +13,7 @@ The Compliance Phase can now be run at less frequent intervals than the main Che
 
 ### InSpec 4.50.3
 
-Chef InSpec has been updated from 4.49.0 to 4.50.3
-
-- Add Windows support to the http resource. (#5697)
-
+Chef InSpec has been updated from 4.49.0 to 4.50.3, which adds Windows support to the http resource.
 
 ## Resource Updates
 

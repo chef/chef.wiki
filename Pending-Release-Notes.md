@@ -15,8 +15,6 @@ The Compliance Phase can now be run at less frequent intervals than the main Che
 
 Chef InSpec has been updated from 4.49.0 to 4.50.3
 
-#### New Features
-
 - Add Windows support to the http resource. (#5697)
 
 

@@ -45,6 +45,10 @@ The `macos_userdefaults` resource has been updated to resolve failures coercing 
 
 The `mount` resource has been updated to converge idempotently on Linux with loopback mounts. Thanks for reporting this issue [@Blorpy](https://github.com/Blorpy)!
 
+### powershell_package
+
+The `powershell_package` package has been refactored to improve performance, especially on subsequent Chef Infra Client runs where no changes need to be performed.
+
 ### rhsm_register
 
 The `rhsm_register` resource has been updated with new properties for managing how a node is registered with RHSM:

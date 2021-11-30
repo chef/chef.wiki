@@ -25,6 +25,10 @@ The `umask` common property has been updated to accept both Strings and Integers
 
 The `chef_client_launchd` resource has been updated to properly handle restarting the Chef Infra Client service when a configuration change is made.
 
+### chef_gem
+
+The `chef_gem` resource has been updated with significant performance improvements, especially on Windows hosts.
+
 ### dnf_package
 
 The `dnf_package` resource now supports the `allow_downgrade` property. This removes the previous deprecation warning when using the `allow_downgrade` property with `dnf_package`.

@@ -41,6 +41,10 @@ The `dpkg_package` resource now properly compares versions with the `:upgrade` a
 
 The `macos_userdefaults` resource has been updated to resolve failures coercing certain data types in properties.
 
+### mount
+
+The `mount` resource has been updated to converge idempotently on Linux with loopback mounts. Thanks for reporting this issue [@Blorpy](https://github.com/Blorpy)!
+
 ### rhsm_register
 
 The `rhsm_register` resource has been updated with new properties for managing how a node is registered with RHSM:

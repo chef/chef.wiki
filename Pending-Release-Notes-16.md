@@ -12,9 +12,9 @@ With the release of macOS 12, our N-2 macOS release policy now includes macOS 12
 
 ## Security
 
-### Ruby 3.0.3
+### Ruby 2.7.5
 
-Ruby has been updated from 3.0.2 to 3.0.3 to resolve the following CVEs:
+Ruby has been updated from 2.7.4 to 2.7.5 to resolve the following CVEs:
 
 - CVE-2021-41817
 - CVE-2021-41816

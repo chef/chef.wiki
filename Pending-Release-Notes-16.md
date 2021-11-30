@@ -6,7 +6,7 @@ Chef InSpec has been updated from 4.49.0 to 4.50.3, which adds Windows support t
 
 ## Packaging
 
-### macOS 10.14 Package Removal
+### macOS 10.14 EOL
 
 With the release of macOS 12, our N-2 macOS release policy now includes macOS 12, 11, and 10.15. macOS 10.14 packages will no longer be produced.
 

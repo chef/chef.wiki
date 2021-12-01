@@ -2,7 +2,7 @@
 
 ### InSpec 4.50.3
 
-Chef InSpec has been updated from 4.49.0 to 4.50.3, which adds Windows support to the http resource.
+Chef InSpec has been updated from 4.49.0 to 4.50.3 which adds Windows support to the http resource.
 
 ## Packaging
 

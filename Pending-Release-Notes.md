@@ -59,6 +59,10 @@ The `rhsm_register` resource has been updated with new properties for managing h
 
 See the [rhsm_register resource documentation](https://docs.chef.io/resources/rhsm_register/) for more information on using these new properties.
 
+### windows_feature_powershell
+
+The `windows_feature_powershell` package has been refactored to improve performance, especially on subsequent Chef Infra Client runs where no changes need to be performed.
+
 ### zypper_package
 
 The `zypper_package` resource has been updated to prevent failures when removing packages that do not exist on the system or in available Zypper repositories.

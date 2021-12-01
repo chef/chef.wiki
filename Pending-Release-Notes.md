@@ -65,7 +65,7 @@ Refactored the `windows_feature_powershell` package to improve performance, espe
 
 ### zypper_package
 
-The `zypper_package` resource has been updated to prevent failures when removing packages that do not exist on the system or in available Zypper repositories.
+Updated the `zypper_package` resource to prevent failures when removing packages that do not exist on the system or in available Zypper repositories.
 
 ## Packaging
 

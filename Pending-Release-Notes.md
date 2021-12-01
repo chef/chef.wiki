@@ -6,28 +6,28 @@ Chef Infra Client will now always show the Compliance Phase output on the CLI wh
 
 ### Interval Runs
 
-The Compliance Phase can now be run at less frequent intervals than the main Chef Infra Client Infra Phase. This is helpful if compliance scans impact the performance of the system and are only necessary on a less frequent cadence. To enable intervals runs set the following attributes:
+You can now run the Compliance Phase at less frequent intervals than the main Chef Infra Client Infra Phase. This is helpful if compliance scans impact the system performance and are only necessary on a less frequent cadence. To enable interval runs, set the following attributes:
 
 * `node['audit']['interval']['enabled']`: Set to true to enable interval runs.
 * `node['audit']['interval']['time']`: The time in minutes between Compliance Phase execution. This defaults to 1440 (once a day).
 
 ### InSpec 4.50.3
 
-Chef InSpec has been updated from 4.49.0 to 4.50.3, which adds Windows support to the http resource.
+Chef InSpec has been updated from 4.49.0 to 4.50.3 which adds Windows support to the http resource.
 
 ## Resource Updates
 
 ### All Resources
 
-The `umask` common property has been updated to accept both Strings and Integers, restoring pre-Chef Infra Client 17 behavior on several resources.
+Updated the `umask` common property to accept both Strings and Integers, restoring pre-Chef Infra Client 17 behavior on several resources.
 
 ### chef_client_launchd
 
-The `chef_client_launchd` resource has been updated to properly handle restarting the Chef Infra Client service when a configuration change is made.
+Updated the `chef_client_launchd` resource to properly handle restarting the Chef Infra Client service when a configuration change is made.
 
 ### chef_gem
 
-The `chef_gem` resource has been updated with significant performance improvements, especially on Windows hosts.
+Updated the `chef_gem` resource with significant performance improvements, especially on Windows hosts.
 
 ### dnf_package
 
@@ -39,19 +39,19 @@ The `dpkg_package` resource now properly compares versions with the `:upgrade` a
 
 ### macos_userdefaults
 
-The `macos_userdefaults` resource has been updated to resolve failures coercing certain data types in properties.
+Updated the `macos_userdefaults` resource to resolve failures from coercing certain data types in properties.
 
 ### mount
 
-The `mount` resource has been updated to converge idempotently on Linux with loopback mounts. Thanks for reporting this issue [@Blorpy](https://github.com/Blorpy)!
+Updated the `mount` resource to converge idempotently on Linux with loopback mounts. Thanks for reporting this issue [@Blorpy](https://github.com/Blorpy)!
 
 ### powershell_package
 
-The `powershell_package` package has been refactored to improve performance, especially on subsequent Chef Infra Client runs where no changes need to be performed.
+Refactored the `powershell_package` package to improve performance, especially on subsequent Chef Infra Client runs where no changes need to be performed.
 
 ### rhsm_register
 
-The `rhsm_register` resource has been updated with new properties for managing how a node is registered with RHSM:
+Updated the `rhsm_register` resource with the following new properties for managing how a node is registered with RHSM:
 - `server_url`
 - `base_url`
 - `service_level`
@@ -61,7 +61,7 @@ See the [rhsm_register resource documentation](https://docs.chef.io/resources/rh
 
 ### windows_feature_powershell
 
-The `windows_feature_powershell` package has been refactored to improve performance, especially on subsequent Chef Infra Client runs where no changes need to be performed.
+Refactored the `windows_feature_powershell` package to improve performance, especially on subsequent Chef Infra Client runs where no changes need to be performed.
 
 ### zypper_package
 

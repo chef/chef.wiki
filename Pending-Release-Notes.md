@@ -1,8 +1,43 @@
+## Bug Fixes
+
+- Resolved a failure in `windows_feature_powershell` introduced in Chef Infra Client 17.8
+
 ## Compliance Phase Improvements
 
 ## New Resources
 
 ## Resource Updates
+
+## System Detection
+
+### Improved VMware detection
+
+Ohai has been improved to include `node['vmware']` data on Windows hosts. Additionall new `node['vmware']['host']` and `node['vmware']['guest']` attributes provide additional information on the hypervisor and the running version of the VMware Tools package. For example on a VM running on VMware vSphere you will now receive the following information in `node['vmware']`:
+
+```json
+{
+  "host": {
+    "type": "vmware_vsphere",
+    "version": "VMware ESX 7.0.0 build-15843807"
+  },
+  "guest": {
+    "vmware_tools_version": "11.0.5.17716"
+  },
+  "hosttime": "09 Dec 2021 12:16:55",
+  "speed": "1992 MHz",
+  "sessionid": "0x5ff24c6ec541d5ac",
+  "balloon": "0 MB",
+  "swap": "0 MB",
+  "memlimit": "4294967295 MB",
+  "memres": "0 MB",
+  "cpures": "0 MHz",
+  "cpulimit": "4294967295 MHz",
+  "upgrade": "",
+  "timesync": "Disabled"
+}
+```
+
+Thanks for this new functionality [@tecracer-theinen](https://github.com/tecracer-theinen)!
 
 ## Packaging
 

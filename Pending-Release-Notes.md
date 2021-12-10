@@ -12,7 +12,7 @@
 
 ### Improved VMware detection
 
-Ohai has been improved to include `node['vmware']` data on Windows hosts. Additionall new `node['vmware']['host']` and `node['vmware']['guest']` attributes provide additional information on the hypervisor and the running version of the VMware Tools package. For example on a VM running on VMware vSphere you will now receive the following information in `node['vmware']`:
+Ohai has been improved to provide more information in the `node['vmware']` attribute. Hypervisor information will now be collected on Windows guests and new `node['vmware']['host']` and `node['vmware']['guest']` attributes provide additional information on the hypervisor and the running version of the VMware Tools package. For example on a VM running on VMware vSphere you will now receive the following information in `node['vmware']`:
 
 ```json
 {

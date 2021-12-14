@@ -41,5 +41,9 @@ Thanks for this new functionality [@tecracer-theinen](https://github.com/tecrace
 
 ## Packaging
 
+### RHEL 8 Build ID
+
+Chef Infra Client packages no longer install a build ID file that would prevent installing other Chef packages such as Infra Server or Workstation.
+
 ## Security
 

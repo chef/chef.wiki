@@ -31,6 +31,11 @@ Ohai has been improved to provide more information in the `node['vmware']` attri
 }
 ```
 
+The Chef Infra language has also been extended with two new helpers for detecting what VMware hypervisor a guest is running on:
+
+* `vmware_desktop?`: Determine if the current node is virtualized on VMware Desktop (Fusion/Player/Workstation).
+* `vmware_vsphere?`: Determine if the current node is virtualized on VMware vSphere (ESX).
+
 Thanks for this new functionality [@tecracer-theinen](https://github.com/tecracer-theinen)!
 
 ## Packaging
@@ -38,6 +43,4 @@ Thanks for this new functionality [@tecracer-theinen](https://github.com/tecrace
 ### RHEL 8 Build ID
 
 Chef Infra Client packages no longer install a build ID file that would prevent installing other Chef packages such as Infra Server or Workstation.
-
-## Security
 

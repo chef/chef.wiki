@@ -3,6 +3,38 @@
 - Resolved a failure in `windows_feature_powershell` introduced in Chef Infra Client 17.8
 - The `full` property has been removed from the `homebrew_tap` resource as homebrew no longer supports the `--full` option and using this property would cause homebrew to fail.
 
+## Secrets Manager Integrations
+
+### HashiCorp Vault AppRole Support
+
+The `secrets` helper now supports fetching secrets from HashiCorp Vault using AppRole Authentication.
+
+Fetching secret data using an AppRole ID and an associated AppRole Secret ID:
+
+```ruby
+secret(name: 'secret/example',
+      service: :hashi_vault,
+      config: {
+        vault_addr: 'vault.example.com',
+        auth_method: :approle,
+        approle_id: "11111111-abcd-1111-abcd-111111111111",
+        approle_secret_id: "22222222-abcd-2222-abcd-222222222222"
+      })
+```
+
+Fetching secret data using a token along with an AppRole name which will create a Secret ID associated to the AppRole:
+
+```ruby
+secret(name: 'secret/example',
+      service: :hashi_vault,
+      config: {
+        vault_addr: 'vault.example.com',
+        auth_method: :approle,
+        approle_name: "my-approle",
+        token: '123456'
+      })
+```
+
 ## System Detection
 
 ### Improved VMware detection

@@ -2,12 +2,6 @@
 
 - Resolved a failure in `windows_feature_powershell` introduced in Chef Infra Client 17.8
 
-## Compliance Phase Improvements
-
-## New Resources
-
-## Resource Updates
-
 ## System Detection
 
 ### Improved VMware detection

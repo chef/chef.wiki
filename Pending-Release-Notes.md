@@ -1,6 +1,7 @@
 ## Bug Fixes
 
 - Resolved a failure in `windows_feature_powershell` introduced in Chef Infra Client 17.8
+- The `full` property has been removed from the `homebrew_tap` resource as homebrew no longer supports the `--full` option and using this property would cause homebrew to fail.
 
 ## System Detection
 

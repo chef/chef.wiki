@@ -1,7 +1,7 @@
 ## Bug Fixes
 
 - Resolved a failure in `windows_feature_powershell` introduced in Chef Infra Client 17.8
-- The `full` property has been removed from the `homebrew_tap` resource as homebrew no longer supports the `--full` option and using this property would cause homebrew to fail.
+- Removed the `full` property from the `homebrew_tap` resource. Homebrew no longer supports the `--full` option, and attempting to use it causes homebrew to fail.
 
 ## Secrets Manager Integrations
 
@@ -22,7 +22,7 @@ secret(name: 'secret/example',
       })
 ```
 
-Fetching secret data using a token along with an AppRole name which will create a Secret ID associated to the AppRole:
+Fetching secret data using a token and an AppRole name creates a Secret ID associated to with that AppRole:
 
 ```ruby
 secret(name: 'secret/example',
@@ -39,7 +39,8 @@ secret(name: 'secret/example',
 
 ### Improved VMware detection
 
-Ohai has been improved to provide more information in the `node['vmware']` attribute. Hypervisor information will now be collected on Windows guests and new `node['vmware']['host']` and `node['vmware']['guest']` attributes provide additional information on the hypervisor and the running version of the VMware Tools package. For example on a VM running on VMware vSphere you will now receive the following information in `node['vmware']`:
+Ohai now collects hypervisor information on Windows guests and provides more information in the `node['vmware']` attribute.
+The properties `node['vmware']['host']` and `node['vmware']['guest']` provide more information about the hypervisor and the running version of the VMware Tools package. For example, you can use `node['vmware'] to get information about VM running on VMware vSphere:
 
 ```json
 {
@@ -64,7 +65,7 @@ Ohai has been improved to provide more information in the `node['vmware']` attri
 }
 ```
 
-The Chef Infra language has also been extended with two new helpers for detecting what VMware hypervisor a guest is running on:
+The Chef Infra language also has two new helpers for detecting the guest VMware hypervisor:
 
 * `vmware_desktop?`: Determine if the current node is virtualized on VMware Desktop (Fusion/Player/Workstation).
 * `vmware_vsphere?`: Determine if the current node is virtualized on VMware vSphere (ESX).
@@ -75,5 +76,5 @@ Thanks for this new functionality [@tecracer-theinen](https://github.com/tecrace
 
 ### RHEL 8 Build ID
 
-Chef Infra Client packages no longer install a build ID file that would prevent installing other Chef packages such as Infra Server or Workstation.
+Chef Infra Client packages no longer install a build ID file that prevents installing other Chef packages such as Infra Server or Workstation.
 

@@ -1,7 +1,6 @@
 ## Bug Fixes
 
 - Resolved a failure in `windows_feature_powershell` introduced in Chef Infra Client 17.8
-- Removed the `full` property from the `homebrew_tap` resource. Homebrew no longer supports the `--full` option, and attempting to use it causes homebrew to fail.
 
 ## Secrets Manager Integrations
 
@@ -34,6 +33,113 @@ secret(name: 'secret/example',
         token: '123456'
       })
 ```
+
+## Resource Updates
+
+### homebrew_tap
+
+The `homebrew_tap` resource has been updated to remove the `full` property. Homebrew no longer supports the `--full` option, and attempting to use it causes homebrew to fail.
+
+### yum_package
+
+The `yum_package` has received extensive refactoring to align functionality with `dnf_package` and expand the ways in which package names and versions can be provided.
+
+The following ways of calling `yum_package` with a single name argument have been fixed and are now supported:
+
+```ruby
+yum_package "ypbind-3:1.37.1"
+yum_package "ypbind-3:1.37.1-9.el7"
+```
+
+The following ways of calling `yum_package` with a single name argument are still supported:
+
+```ruby
+yum_package "ypbind-1.37.1"
+yum_package "ypbind-1.37*"
+yum_package "ypbind-1.37.1-*"
+yum_package "ypbind-1.37*-*"
+yum_package "ypbind-*:1.37.1-*"
+yum_package "ypbind-*:1.37*-*"
+yum_package "ypbind-1.37.1-9.el7"
+yum_package "ypbind-1.37*-9.el7"
+yum_package "ypbind-1.37.1-9.*"
+```
+
+The following ways of calling `yum_package` with a version property do not properly match candidate versions (due to support in the underlying yum libraries) and will fail:
+
+```ruby
+yum_package "ypbind-3:1.37*-9.el7"
+yum_package "ypbind-3:1.37.*"
+yum_package "ypbind-3:1.37.1-9.*"
+```
+
+The following ways of calling `yum_package` with a version property have been fixed and are now supported:
+
+```ruby
+yum_package "ypbind" do
+  version "1.37*"
+end
+
+yum_package "ypbind" do
+  version "1.37.1-*"
+end
+
+yum_package "ypbind" do
+  version "1.37*-*"
+end
+
+yum_package "ypbind" do
+  version "3:1.37.*"
+end
+
+yum_package "ypbind" do
+  version "3:1.37.1-9.el7"
+end
+
+yum_package "ypbind" do
+  version "3:1.37*-9.el7"
+end
+
+yum_package "ypbind" do
+  version "*:1.37.1-*"
+end
+
+yum_package "ypbind" do
+  version "*:1.37*-*"
+end
+
+yum_package "ypbind" do
+  version "1.37.1-9.el7"
+end
+
+yum_package "ypbind" do
+  version "1.37*-9.el7"
+end
+
+yum_package "ypbind" do
+  version "1.37.1-9.*"
+end
+
+yum_package "ypbind" do
+  version "3:1.37.1-9.*"
+end
+```
+
+The following ways of calling` yum_package` with a version property were not idempotent and that has been fixed (there was previously no way to correctly use the version property of the `yum_package` resource and have it behave idempotently):
+
+```ruby
+yum_package "ypbind" do
+  version "1.37.1"
+end
+
+yum_package "ypbind" do
+  version "3:1.37.1"
+end
+```
+
+Users are highly encouraged to always provide the full EVR (epoch-version-release) of an RPM as the chef version since omitting the epoch is ambiguous and rpm/yum/dnf libraries tend to assume zero when omitted. Even though the version with the epoch and release omitted is accepted by the underlying yum libraries (`1.37.1`), it is highly recommended to never rely on being able to omit the epoch. Omitting the release is also not a best practice, but may be required due to the convention of embedding the distro string in the release. Using a glob in the release may be useful.
+
+The same fixes apply to the `:upgrade` action.  The `:remove` action may have been similarly fixed and many additional tests have been added to the test suite around idempotency and correctness.
 
 ## System Detection
 

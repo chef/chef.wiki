@@ -137,7 +137,7 @@ yum_package "ypbind" do
 end
 ```
 
-Users are highly encouraged to always provide the full EVR (epoch-version-release) of an RPM as the chef version since omitting the epoch is ambiguous and rpm/yum/dnf libraries tend to assume zero when omitted. Even though the version with the epoch and release omitted is accepted by the underlying yum libraries (`1.37.1`), it is highly recommended to never rely on being able to omit the epoch. Omitting the release is also not a best practice, but may be required due to the convention of embedding the distro string in the release. Using a glob in the release may be useful.
+Users are highly encouraged to always provide the full EVR (epoch-version-release) of an RPM as the chef version since omitting the epoch is ambiguous and rpm/yum/dnf libraries tend to assume zero when omitted. Even though the version with the epoch and release omitted is accepted by the underlying yum libraries (`1.37.1`), it is highly recommended to never rely on being able to omit the epoch. Omitting the release is also not a best practice, but may be required due to the convention of embedding the distro string in the release.
 
 The same fixes apply to the `:upgrade` action.  The `:remove` action may have been similarly fixed and many additional tests have been added to the test suite around idempotency and correctness.
 

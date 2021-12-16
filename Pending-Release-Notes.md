@@ -65,7 +65,7 @@ yum_package "ypbind-1.37*-9.el7"
 yum_package "ypbind-1.37.1-9.*"
 ```
 
-The following ways of calling `yum_package` with a version property do not properly match candidate versions (due to support in the underlying yum libraries) and will fail:
+The following ways of calling `yum_package` with a single named argument do not properly match candidate versions (due to support in the underlying yum libraries) and will fail:
 
 ```ruby
 yum_package "ypbind-3:1.37*-9.el7"
@@ -79,49 +79,29 @@ The following ways of calling `yum_package` with a version property have been fi
 yum_package "ypbind" do
   version "1.37*"
 end
-
 yum_package "ypbind" do
   version "1.37.1-*"
 end
-
 yum_package "ypbind" do
   version "1.37*-*"
 end
-
-yum_package "ypbind" do
-  version "3:1.37.*"
-end
-
 yum_package "ypbind" do
   version "3:1.37.1-9.el7"
 end
-
-yum_package "ypbind" do
-  version "3:1.37*-9.el7"
-end
-
 yum_package "ypbind" do
   version "*:1.37.1-*"
 end
-
 yum_package "ypbind" do
   version "*:1.37*-*"
 end
-
 yum_package "ypbind" do
   version "1.37.1-9.el7"
 end
-
 yum_package "ypbind" do
   version "1.37*-9.el7"
 end
-
 yum_package "ypbind" do
   version "1.37.1-9.*"
-end
-
-yum_package "ypbind" do
-  version "3:1.37.1-9.*"
 end
 ```
 
@@ -134,6 +114,20 @@ end
 
 yum_package "ypbind" do
   version "3:1.37.1"
+end
+```
+
+The following ways of calling `yum_package` with a version property do not properly match candidate versions (due to support in the underlying yum libraries) and will fail:
+
+```ruby
+yum_package "ypbind" do
+  version "3:1.37*-9.el7"
+end
+yum_package "ypbind" do
+  version "3:1.37.*"
+end
+yum_package "ypbind" do
+  version "3:1.37.1-9.*"
 end
 ```
 

@@ -1,12 +1,12 @@
 ## Bug Fixes
 
-- Resolved a failure in `windows_feature_powershell` introduced in Chef Infra Client 17.8
+- Resolved a failure in the `windows_feature_powershell` resource introduced in Chef Infra Client 17.8.
 
 ## Secrets Manager Integrations
 
 ### HashiCorp Vault AppRole Support
 
-The `secrets` helper now supports fetching secrets from HashiCorp Vault using AppRole Authentication.
+The `secrets` helper now supports fetching secrets from HashiCorp Vault using AppRole authentication.
 
 Fetching secret data using an AppRole ID and an associated AppRole Secret ID:
 
@@ -21,7 +21,7 @@ secret(name: 'secret/example',
       })
 ```
 
-Fetching secret data using a token and an AppRole name creates a Secret ID associated to with that AppRole:
+Fetching secret data using a token and an AppRole name creates a SecretID associated with that AppRole:
 
 ```ruby
 secret(name: 'secret/example',
@@ -38,11 +38,11 @@ secret(name: 'secret/example',
 
 ### homebrew_tap
 
-The `homebrew_tap` resource has been updated to remove the `full` property. Homebrew no longer supports the `--full` option, and attempting to use it causes homebrew to fail.
+Updated the `homebrew_tap` resource to remove the `full` property. Homebrew no longer supports the `--full` option, and attempting to use it causes Homebrew to fail.
 
 ### yum_package
 
-The `yum_package` has received extensive refactoring to align functionality with `dnf_package` and expand the ways in which package names and versions can be provided.
+The `yum_package` resource has received extensive refactoring to align its functionality with the `dnf_package` resource and expand how package names and versions can be provided.
 
 The following ways of calling `yum_package` with a single name argument have been fixed and are now supported:
 
@@ -51,7 +51,7 @@ yum_package "ypbind-3:1.37.1"
 yum_package "ypbind-3:1.37.1-9.el7"
 ```
 
-The following ways of calling `yum_package` with a single name argument are still supported:
+The following ways of calling `yum_package` with a single named argument are still supported:
 
 ```ruby
 yum_package "ypbind-1.37.1"
@@ -65,7 +65,7 @@ yum_package "ypbind-1.37*-9.el7"
 yum_package "ypbind-1.37.1-9.*"
 ```
 
-The following ways of calling `yum_package` with a single named argument do not properly match candidate versions (due to support in the underlying yum libraries) and will fail:
+The following ways of calling `yum_package` with a single named argument do not properly match candidate versions (due to support in the underlying YUM libraries) and will fail:
 
 ```ruby
 yum_package "ypbind-3:1.37*-9.el7"
@@ -105,7 +105,7 @@ yum_package "ypbind" do
 end
 ```
 
-The following ways of calling` yum_package` with a version property were not idempotent and that has been fixed (there was previously no way to correctly use the version property of the `yum_package` resource and have it behave idempotently):
+The following ways of calling `yum_package` with a version property were not idempotent and that has been fixed (there was previously no way to correctly use the version property of the `yum_package` resource and have it behave idempotently):
 
 ```ruby
 yum_package "ypbind" do
@@ -131,9 +131,9 @@ yum_package "ypbind" do
 end
 ```
 
-Users are highly encouraged to always provide the full EVR (epoch-version-release) of an RPM as the chef version since omitting the epoch is ambiguous and rpm/yum/dnf libraries tend to assume zero when omitted. Even though the version with the epoch and release omitted is accepted by the underlying yum libraries (`1.37.1`), it is highly recommended to never rely on being able to omit the epoch. Omitting the release is also not a best practice, but may be required due to the convention of embedding the distro string in the release.
+We strongly encourage users to always provide the full epoch, version, and release (EVR) of an RPM since omitting the epoch is ambiguous and the RPM, YUM, and DNF libraries tend to assume zero when the epoch is omitted. Omitting the release is also not a best practice, but may be required due to the convention of embedding the distribution string in the release.
 
-The same fixes apply to the `:upgrade` action.  The `:remove` action may have been similarly fixed and many additional tests have been added to the test suite around idempotency and correctness.
+The same fixes apply to the `:upgrade` action. The `:remove` action may have been similarly fixed, and we have added many additional tests to the test suite around idempotency and correctness.
 
 ## System Detection
 
@@ -167,8 +167,8 @@ The properties `node['vmware']['host']` and `node['vmware']['guest']` provide mo
 
 The Chef Infra language also has two new helpers for detecting the guest VMware hypervisor:
 
-* `vmware_desktop?`: Determine if the current node is virtualized on VMware Desktop (Fusion/Player/Workstation).
-* `vmware_vsphere?`: Determine if the current node is virtualized on VMware vSphere (ESX).
+* `vmware_desktop?`: Determines if the current node is virtualized on VMware Desktop (Fusion/Player/Workstation).
+* `vmware_vsphere?`: Determines if the current node is virtualized on VMware vSphere (ESX).
 
 Thanks for this new functionality [@tecracer-theinen](https://github.com/tecracer-theinen)!
 

@@ -6,7 +6,7 @@
 
 ### InSpec 4.52.9
 
-InSpec has been updated from 4.50.3 to 4.52.9 with the following improvements:
+Updated InSpec from 4.50.3 to 4.52.9 with the following improvements:
 
 - Added remote target support for Alpine Linux.
 - Added the ability to specify a proxy as a parameter in the http resource.

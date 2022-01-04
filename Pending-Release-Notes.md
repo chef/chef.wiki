@@ -1,10 +1,7 @@
-## Compliance Phase Improvements
+## Bug Fixes
 
-## New Resources
+- Resolved failures running the `homebrew_tap` resource introduced in 17.9.18. Thanks for this fix [@jweyer8](https://github.com/jweyer8)!
 
-## Resource Updates
+## Enhancements
 
-## Packaging
-
-## Security
-
+- Minor performance improvements

@@ -1,10 +1,3 @@
-## Compliance Phase Improvements
+## Bug Fixes
 
-## New Resources
-
-## Resource Updates
-
-## Packaging
-
-## Security
-
+- Resolved failures using the `archive_file` resource on some `systemd` based Linux distributions.

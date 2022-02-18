@@ -1,3 +1,7 @@
+## Bug Fixes
+
+- Resource subscriptions syntax is now properly validated to provide better error messages.
+
 ## Compliance Phase Improvements
 
 ### Reporter Updates

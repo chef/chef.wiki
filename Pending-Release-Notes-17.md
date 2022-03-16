@@ -1,6 +1,6 @@
 ## Security
 
-- Updated Chef Infra Client to retrieve certificates from the Windows certificate store ([#12426](https://github.com/chef/chef/pull/12426)).
+- PENDING: Updated Chef Infra Client to set/retrieve certificates from the Windows certificate store ([#12426](https://github.com/chef/chef/pull/12426)).
 - Added support to move the client.pem file to secure storage ([#12518](https://github.com/chef/chef/pull/12518)).
 
 ## Improvements

@@ -1,12 +1,18 @@
 ## EOL Updates
-   Chef-16 EOL has been extended to 30 November 2022 from earlier 30 April 2022.
+   Chef-16 EOL has been **extended** to **30 November 2022** from earlier 30 April 2022.
 
 ## Bug Fixes
    - Improves Infra Client run time by reducing execution duration. 
+
      For more details, please refer [PR](https://github.com/chef/chef/pull/12744)
+
+
    - Fixes rendering of `ohai_disabled_plugins` and `ohai_optional_plugins` properties in the `client.rb` template. 
+
      Thanks @jasonwbarnett
+
      For details about the issue [refer](https://github.com/chef/chef/issues/12816)
+
      For details about the fix [refer](https://github.com/chef/chef/pull/12827)
 
 ## Compliance Phase Improvements

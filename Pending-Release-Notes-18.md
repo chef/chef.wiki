@@ -2,7 +2,10 @@
 
 
 ## New Resources
-* [PR #12755 REST Resource Support](https://github.com/chef/chef/pull/12755)
+
+### REST Resource
+
+Added with [PR #12755](https://github.com/chef/chef/pull/12755)
 
 This creates a resource partial that can be used in a custom resource like this:
 

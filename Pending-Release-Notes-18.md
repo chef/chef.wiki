@@ -70,9 +70,10 @@ This also extends the use partial declaration to pull `core::` partials out of `
 * chef_client_config: ensure config property directories exist [#12416](https://github.com/chef/chef/pull/12416) 
 
 ## Community PRs
-* Add rubygems_url property to chef_client_config resource [#12724](https://github.com/chef/chef/pull/12724) 
-* avoid coercion to block for new plist file content, fix adding a new dictionary [#12680](https://github.com/chef/chef/pull/12680) 
-* Add OMNITRUCK_URL dist constant [#12654](https://github.com/chef/chef/pull/12654) 
+* Add rubygems_url property to chef_client_config resource [#12724](https://github.com/chef/chef/pull/12724) Thanks to ([DecoyJoe](https://github.com/DecoyJoe))
+* avoid coercion to block for new plist file content, fix adding a new dictionary [#12680](https://github.com/chef/chef/pull/12680) Thanks to ([jazaval](https://github.com/jazaval)) 
+* Add OMNITRUCK_URL dist constant [#12654](https://github.com/chef/chef/pull/12654) Thanks to ([ramereth](https://github.com/ramereth))
+
 
 ## Bug fixes
 * Fixed sensitive properties unsuppressed content issue. PR [#13014](https://github.com/chef/chef/pull/13014) Issue [#12359](https://github.com/chef/chef/issues/12359)

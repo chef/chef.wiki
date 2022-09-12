@@ -1,6 +1,6 @@
 ## REST Operations Resource Support
 
-Added REST operations to the resources DSL. [PR #12755](https://github.com/chef/chef/pull/12755)
+Added REST operations to the resources DSL. ([#12755](https://github.com/chef/chef/pull/12755))
 
 This allows you to create a resource partial that can be used in a custom resource like this:
 

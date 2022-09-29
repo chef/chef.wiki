@@ -1,4 +1,6 @@
-## Note Chef-18.0.155 is a release candidate.
+## Note:
+
+Chef-18.0.155 is a release candidate.
 
 ## REST Operations Resource Support
 

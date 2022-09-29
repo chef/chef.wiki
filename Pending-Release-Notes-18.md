@@ -1,3 +1,5 @@
+## Note Chef-18.0.155 is a release candidate.
+
 ## REST Operations Resource Support
 
 Added REST operations to the resources DSL. ([#12755](https://github.com/chef/chef/pull/12755))
@@ -154,3 +156,6 @@ Certificates have a 90-day lifespan. If a certificate is expiring, Infra Client 
 - Resolved failures when running the audit-enforcer reporter. ([#12595](https://github.com/chef/chef/pull/12595))
 - Introduced a new compliance-enforcer reporter as an alias to the audit-enforcer. This forces the Infra Client run to fail if the Compliance Phase fails. ([#12595](https://github.com/chef/chef/pull/12595))
 - The `subscribes` property in a resource will now validate an incorrectly formated resource call. ([#12525](https://github.com/chef/chef/pull/12525))
+
+## Known issues:
+- Chef-18.0.155 is currently unavailable for Aix 7.3, Solaris and Windows 2012 platforms. These would be supported with the GA release.

@@ -140,6 +140,7 @@ Certificates have a 90-day lifespan. If a certificate is expiring, Infra Client 
 - diff-lcs to not 1.4.0 and < 1.6.0 ([#12534](https://github.com/chef/chef/pull/12534))
 - Windows versions are now built on Universal CRT ([#12959](https://github.com/chef/chef/pull/12959))
 - Use new msys2-based development kit for Windows ([#13097](https://github.com/chef/chef/pull/13097))
+- inspec 4.23 -> 5.18.14 ([#13144](https://github.com/chef/chef/pull/13144))
 
 ## Bug Fixes
 

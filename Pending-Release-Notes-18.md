@@ -2,6 +2,9 @@
 
 Chef-18.0.169 - AIX version still uses Ruby 3.0
 
+## Known Issues:
+- FIPS support on Windows: Shortly before the Chef final GA build of Client 18 an issue was discovered with FIPS support for windows. We are currently investigating the root cause and correcting the issue. However please note FIPS support will not be available in the initial GA (18.0) version for Windows (all versions). We have prioritized the remediation for this issue and FIPS support will be released in the next minor version of Chef Infra Client 18.1. The date of issuance for Chef Infra Client 18.1 with FIPS support is under review and will be updated on all major communicates channels when established.
+
 ## REST Operations Resource Support
 
 Added REST operations to the resources DSL. ([#12755](https://github.com/chef/chef/pull/12755))
@@ -161,6 +164,3 @@ Certificates have a 90-day lifespan. If a certificate is expiring, Infra Client 
 - The `subscribes` property in a resource will now validate an incorrectly formatted resource call. ([#12525](https://github.com/chef/chef/pull/12525))
 - Fixes bug in compare_user on linux systems.([13223](https://github.com/chef/chef/pull/13223)) - Shoutout to [fretb](https://github.com/fretb) from the community!
 - Fixes missing require and small error in REST implementation([13066](https://github.com/chef/chef/pull/13066)) - Shoutout to [tecracer-theinen](https://github.com/tecracer-theinen) from the community!
-
-## Known Issues:
-- FIPS support on Windows: Shortly before the Chef final GA build of Client 18 an issue was discovered with FIPS support for windows. We are currently investigating the root cause and correcting the issue. However please note FIPS support will not be available in the initial GA (18.0) version for Windows (all versions). We have prioritized the remediation for this issue and FIPS support will be released in the next minor version of Chef Infra Client 18.1. The date of issuance for Chef Infra Client 18.1 with FIPS support is under review and will be updated on all major communicates channels when established.

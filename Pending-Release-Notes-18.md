@@ -1,6 +1,6 @@
 ## Note:
 
-Chef-18.0.155 is a release candidate.
+Chef-18.0.169 is generally available 
 
 ## REST Operations Resource Support
 
@@ -163,5 +163,5 @@ Certificates have a 90-day lifespan. If a certificate is expiring, Infra Client 
 - Fixes missing require and small error in REST implementation([13066](https://github.com/chef/chef/pull/13066)) - Shoutout to [tecracer-theinen](https://github.com/tecracer-theinen) from the community!
 
 ## Known Issues:
-- Chef-18.0.155 is currently unavailable for Aix 7.3, Solaris and Windows 2012 platforms. These would be supported with the GA release.
-- Chef-18.0.169 - Shortly before the Chef final GA build of Client 18 an issue was discovered with FIPS support for windows. We are currently investigating the root cause and correcting the issue. However please note FIPS support will not be available in the initial GA (18.0) version for Windows (all versions). We have prioritized the remediation for this issue and FIPS support will be released in the next minor version of Chef Infra Client 18.1. The date of issuance for Chef Infra Client 18.1 with FIPS support is under review and will be updated on all major communicates channels when established.
+- Shortly before the Chef final GA build of Client 18 an issue was discovered with FIPS support for windows. We are currently investigating the root cause and correcting the issue. However please note FIPS support will not be available in the initial GA (18.0) version for Windows (all versions). We have prioritized the remediation for this issue and FIPS support will be released in the next minor version of Chef Infra Client 18.1. The date of issuance for Chef Infra Client 18.1 with FIPS support is under review and will be updated on all major communicates channels when established.
+- AIX version still uses Ruby 3.0

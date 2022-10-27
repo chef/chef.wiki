@@ -31,7 +31,7 @@ In Chef Infra Client 16, we introduced unified mode allowing you to collapse the
 
 ### Potential Breaking Change
 
-If your custom resource have specific compile/converge phase behaviors, please test them for compatibility. 
+If your custom resources have specific compile/converge phase behaviors, please test them for compatibility. 
 
 ## Note:
 

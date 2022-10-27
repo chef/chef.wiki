@@ -160,6 +160,7 @@ Certificates have a 90-day lifespan. If a certificate is expiring, Infra Client 
 - Introduced a new compliance-enforcer reporter as an alias to the audit-enforcer. This forces the Infra Client run to fail if the Compliance Phase fails. ([#12595](https://github.com/chef/chef/pull/12595))
 - The `subscribes` property in a resource will now validate an incorrectly formatted resource call. ([#12525](https://github.com/chef/chef/pull/12525))
 - Fixes bug in compare_user on linux systems.([13223](https://github.com/chef/chef/pull/13223)) - Shoutout to [fretb](https://github.com/fretb) from the community!
+- Fixes missing require and small error in REST implementation([13066](https://github.com/chef/chef/pull/13066)) - Shoutout to [tecracer-theinen](https://github.com/tecracer-theinen) from the community!
 
 ## Known Issues:
 - Chef-18.0.155 is currently unavailable for Aix 7.3, Solaris and Windows 2012 platforms. These would be supported with the GA release.

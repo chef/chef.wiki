@@ -31,7 +31,7 @@ In Chef Infra Client 16, we introduced unified mode allowing you to collapse the
 
 ### Potential Breaking Change
 
-If your custom resources have specific compile/converge phase behaviors, please test them for compatibility. 
+If your custom resources have specific compile/converge phase behaviors, please test them for compatibility.  For more information, see the (Out of Order Execution)[https://docs.chef.io/unified_mode/#out-of-order-execution] section of the Unified Mode documentation.
 
 ## Note:
 

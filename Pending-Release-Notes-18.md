@@ -32,9 +32,9 @@ If your custom resources have specific compile/converge phase behaviors, please 
 Chef-18.0.169 - While other platforms are now using Ruby 3.1, AIX is still using Ruby 3.0.
 
 # Known Issues:
-FIPS support on Windows: Shortly before the Chef final GA build of Client 18 an issue was discovered with FIPS support for windows. We are currently investigating the root cause and correcting the issue. However please note FIPS support will not be available in the initial GA (18.0) version for Windows (all versions). We have prioritized the remediation for this issue and FIPS support will be released in the next minor version of Chef Infra Client 18.1. The date of issuance for Chef Infra Client 18.1 with FIPS support is under review and will be updated on all major communicates channels when established.
+* FIPS support on Windows: Shortly before the Chef final GA build of Client 18 an issue was discovered with FIPS support for windows. We are currently investigating the root cause and correcting the issue. However please note FIPS support will not be available in the initial GA (18.0) version for Windows (all versions). We have prioritized the remediation for this issue and FIPS support will be released in the next minor version of Chef Infra Client 18.1. The date of issuance for Chef Infra Client 18.1 with FIPS support is under review and will be updated on all major communicates channels when established.
 
-Chef-18 includes not support for effortless on stable build 18.0.169.
+* Chef-18 does not include support for effortless on windows for the stable build 18.0.169.
 
 # New Resources
 selinux_boolean

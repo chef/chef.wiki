@@ -74,10 +74,10 @@ The user resource now has expire_date and inactive properties on Linux systems t
 # Secrets Manager Integration
 The [Secrets Management Integration helper 1](https://docs.chef.io/infra_language/secrets/) is now a fully supported feature. The Secrets Management Integration helper allows you to fetch secrets from the following secrets management systems within your Infra recipes or resources:
 
-- AWS Secrets Manager
-- Akeyless Vault
-- Azure Key Vault
-- HashiCorp Vault
+* AWS Secrets Manager
+* Akeyless Vault
+* Azure Key Vault
+* HashiCorp Vault
 
 # Platform Support Updates
 ## AIX 7.3
@@ -109,31 +109,31 @@ This creates a PFX certificate, extracts a public key from the certificate and s
 Certificates have a 90-day lifespan. If a certificate is expiring, Infra Client will automatically generate a new one and store it in the local certificate store, and then generate and replace the older public key on the Infra Server. ([#12910](https://github.com/chef/chef/pull/12910)) ([#12640](https://github.com/chef/chef/pull/12640)) ([#12426](https://github.com/chef/chef/pull/12426)) ([#12518](https://github.com/chef/chef/pull/12518))
 
 # Updated Components
-license_scout 1.0 -> 1.3 ([#12992](https://github.com/chef/chef/pull/12992))
-ncurses 5.9 -> 6.3 ([#12953](https://github.com/chef/chef/pull/12953))
-libxml2 2.9.10 -> 2.9.13 ([#12752](https://github.com/chef/chef/pull/12752))
-libxslt 1.1.14 -> 1.1.15 ([#12752](https://github.com/chef/chef/pull/12752))
-win32-api 1.5.3 -> 1.5 to allow for the latest releases ([#12614](https://github.com/chef/chef/pull/12614))
-diff-lcs to not 1.4.0 and < 1.6.0 ([#12534](https://github.com/chef/chef/pull/12534))
-Windows versions are now built on Universal CRT ([#12959](https://github.com/chef/chef/pull/12959))
-Use new msys2-based development kit for Windows ([#13097](https://github.com/chef/chef/pull/13097))
-inspec 4.23 -> 5.18.14 ([#13144](https://github.com/chef/chef/pull/13144))
+* license_scout 1.0 -> 1.3 ([#12992](https://github.com/chef/chef/pull/12992))
+* ncurses 5.9 -> 6.3 ([#12953](https://github.com/chef/chef/pull/12953))
+* libxml2 2.9.10 -> 2.9.13 ([#12752](https://github.com/chef/chef/pull/12752))
+* libxslt 1.1.14 -> 1.1.15 ([#12752](https://github.com/chef/chef/pull/12752))
+* win32-api 1.5.3 -> 1.5 to allow for the latest releases ([#12614](https://github.com/chef/chef/pull/12614))
+* diff-lcs to not 1.4.0 and < 1.6.0 ([#12534](https://github.com/chef/chef/pull/12534))
+* Windows versions are now built on Universal CRT ([#12959](https://github.com/chef/chef/pull/12959))
+* Use new msys2-based development kit for Windows ([#13097](https://github.com/chef/chef/pull/13097))
+* inspec 4.23 -> 5.18.14 ([#13144](https://github.com/chef/chef/pull/13144))
 
 # Bug Fixes
-Fixed the chef_client_config resource to properly return the datacollector parameters. ([#12732](https://github.com/chef/chef/pull/12732))
-Fixed the zypper-package resource so it correctly handles packages specified in the source property. ([#12182](https://github.com/chef/chef/pull/12182))
-Fixed the plist resource so it will correctly generate a new file using the file resource. ([#12680](https://github.com/chef/chef/pull/12680)). Thanks ([jazaval](https://github.com/jazaval))!
-Fixed the mount resource so it can handle spaces in a file path. ([#11626](https://github.com/chef/chef/pull/11626))
-Fixed the crod_d resource so it will accept a space in the name of the resource block. ([#12377](https://github.com/chef/chef/pull/12377))
-Fixed the locale resource regenerated all installed locales on every Chef Infra run. ([#12833](https://github.com/chef/chef/pull/12833))
-Fixed an issue when specifying a package version when using the yum_package resource. ([#12657](https://github.com/chef/chef/pull/12657))
-Fixed missing X-Vault-AWS-IAM-Server-ID header in the Secrets Management Integration helper when using AWS IAM to fetch secrets from HashiCorp Vault. ([#12956](https://github.com/chef/chef/pull/12956))
-Improved error message when using knife upload to upload a file with a syntax error to chef-zero. ([#11678](https://github.com/chef/chef/pull/11678))
-Fixed bug where ChefSpec fails to load Compliance Profiles in Compliance Phase that contain an InSpec profile. ([#12830](https://github.com/chef/chef/pull/12830))
-Fixed a performance issue when reading attributes from nodes. ([#12742](https://github.com/chef/chef/pull/12742))
-Fixed an issue where a PEM file was not generated when a new user is created with knife user create. ([#12619](https://github.com/chef/chef/pull/12619))
-Resolved failures when running the audit-enforcer reporter. ([#12595](https://github.com/chef/chef/pull/12595))
-Introduced a new compliance-enforcer reporter as an alias to the audit-enforcer. This forces the Infra Client run to fail if the Compliance Phase fails. ([#12595](https://github.com/chef/chef/pull/12595))
-The subscribes property in a resource will now validate an incorrectly formatted resource call. ([#12525](https://github.com/chef/chef/pull/12525))
-Fixes bug in compare_user on linux systems.([13223](https://github.com/chef/chef/pull/13223)) - Shoutout to [fretb](https://github.com/fretb) from the community!
-Fixes missing require and small error in REST implementation([13066](https://github.com/chef/chef/pull/13066)) - Shoutout to [tecracer-theinen](https://github.com/tecracer-theinen) from the community!
+* Fixed the chef_client_config resource to properly return the datacollector parameters. ([#12732](https://github.com/chef/chef/pull/12732))
+* Fixed the zypper-package resource so it correctly handles packages specified in the source property. ([#12182](https://github.com/chef/chef/pull/12182))
+* Fixed the plist resource so it will correctly generate a new file using the file resource. ([#12680](https://github.com/chef/chef/pull/12680)). Thanks ([jazaval](https://github.com/jazaval))!
+* Fixed the mount resource so it can handle spaces in a file path. ([#11626](https://github.com/chef/chef/pull/11626))
+* Fixed the crod_d resource so it will accept a space in the name of the resource block. ([#12377](https://github.com/chef/chef/pull/12377))
+* Fixed the locale resource regenerated all installed locales on every Chef Infra run. ([#12833](https://github.com/chef/chef/pull/12833))
+* Fixed an issue when specifying a package version when using the yum_package resource. ([#12657](https://github.com/chef/chef/pull/12657))
+* Fixed missing X-Vault-AWS-IAM-Server-ID header in the Secrets Management Integration helper when using AWS IAM to fetch secrets from HashiCorp Vault. ([#12956](https://github.com/chef/chef/pull/12956))
+* Improved error message when using knife upload to upload a file with a syntax error to chef-zero. ([#11678](https://github.com/chef/chef/pull/11678))
+* Fixed bug where ChefSpec fails to load Compliance Profiles in Compliance Phase that contain an InSpec profile. ([#12830](https://github.com/chef/chef/pull/12830))
+* Fixed a performance issue when reading attributes from nodes. ([#12742](https://github.com/chef/chef/pull/12742))
+* Fixed an issue where a PEM file was not generated when a new user is created with knife user create. ([#12619](https://github.com/chef/chef/pull/12619))
+* Resolved failures when running the audit-enforcer reporter. ([#12595](https://github.com/chef/chef/pull/12595))
+* Introduced a new compliance-enforcer reporter as an alias to the audit-enforcer. This forces the Infra Client run to fail if the Compliance Phase fails. ([#12595](https://github.com/chef/chef/pull/12595))
+* The subscribes property in a resource will now validate an incorrectly formatted resource call. ([#12525](https://github.com/chef/chef/pull/12525))
+* Fixes bug in compare_user on linux systems.([13223](https://github.com/chef/chef/pull/13223)) - Shoutout to [fretb](https://github.com/fretb) from the community!
+* Fixes missing require and small error in REST implementation([13066](https://github.com/chef/chef/pull/13066)) - Shoutout to [tecracer-theinen](https://github.com/tecracer-theinen) from the community!

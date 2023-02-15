@@ -5,6 +5,23 @@
    * Fixed indentation of condition for disabling repos.([#13529](https://github.com/chef/chef/pull/13529))
 
 ## Packaging
+   * Bundled `addressable` updated from 2.8.0 to 2.8.1
+   * Bundled `concurrent-ruby` updated from 1.1.10 to 1.2.0
+   * Bundled `erubi` updated from 1.10.0 to 1.12.0
+   * Bundled `highline` updated from 2.0.3 to 2.1.0
+   * Bundled `json` updated from 2.6.1 to 2.6.3
+   * Bundled `logging` updated from 2.3.0 to 2.3.1
+   * Bundled `mixlib-config` updated from 3.0.9 to 3.0.17
+   * Bundled `multipart-post` updated from 2.1.1 to 2.3.0
+   * Bundled `net-scp` updated from 3.0.0 to 2.0.0
+   * Bundled `net-ssh` updated from 6.1.0 to 5.2.0
+   * Bundled `parser` updated from 3.1.2.0 to 3.2.0.0
+   * Bundled `public_suffix` updated from  4.0.7 to 5.0.1
+   * Bundled `regexp_parser` updated from 2.3.1 to 2.6.2
+   * Bundled `rspec-expectations` updated from 3.11.0 to 3.11.1
+   * Bundled `train-core` updated from 3.9.2 to 3.2.0
+   * Bundled `webmock` updated from 3.14.0 to 3.18.1
+   * Bundled `webrick` updated from 1.7.0 to 1.8.1 
 
 ## Security
 

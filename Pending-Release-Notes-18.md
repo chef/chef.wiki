@@ -1,3 +1,8 @@
+
+-----------------------------------------------------------------------------------------
+## **NOTE**:&nbsp;&nbsp;This release does not have Infra Client packages for AIX systems
+-----------------------------------------------------------------------------------------
+ 
 ## New Resources
 
 ### selinux_user and selinux_login resources

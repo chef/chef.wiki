@@ -1,7 +1,5 @@
 
------------------------------------------------------------------------------------------
-## **NOTE**:&nbsp;&nbsp;This release does not have Infra Client packages for AIX systems
------------------------------------------------------------------------------------------
+**NOTE**: This release does not include Infra Client packages for AIX systems.
  
 ## New Resources
 
@@ -29,12 +27,20 @@ Updated the `associated_bundle_identifiers` property in the macOS [**launchd** r
 
 Updated the [apt_repository resource](https://docs.chef.io/resources/apt_repository/) so that the apt-keys are updated if the expiration of a key is updated without changing the fingerprint. Thanks [tmccombs](https://github.com/tmccombs)! ([#13535](https://github.com/chef/chef/pull/13535)).
 
+## Packaging
+
+This release does not include Infra Client packages for AIX systems.
+
 ## Security
 
 ### Test Certificates
 
-As part of ongoing work, we updated new Digicert-based certificates for testing. These need to be updated sporadically and we're updating you here in case this impacts your own testing. ([#13625](https://github.com/chef/chef/pull/13625))
+As part of ongoing work, we updated new Digicert-based certificates for testing. These need to be updated sporadically, and we're updating you here in case this impacts your own testing. ([#13625](https://github.com/chef/chef/pull/13625))
 
 ### Windows Certificates
 
-We introduced a feature for Windows admins to allow them to store the Chef Infra Client private key in the certificate store. However, it did not allow for the scenario where two or more users shared a node, or for the common pattern of having an admin deploy a node and then have that node managed by the System account. This update corrects that. ([#13552](https://github.com/chef/chef/pull/13552))
+We fixed an issue with private keys that are encrypted in the certificate store on a Windows node
+that is under management by two or more users or by an admin and the SYSTEM account.
+The private key could not be decrypted by a user other than the user that bootstrapped the node because the password is user-specific.
+We now use an initialization vector to encrypt the private key, which is stored in the Windows registry.
+This allows multiple users to decrypt a private key. ([#13552](https://github.com/chef/chef/pull/13552))

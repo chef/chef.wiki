@@ -58,7 +58,7 @@ This release does not include Infra Client packages for AIX systems.
 
 ## Bug fixes
 
-Update pre-install script for Chef Omnibus packages to first attempt direct folder deletion. Fall back to existing move-delete strategy only if that doesn't work, likely due to EBUSY error on RHEL ([13562](https://github.com/chef/chef/pull/13562))
+We fixed a bug in the Chef Omnibus pre-install script that sometimes led to EBUSY errors during upgrades.([#13562](https://github.com/chef/chef/pull/13562))
 
 ## Security
 

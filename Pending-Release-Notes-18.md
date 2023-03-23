@@ -38,12 +38,21 @@ This release does not include Infra Client packages for AIX systems.
 * Bundled `aws-sdk-core` updated from `3.168.4` to `3.170.1`
 * Bundled `aws-sdk-kms` updated from `1.61.0` to `1.63.0`
 * Bundled `aws-sdk-s3` updated from `1.117.2` to `1.119.1`
-* Bundled `` updated from `` to ``
-* Bundled `` updated from `` to ``
-* Bundled `` updated from `` to ``
-* Bundled `` updated from `` to ``
-* Bundled `` updated from `` to ``
-* Bundled `` updated from `` to ``
+* Bundled `aws-sdk-secretsmanager` updated from `1.68.0` to `1.73.0`
+* Bundled `chef-vault` updated from `4.1.10` to `4.1.11`
+* Bundled `concurrent-ruby` updated from `1.1.10` to `1.2.2`
+* Bundled `erubi` updated from `1.11.0` to `1.12.0`
+* Bundled `faraday` updated from `1.4.3` to `2.7.4`
+* Bundled `inspec-core-bin` updated from `5.18.14` to `5.21.29`
+* Bundled `mime-types-data` updated from `3.2022.0105` to `3.2023.0218.1`
+* Bundled `multipart-post` updated from `2.2.3` to `2.3.0`
+* Bundled `net-ssh` updated from `7.0.1` to `7.1.0`
+* Bundled `parser` updated from `3.1.3.0` to `3.2.1.1`
+* Bundled `plist` updated from `3.6.0` to `3.7.0`
+* Bundled `rack` updated from `2.2.4` to `2.2.6.4`
+* Bundled `regexp_parser` updated from `2.6.1` to `2.7.0`
+* Bundled `timeout` updated from `0.3.1` to `0.3.2`
+* Bundled `webrick` updated from `1.7.0` to `1.8.1`
 
 ## Security
 

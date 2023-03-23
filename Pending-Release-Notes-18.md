@@ -54,6 +54,9 @@ This release does not include Infra Client packages for AIX systems.
 * Bundled `timeout` updated from `0.3.1` to `0.3.2`
 * Bundled `webrick` updated from `1.7.0` to `1.8.1`
 
+## Bug fixes
+Update pre-install script for Chef Omnibus packages to first attempt direct folder deletion. Fall back to existing move-delete strategy only if that doesn't work, likely due to EBUSY error on RHEL ([13562](https://github.com/chef/chef/pull/13562))
+
 ## Security
 
 ### Test Certificates

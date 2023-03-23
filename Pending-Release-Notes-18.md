@@ -31,6 +31,8 @@ Updated the [apt_repository resource](https://docs.chef.io/resources/apt_reposit
 
 This release does not include Infra Client packages for AIX systems.
 
+### Bundled Dependencies
+
 * Bundled `ohai` updated from `18.0.26` to `18.1.3`
 * Bundled `proxifier (1.0.3)` is replaced with `proxifier2 (1.1.0)`
 * Bundled `inspec-core` updated from `5.18.14` to `5.21.29`
@@ -55,6 +57,7 @@ This release does not include Infra Client packages for AIX systems.
 * Bundled `webrick` updated from `1.7.0` to `1.8.1`
 
 ## Bug fixes
+
 Update pre-install script for Chef Omnibus packages to first attempt direct folder deletion. Fall back to existing move-delete strategy only if that doesn't work, likely due to EBUSY error on RHEL ([13562](https://github.com/chef/chef/pull/13562))
 
 ## Security

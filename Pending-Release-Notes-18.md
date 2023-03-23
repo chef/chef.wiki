@@ -31,6 +31,20 @@ Updated the [apt_repository resource](https://docs.chef.io/resources/apt_reposit
 
 This release does not include Infra Client packages for AIX systems.
 
+* Bundled `ohai` updated from `18.0.26` to `18.1.3`
+* Bundled `proxifier (1.0.3)` is replaced with `proxifier2 (1.1.0)`
+* Bundled `inspec-core` updated from `5.18.14` to `5.21.29`
+* Bundled `aws-partitions` updated from `1.681.0` to `1.731.0`
+* Bundled `aws-sdk-core` updated from `3.168.4` to `3.170.1`
+* Bundled `aws-sdk-kms` updated from `1.61.0` to `1.63.0`
+* Bundled `aws-sdk-s3` updated from `1.117.2` to `1.119.1`
+* Bundled `` updated from `` to ``
+* Bundled `` updated from `` to ``
+* Bundled `` updated from `` to ``
+* Bundled `` updated from `` to ``
+* Bundled `` updated from `` to ``
+* Bundled `` updated from `` to ``
+
 ## Security
 
 ### Test Certificates

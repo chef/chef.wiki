@@ -60,6 +60,8 @@ This release does not include Infra Client packages for AIX systems.
 
 We fixed a bug in the Chef Omnibus pre-install script that sometimes led to EBUSY errors during upgrades.([#13562](https://github.com/chef/chef/pull/13562))
 
+The "`FFI::Yajl`" errors ([#13380](https://github.com/chef/chef/issues/13380)) have been resolved by an [update to `chef-powershell` (chef-powershell-shim#187)](https://github.com/chef/chef-powershell-shim/pull/187)
+
 ## Security
 
 ### Test Certificates

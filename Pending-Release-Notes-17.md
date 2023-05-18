@@ -1,38 +1,10 @@
-## Backports
+## Compliance Phase Improvements
 
-This release backports several features and fixes from Chef Infra Client 18.
+## New Resources
 
-### Resource Updates
-
-This release backports the following resource updates from Chef Infra Client 18:
-
-- Add the `rubygems_url` property to the chef_client_config resource. [#12978](https://github.com/chef/chef/pull/12978)
-- Update the rhsm_register resource so that it flushes the internal package cache after registering with Red Hat Satellite. [#12909](https://github.com/chef/chef/pull/12909)
-
-### Security
-
-This release backports the following security updates from Chef Infra Client 18:
-
-- Add the ability to set a default secret service and secret service configuration. [#12856](https://github.com/chef/chef/pull/12856)
-
-### Bug fixes
-
-This release backports the following bug fixes from Chef Infra Client 18:
-
-- Fix an issue where a PEM file is not generated when a new user created. [#12772](https://github.com/chef/chef/pull/12772)
-- Fix a performance issue when reading attributes from nodes. [#12743](https://github.com/chef/chef/pull/12743)
-- Fix the rendering of `ohai_disabled_plugins` and `ohai_optional_plugins` properties in the client.rb template. [#12826](https://github.com/chef/chef/pull/12826)
-- Fix missing X-Vault-AWS-IAM-Server-ID header in the Secrets Management Integration helper when using AWS IAM to fetch secrets from HashiCorp Vault. [#12957](https://github.com/chef/chef/pull/12957)
-- Fix the locale resource regenerated all installed locales on every Chef Infra run. [#12905](https://github.com/chef/chef/pull/12905)
-- Fix bug where ChefSpec fails to load Compliance Profiles in Compliance Phase that contain an InSpec profile. (#12830)
+## Resource Updates
 
 ## Packaging
 
-- Remove support for Debian 9. ([#13738](https://github.com/chef/chef/pull/13738))
-- Remove support for i386 platforms. ([#13694](https://github.com/chef/chef/pull/13694))
-
-## Dependencies
-
-- Bump dependencies for net-ssh 7.x for RHEL 9 and Ubuntu 22.04 [#13332](https://github.com/chef/chef/pull/13332)
-- Bump chef-vault to 4.1.11 [#13583](https://github.com/chef/chef/pull/13583)
+## Security
 

@@ -1,11 +1,17 @@
 ## Compliance Phase Improvements
 
+* Fix slow loading attributes due to regression in `net/http` in Ruby 3.1 [#13745](https://github.com/chef/chef/pull/13745)
+
 ## New Resources
 
 ## Resource Updates
+
+* Add arm64 support for default binary path (`/opt/homebrew/bin/brew` vs. `/usr/local/bin/brew`) for Homebrew [#13669](https://github.com/chef/chef/pull/13669)
+* Set `sudo_password` to fix `sudo_missing_terminal` error in `knife bootstrap` on EL8 [#13636](https://github.com/chef/chef/pull/13636). Fixes [#13271](https://github.com/chef/chef/issues/13271). Thanks, [nikhil2611](https://github.com/nikhil2611)
 
 ## Packaging
 
 ## Security
 
-* `chef-powershell` updated to use C++'s `wcscpy_s` instead of `wcscpy` to better protect memory boundaries and prevent buffer overruns. Also resolves `FFI::Yajl` errors for certain Windows use cases (1 vCPU) [(](https://github.com/chef/chef/commit/2c9911d11b09fff09b753f736d878bc03c61de55)https://github.com/chef/chef/pull/13762[)](https://github.com/chef/chef/commit/2c9911d11b09fff09b753f736d878bc03c61de55)
+* `chef-powershell` updated to use C++'s `wcscpy_s` instead of `wcscpy` to better protect memory boundaries and prevent buffer overruns. Also resolves `FFI::Yajl` errors for certain Windows use cases (1 vCPU) [#13762](https://github.com/chef/chef/pull/13762)
+

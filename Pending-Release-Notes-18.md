@@ -3,6 +3,7 @@
 * Fix slow loading attributes due to regression in `net/http` in Ruby 3.1 [#13745](https://github.com/chef/chef/pull/13745)
 * Fix case statement ordering in `convert_value`, prioritizing `ImmutableHash` and `ImmutableArray` over their ancestors `Hash` and `Array`, ensuring return of a value instead of addition of new ones, improving performance. [#13733](https://github.com/chef/chef/pull/13733). Thanks, [dafyddcrosby](https://github.com/dafyddcrosby)
 * Fix output of cookbook list/show. `knife cookbook list` now returns a hierarchical JSON instead of a flat array of cookbooks with all versions appended to the string. [#13654](https://github.com/chef/chef/pull/13654) Thanks, [aknarts](https://github.com/aknarts)
+* Fix Invalid Memory Object error being output by finalizer due to handle being retrieved as a pointer. [#13677](https://github.com/chef/chef/pull/13677)
 
 
 ## New Resources

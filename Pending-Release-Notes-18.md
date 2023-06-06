@@ -14,6 +14,7 @@
 * Add `efivarfs` to list of non-existent mount devices [#13683](https://github.com/chef/chef/pull/13683). Thanks, [Animeshz](https://github.com/Animeshz)
 * `::File::exists?` -> `::File::exist?` in `resource/windows_certificate.rb` to eliminate deprecation warning [#13744](https://github.com/chef/chef/pull/13744)
 * feat(apt_repository): Allow specifying arbitrary options. This allows specifying additional options to `apt` repositories, in addition to `trusted` and `arch`. Fulfills [#13727](https://github.com/chef/chef/issues/13727). Thanks, [tmccombs](https://github.com/tmccombs)
+* [launchd] Force string values for program_arguments property. launchd behaves oddly (kernel panics) if an integer value is passed to program_arguments. [#13682](https://github.com/chef/chef/pull/13682). Thanks, [gbatye](https://github.com/chef/chef/pull/13682)
 
 ## Packaging
 

@@ -5,9 +5,6 @@
 * Fix output of cookbook list/show. `knife cookbook list` now returns a hierarchical JSON instead of a flat array of cookbooks with all versions appended to the string. [#13654](https://github.com/chef/chef/pull/13654) Thanks, [aknarts](https://github.com/aknarts)
 * Fix Invalid Memory Object error being output by finalizer due to handle being retrieved as a pointer. [#13677](https://github.com/chef/chef/pull/13677)
 
-
-## New Resources
-
 ## Resource Updates
 
 * Add arm64 support for default binary path (`/opt/homebrew/bin/brew` vs. `/usr/local/bin/brew`) for Homebrew [#13669](https://github.com/chef/chef/pull/13669)

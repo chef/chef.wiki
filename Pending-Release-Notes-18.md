@@ -15,8 +15,6 @@
 * [launchd] Force string values for program_arguments property. launchd behaves oddly (kernel panics) if an integer value is passed to program_arguments. [#13682](https://github.com/chef/chef/pull/13682). Thanks, [gbatye](https://github.com/chef/chef/pull/13682)
 * zypper_package: Fix idempotency issue by verifying that the package name listed in the output matches what we are expecting to install. Thanks, [ramereth](https://github.com/ramereth)
 
-## Packaging
-
 ## Security
 
 * `chef-powershell` updated to use C++'s `wcscpy_s` instead of `wcscpy` to better protect memory boundaries and prevent buffer overruns. Also resolves `FFI::Yajl` errors for certain Windows use cases (1 vCPU) [#13762](https://github.com/chef/chef/pull/13762)

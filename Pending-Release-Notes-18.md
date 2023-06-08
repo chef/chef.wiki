@@ -7,7 +7,7 @@
 
 ## Resource Updates
 
-* Add arm64 support for default binary path (`/opt/homebrew/bin/brew` vs. `/usr/local/bin/brew`) for Homebrew [#13669](https://github.com/chef/chef/pull/13669)
+* Add arm64 support for default binary path (`/opt/homebrew/bin/brew` vs. `/usr/local/bin/brew`) for Homebrew [#13669](https://github.com/chef/chef/pull/13669). Fixes [Issue 13721](https://github.com/chef/chef/issues/13721)
 * Set `sudo_password` to fix `sudo_missing_terminal` error in `knife bootstrap` on EL8 [#13636](https://github.com/chef/chef/pull/13636). Fixes [#13271](https://github.com/chef/chef/issues/13271). Thanks, [nikhil2611](https://github.com/nikhil2611)
 * Add `efivarfs` to list of non-existent mount devices [#13683](https://github.com/chef/chef/pull/13683). Thanks, [Animeshz](https://github.com/Animeshz)
 * `::File::exists?` -> `::File::exist?` in `resource/windows_certificate.rb` to eliminate deprecation warning [#13744](https://github.com/chef/chef/pull/13744)

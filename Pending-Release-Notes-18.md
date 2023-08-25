@@ -22,5 +22,7 @@
 * `StateTracking#send_reset_cache` - Remove redundant `nil` check [#13838](https://github.com/chef/chef/pull/13838). Thanks, [dafyddcrosby](https://github.com/dafyddcrosby)
 * `AttrArray#<<`: Use __path__ when invalidating cache [#13844](https://github.com/chef/chef/pull/13844). Thanks, [dafyddcrosby](https://github.com/dafyddcrosby)
 * `chef-powershell` update to use a "store" callback in Ruby to store the data. [#13860](https://github.com/chef/chef/pull/13860)
+* Add Rocky Linux 8 [#13867](https://github.com/chef/chef/pull/13867)
 
-Security
+# Security
+* Update OpenSSL to 1.0.2zf [#13890](https://github.com/chef/chef/pull/13890)

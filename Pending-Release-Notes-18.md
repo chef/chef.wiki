@@ -13,7 +13,7 @@
 * `::File::exists?` -> `::File::exist?` in `resource/windows_certificate.rb` to eliminate deprecation warning [#13744](https://github.com/chef/chef/pull/13744)
 * feat(apt_repository): Allow specifying arbitrary options. This allows specifying additional options to `apt` repositories, in addition to `trusted` and `arch`. Fulfills [#13727](https://github.com/chef/chef/issues/13727). Thanks, [tmccombs](https://github.com/tmccombs)
 * [launchd] Force string values for program_arguments property. launchd behaves oddly (kernel panics) if an integer value is passed to program_arguments. [#13682](https://github.com/chef/chef/pull/13682). Thanks, [gbatye](https://github.com/chef/chef/pull/13682)
-* zypper_package: Fix idempotency issue by verifying that the package name listed in the output matches what we are expecting to install. Thanks, [ramereth](https://github.com/ramereth)
+* zypper_package: Fix idempotency issue by verifying that the package name listed in the output matches what we are expecting to install. [#13691](https://github.com/chef/chef/pull/13691) Thanks, [ramereth](https://github.com/ramereth)
 * Setting the sudo_password to fix the sudo_missing_terminal error for latest versions of EL8 [#13636](https://github.com/chef/chef/pull/13636).
 * Fix windows_security_policy resource fails when username of the user running the converge includes a space [#13791](https://github.com/chef/chef/issues/13791) PR [#13809](https://github.com/chef/chef/pull/13809). Thanks, [jwdean](https://github.com/jwdean)
 * Update choco calls for version 2.0 [#13833](https://github.com/chef/chef/pull/13833), resolves [#13751](https://github.com/chef/chef/issues/13751)

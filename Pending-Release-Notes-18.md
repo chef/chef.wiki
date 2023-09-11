@@ -32,4 +32,4 @@
 
 ## Security
 
-- Update OpenSSL to 1.0.2zf. [#13890](https://github.com/chef/chef/pull/13890)
+- Update OpenSSL to 1.0.2zf. ([#13890](https://github.com/chef/chef/pull/13890))

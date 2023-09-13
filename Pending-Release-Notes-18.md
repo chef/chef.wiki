@@ -13,8 +13,8 @@
 - Fixed an issue where an integer passed to the `program_arguments` property in the [launchd resource](https://docs.chef.io/resources/launchd/) would cause a kernel panic in launchd because it requires a string. ([#13682](https://github.com/chef/chef/pull/13682)) Thanks, [gbatye](https://github.com/gbatye)!
 - Fixed an idempotency issue in the [zypper_package resource](https://docs.chef.io/resources/zypper_package/) by verifying that the named package is already installed. ([#13691](https://github.com/chef/chef/pull/13691)) Thanks, [ramereth](https://github.com/ramereth)!
 - Fixed a bug in the windows_security_policy resource when the user running Chef Infra Client has a space in their username. ([#13809](https://github.com/chef/chef/pull/13809)) Thanks, [jwdean](https://github.com/jwdean)!
-- Updated the chocolatey_package resource to handle changes introduced in Chocolatey CLI v2.0. ([#13833](https://github.com/chef/chef/pull/13833))
-- Fixed a type error in the yum_package resource when the `makecache_fast` property is `false`. ([#13829](https://github.com/chef/chef/issues/13829)). Thanks [chouetz](https://github.com/chouetz)!
+- Updated the [chocolatey_package resource](https://docs.chef.io/resources/chocolatey_package/) to handle changes introduced in Chocolatey CLI v2.0. ([#13833](https://github.com/chef/chef/pull/13833))
+- Fixed a type error in the [yum_package resource](https://docs.chef.io/resources/yum_package/) when the `makecache_fast` property is `false`. ([#13829](https://github.com/chef/chef/issues/13829)). Thanks [chouetz](https://github.com/chouetz)!
 
 ## Bug fixes
 
@@ -32,4 +32,4 @@
 
 ## Security
 
-- Update OpenSSL to 1.0.2zf. ([#13890](https://github.com/chef/chef/pull/13890))
+- Update OpenSSL to 1.0.2zf to address [CVE-2022-2068](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-2068) and [CVE-2022-1292](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2022-1292). ([#13890](https://github.com/chef/chef/pull/13890))

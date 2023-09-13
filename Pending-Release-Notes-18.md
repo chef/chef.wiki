@@ -12,7 +12,7 @@
 - Fixed an issue where the [homebrew_tap resource](https://docs.chef.io/resources/homebrew_tap/) on ARM64 (Apple Silicon) machines would not untap a Homebrew tap with the `:untap` action. ([#13669](https://github.com/chef/chef/pull/13669)).
 - Fixed an issue where an integer passed to the `program_arguments` property in the [launchd resource](https://docs.chef.io/resources/launchd/) would cause a kernel panic in launchd because it requires a string. ([#13682](https://github.com/chef/chef/pull/13682)) Thanks, [gbatye](https://github.com/gbatye)!
 - Fixed an idempotency issue in the [zypper_package resource](https://docs.chef.io/resources/zypper_package/) by verifying that the named package is already installed. ([#13691](https://github.com/chef/chef/pull/13691)) Thanks, [ramereth](https://github.com/ramereth)!
-- Fixed a bug in the windows_security_policy resource when the user running Chef Infra Client has a space in their username. ([#13809](https://github.com/chef/chef/pull/13809)) Thanks, [jwdean](https://github.com/jwdean)!
+- Fixed a bug in the [windows_security_policy](https://docs.chef.io/resources/windows_security_policy/) resource when the user running Chef Infra Client has a space in their username. ([#13809](https://github.com/chef/chef/pull/13809)) Thanks, [jwdean](https://github.com/jwdean)!
 - Updated the [chocolatey_package resource](https://docs.chef.io/resources/chocolatey_package/) to handle changes introduced in Chocolatey CLI v2.0. ([#13833](https://github.com/chef/chef/pull/13833))
 - Fixed a type error in the [yum_package resource](https://docs.chef.io/resources/yum_package/) when the `makecache_fast` property is `false`. ([#13829](https://github.com/chef/chef/issues/13829)). Thanks [chouetz](https://github.com/chouetz)!
 

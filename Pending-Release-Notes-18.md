@@ -5,7 +5,7 @@
 
 ## Resource updates
 
-- Added an `options` parameter to the [apt_repository resource](https://docs.chef.io/resources/apt_repository/) to set arbitrary options for Apt repositories. ([#13727](https://github.com/chef/chef/issues/13727)) Thanks, [tmccombs](https://github.com/tmccombs)!
+- Added an `options` parameter to the [apt_repository resource](https://docs.chef.io/resources/apt_repository/) to set arbitrary options for Apt repositories. ([#13728](https://github.com/chef/chef/pull/13728)) Thanks, [tmccombs](https://github.com/tmccombs)!
 
 ### Resource bug fixes
 

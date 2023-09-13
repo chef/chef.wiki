@@ -8,13 +8,16 @@ This release backports the following resource updates from Chef Infra Client 18:
 
 - Add the `rubygems_url` property to the chef_client_config resource. [#12978](https://github.com/chef/chef/pull/12978)
 - Update the rhsm_register resource so that it flushes the internal package cache after registering with Red Hat Satellite. [#12909](https://github.com/chef/chef/pull/12909)
+- Update Chocolatey resource to support version 2.x. [#13818](https://github.com/chef/chef/pull/13818)
 
 ### Security
 
 This release backports the following security updates from Chef Infra Client 18:
 
 - Add the ability to set a default secret service and secret service configuration. [#12856](https://github.com/chef/chef/pull/12856)
-- Fixed an issue where properties with `desired_state: false` and `sensitive: true` would report to data to the resource reporter. [#13014](https://github.com/chef/chef/pull/13014)
+- Fixed an issue where properties with `desired_state: false` and `sensitive: true` would report data to the resource reporter. [#13014](https://github.com/chef/chef/pull/13014)
+- Update to openssl per CVE-2022-2068. [#13911](https://github.com/chef/chef/pull/13911)
+- Backporting a fix for sensitive properties displaying for Linux. [#13817](https://github.com/chef/chef/pull/13817)
 
 ### Bug fixes
 
@@ -27,6 +30,7 @@ This release backports the following bug fixes from Chef Infra Client 18:
 - Fix the locale resource regenerated all installed locales on every Chef Infra run. [#12905](https://github.com/chef/chef/pull/12905)
 - Fix bug where ChefSpec fails to load Compliance Profiles in Compliance Phase that contain an InSpec profile. (#12830)
 - Updated the Resolv gem so it loads properly on Windows [#13771](https://github.com/chef/chef/pull/13771)
+- Backport: (macos_userdefaults) fix for user attr bug [#12825](https://github.com/chef/chef/pull/12825)
 
 ## Packaging
 

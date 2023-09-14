@@ -24,7 +24,7 @@
 
 ## Dependencies
 
-- Bundled `chef-powershell` updated from 18.0.2 to 18.1.0.
+- Bundled `chef-powershell` updated from 18.0.2 to 18.1.0. (Also addresses [#13357](https://github.com/chef/chef/issues/13357))
 
 ## Packaging
 

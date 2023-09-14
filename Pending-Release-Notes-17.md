@@ -23,7 +23,7 @@ This release backports the following security updates from Chef Infra Client 18:
 
 This release backports the following bug fixes from Chef Infra Client 18:
 
-- Fix an issue on Windows where storing client keys in the Windows registry did not fully support 
+- Fix an issue on Windows where storing client keys in the Windows registry did not fully support more than one user [#13552](https://github.com/chef/chef/pull/13552)
 - Fix an issue where a PEM file is not generated when a new user created. [#12772](https://github.com/chef/chef/pull/12772)
 - Fix a performance issue when reading attributes from nodes. [#12743](https://github.com/chef/chef/pull/12743)
 - Fix the rendering of `ohai_disabled_plugins` and `ohai_optional_plugins` properties in the client.rb template. [#12826](https://github.com/chef/chef/pull/12826)
@@ -31,7 +31,9 @@ This release backports the following bug fixes from Chef Infra Client 18:
 - Fix the locale resource regenerated all installed locales on every Chef Infra run. [#12905](https://github.com/chef/chef/pull/12905)
 - Fix bug where ChefSpec fails to load Compliance Profiles in Compliance Phase that contain an InSpec profile. (#12830)
 - Updated the Resolv gem so it loads properly on Windows [#13771](https://github.com/chef/chef/pull/13771)
+- Updated EOL support to allow users to override the date [#13753](https://github.com/chef/chef/pull/13753)
 - Backport: (macos_userdefaults) fix for user attr bug [#12825](https://github.com/chef/chef/pull/12825)
+- Backport: Prevent locale-gen from executing every chef run [#12905](https://github.com/chef/chef/pull/12905)
 
 ## Packaging
 

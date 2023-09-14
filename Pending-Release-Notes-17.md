@@ -23,6 +23,7 @@ This release backports the following security updates from Chef Infra Client 18:
 
 This release backports the following bug fixes from Chef Infra Client 18:
 
+- Fix an issue on Windows where storing client keys in the Windows registry did not fully support 
 - Fix an issue where a PEM file is not generated when a new user created. [#12772](https://github.com/chef/chef/pull/12772)
 - Fix a performance issue when reading attributes from nodes. [#12743](https://github.com/chef/chef/pull/12743)
 - Fix the rendering of `ohai_disabled_plugins` and `ohai_optional_plugins` properties in the client.rb template. [#12826](https://github.com/chef/chef/pull/12826)

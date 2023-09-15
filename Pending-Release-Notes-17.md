@@ -40,7 +40,7 @@ This release backports the following bug fixes from Chef Infra Client 18:
 
 - Remove support for Debian 9. ([#13738](https://github.com/chef/chef/pull/13738))
 - Remove support for i386 platforms. ([#13694](https://github.com/chef/chef/pull/13694))
-- Remove support for Freebsd 11
+- Remove support for Freebsd 11. ([#12870](https://github.com/chef/chef/pull/12870))
 
 ## Dependencies
 

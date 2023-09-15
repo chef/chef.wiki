@@ -8,7 +8,7 @@ This release backports the following resource updates from Chef Infra Client 18:
 
 - Add the `rubygems_url` property to the chef_client_config resource. [#12978](https://github.com/chef/chef/pull/12978)
 - Update the rhsm_register resource so that it flushes the internal package cache after registering with Red Hat Satellite. [#12909](https://github.com/chef/chef/pull/12909)
-- Update Chocolatey resource to support version 2.x. [#13818](https://github.com/chef/chef/pull/13818)
+- Update Chocolatey resource to support version 2.x. [#13833](https://github.com/chef/chef/pull/13833)
 
 ### Security
 

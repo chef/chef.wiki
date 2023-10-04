@@ -18,7 +18,7 @@ This release backports the following security updates from Chef Infra Client 18:
 - Fixed an issue where properties with `desired_state: false` and `sensitive: true` would report data to the resource reporter. [#13014](https://github.com/chef/chef/pull/13014)
 - Update to openssl per CVE-2022-2068. [#13911](https://github.com/chef/chef/pull/13911)
 - Backporting a fix for sensitive properties displaying for Linux. [#13817](https://github.com/chef/chef/pull/13817)
-- Added support for verifying FIPS support for Windows[#13975](https://github.com/chef/chef/pull/13975)
+- Added support for verifying FIPS support for Windows [#13975](https://github.com/chef/chef/pull/13975)
 
 ### Bug fixes
 

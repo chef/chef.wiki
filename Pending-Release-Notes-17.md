@@ -19,6 +19,7 @@ This release backports the following security updates from Chef Infra Client 18:
 - Update to openssl per CVE-2022-2068. [#13911](https://github.com/chef/chef/pull/13911)
 - Backporting a fix for sensitive properties displaying for Linux. [#13817](https://github.com/chef/chef/pull/13817)
 - Added support for verifying FIPS support for Windows [#13975](https://github.com/chef/chef/pull/13975)
+- Update Openssl support to 1.0.2zi to overcome CVE's [#14046](https://github.com/chef/chef/pull/14046)
 
 ### Bug fixes
 
@@ -42,6 +43,7 @@ This release backports the following bug fixes from Chef Infra Client 18:
 - Remove support for Debian 9. ([#13738](https://github.com/chef/chef/pull/13738))
 - Remove support for i386 platforms. ([#13694](https://github.com/chef/chef/pull/13694))
 - Remove support for Freebsd 11. ([#12870](https://github.com/chef/chef/pull/12870))
+- Add support for Rocky Linux 8, and 9. ([#14048](https://github.com/chef/chef/pull/14048))
 
 ## Dependencies
 

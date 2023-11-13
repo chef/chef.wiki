@@ -54,10 +54,6 @@ The private key could not be decrypted by a user other than the user that bootst
 We now use an initialization vector to encrypt the private key, which is stored in the Windows registry.
 This allows multiple users to decrypt a private key. ([#13552](https://github.com/chef/chef/pull/13552))
 
-## Security
-
-- Upgrade Chef InSpec to 5.22.29 to address CVE-2023-42658. ([#14060](https://github.com/chef/chef/pull/14060/))
-
 ## Packaging
 
 - Removed support for Debian 9. ([#13738](https://github.com/chef/chef/pull/13738))

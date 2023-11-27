@@ -59,7 +59,7 @@ This allows multiple users to decrypt a private key. ([#13552](https://github.co
 - Removed support for Debian 9. ([#13738](https://github.com/chef/chef/pull/13738))
 - Removed support for i386 platforms. ([#13694](https://github.com/chef/chef/pull/13694))
 - Removed support for Freebsd 11. ([#12870](https://github.com/chef/chef/pull/12870))
-- Added support for Rocky Linux 8, and 9. ([#14048](https://github.com/chef/chef/pull/14048))
+- Added support for Rocky Linux 8 and 9. ([#14048](https://github.com/chef/chef/pull/14048))
 
 ## Dependencies
 

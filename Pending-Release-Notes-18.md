@@ -27,3 +27,4 @@
 
 ## Security
 * Correcting sensitive items being written out [PR #13897](https://github.com/chef/chef/pull/13897)
+* Add support for OpenSSL 1.0.2zi [PR #14088](https://github.com/chef/chef/pull/14088)

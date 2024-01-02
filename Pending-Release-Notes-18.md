@@ -24,6 +24,7 @@
 * Inspect lazy result (was [#13570](https://github.com/chef/chef/pull/13570) started by @steakknife) [PR #13902](https://github.com/chef/chef/pull/13902)
 
 ## Packaging
+* Update to Chef-Foundation 3.1.15 [PR# 14157](https://github.com/chef/chef/pull/14157)
 
 ## Security
 * Correcting sensitive items being written out [PR #13897](https://github.com/chef/chef/pull/13897)

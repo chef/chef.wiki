@@ -4,6 +4,7 @@
 * Add installer for Chocolatey itself [PR #14043](https://github.com/chef/chef/pull/14043)
 
 ## Resource Updates
+* Account for Zypper throwing error 104 for missing packages [PR #14150](https://github.com/chef/chef/pull/14150)
 * Add support for `use_inline_powershell` for `powershell_script` [PR #14052](https://github.com/chef/chef/pull/14052) - adds the ability to use the PowerShell DLL instead of a shell out for uses of `powershell_script` in cookbooks. Thanks, [@jaymzjulian](https://github.com/jaymzjulian)
 * Add missing description to `windows_service` `load_current_resource` for idempotent check to be successful [PR #14064](https://github.com/chef/chef/pull/14064) Thanks, [@jakauppila](https://github.com/jakauppila)
 * Optimize chocolatey when doing large numbers of operations, by batching and caching. [PR #13972](https://github.com/chef/chef/pull/13972) Thanks, [@jaymzjulian](https://github.com/jaymzjulian)
@@ -24,7 +25,7 @@
 * Inspect lazy result (was [#13570](https://github.com/chef/chef/pull/13570) started by @steakknife) [PR #13902](https://github.com/chef/chef/pull/13902)
 
 ## Packaging
-* Update to Chef-Foundation 3.1.15 [PR# 14157](https://github.com/chef/chef/pull/14157)
+* Update to Chef-Foundation 3.1.15 [PR #14157](https://github.com/chef/chef/pull/14157)
 
 ## Security
 * Correcting sensitive items being written out [PR #13897](https://github.com/chef/chef/pull/13897)

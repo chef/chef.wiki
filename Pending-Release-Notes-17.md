@@ -10,7 +10,7 @@
 - Backport homebrew prs - add arm64 support and fix a pathing issue  [#14153](https://github.com/chef/chef/pull/14153)
 - Backport PR #14150 - zypper error 104 when packages do not exist [#14160](https://github.com/chef/chef/pull/14160)
 - Updating net-ssh dependency [#14162](https://github.com/chef/chef/pull/14162)
-- Updating chef-17 EOL to November 2024 [#14168](https://github.com/chef/chef/pull/14168)
+- Updating chef-17 EOL to November 2024 from April 2024 [#14168](https://github.com/chef/chef/pull/14168)
 - Adjust EOL date to EOM - [#14169](https://github.com/chef/chef/pull/14169)
 - Omnibus bump of Solaris bash update [#14177](https://github.com/chef/chef/pull/14177)
 - Updating FFI-YAJL [#14176](https://github.com/chef/chef/pull/14176)

@@ -3,8 +3,8 @@
 ## New Resources
 
 ## Resource Updates
-- Updating Inspec and its dependencies to overcome security issues [#14147](https://github.com/chef/chef/pull/14147)
-- Refactoring Berkshelf [#14149](https://github.com/chef/chef/pull/14149)
+- Updating Inspec and its dependencies to overcome security (CVE) issues [#14147](https://github.com/chef/chef/pull/14147)
+- Refactoring Berkshelf - Berkshelf fails to install and run on MacOS during Test-Kitchen runs [#14149](https://github.com/chef/chef/pull/14149)
 - Backport pr14064 windows_service update [#14151](https://github.com/chef/chef/pull/14151)
 - Backport pr14011 invalid CPUQuota value [#14152](https://github.com/chef/chef/pull/14152)
 - Backport homebrew prs [#14153](https://github.com/chef/chef/pull/14153)

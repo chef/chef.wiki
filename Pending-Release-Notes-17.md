@@ -8,7 +8,7 @@
 - Backport pr14064 windows_service update - Specifying a description will trigger a change on every CCR [#14151](https://github.com/chef/chef/pull/14151)
 - Backport pr14011 invalid CPUQuota value - systemd does not accept integer values for a unit's CPU quota [#14152](https://github.com/chef/chef/pull/14152)
 - Backport homebrew prs - add arm64 support and fix a pathing issue  [#14153](https://github.com/chef/chef/pull/14153)
-- Backport PR #14150 - zypper error 104 [#14160](https://github.com/chef/chef/pull/14160)
+- Backport PR #14150 - zypper error 104 when packages do not exist [#14160](https://github.com/chef/chef/pull/14160)
 - Updating net-ssh dependency [#14162](https://github.com/chef/chef/pull/14162)
 - Updating chef-17 EOL to November 2024 [#14168](https://github.com/chef/chef/pull/14168)
 - Adjust EOL date to EOM - [#14169](https://github.com/chef/chef/pull/14169)

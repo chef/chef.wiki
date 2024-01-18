@@ -12,7 +12,7 @@
 - Updating net-ssh dependency [#14162](https://github.com/chef/chef/pull/14162)
 - Updating chef-17 EOL to November 2024 from April 2024 [#14168](https://github.com/chef/chef/pull/14168)
 - Adjust EOL date to EOM - [#14169](https://github.com/chef/chef/pull/14169)
-- Omnibus bump of Solaris bash update [#14177](https://github.com/chef/chef/pull/14177)
+- Omnibus bump of Solaris bash update - downgrade Bash on Solaris to allow Chef to run correctly [#14177](https://github.com/chef/chef/pull/14177)
 - Updating FFI-YAJL [#14176](https://github.com/chef/chef/pull/14176)
 ## Packaging
 - Account for multiple ansidecl.h files found. The location and number of these files creates problems for gem installation. [#14058](https://github.com/chef/chef/pull/14058)

@@ -3,8 +3,21 @@
 ## New Resources
 
 ## Resource Updates
-
+- Updating Inspec and its dependencies to overcome security issues [#14147](https://github.com/chef/chef/pull/14147)
+- Refactoring Berkshelf [#14149](https://github.com/chef/chef/pull/14149)
+- Backport pr14064 windows_service update [#14151](https://github.com/chef/chef/pull/14151)
+- Backport pr14011 invalid CPUQuota value [#14152](https://github.com/chef/chef/pull/14152)
+- Backport homebrew prs [#14153](https://github.com/chef/chef/pull/14153)
+- Backport PR #14150 - zypper error 104 [#14160](https://github.com/chef/chef/pull/14160)
+- Updating net-ssh dependency [#14162](https://github.com/chef/chef/pull/14162)
+- Updating chef-17 EOL to November 2024 [#14168](https://github.com/chef/chef/pull/14168)
+- Adjust EOL date to EOM - [#14169](https://github.com/chef/chef/pull/14169)
+- Omnibus bump of Solaris bash update [#14177](https://github.com/chef/chef/pull/14177)
+- Updating FFI-YAJL [#14176](https://github.com/chef/chef/pull/14176)
 ## Packaging
-
+- Account for multiple ansidecl.h files found. The location and number of these files creates problems for gem installation. [#14058](https://github.com/chef/chef/pull/14058)
+- Bump overridden Ruby version for Chef 17 to 3.0.6 [#14056](https://github.com/chef/chef/pull/14056)
+- Labeler update [#14127](https://github.com/chef/chef/pull/14127)
+- Overcoming Ruby linting error [#14182](https://github.com/chef/chef/pull/14182)
 ## Security
 

@@ -30,3 +30,4 @@
 ## Security
 * Correcting sensitive items being written out [PR #13897](https://github.com/chef/chef/pull/13897)
 * Add support for OpenSSL 1.0.2zi [PR #14088](https://github.com/chef/chef/pull/14088)
+* `chef_client_config` breaks with `rights` in the current code base [Issue #14170](https://github.com/chef/chef/issues/14170) - [PR #14173](https://github.com/chef/chef/pull/14173)

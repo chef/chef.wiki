@@ -25,7 +25,7 @@
 * Inspect lazy result (was [#13570](https://github.com/chef/chef/pull/13570) started by @steakknife) [PR #13902](https://github.com/chef/chef/pull/13902)
 
 ## Packaging
-* Update to Chef-Foundation 3.1.20 [PR #14183](https://github.com/chef/chef/pull/14183)
+* Update to Chef-Foundation 3.1.20 [PR #14183](https://github.com/chef/chef/pull/14183) - includes loosening of package dependency chain in Solaris to allow for clients with older patch versions than the Solaris builder to still be able to install.
 
 ## Security
 * Correcting sensitive items being written out [PR #13897](https://github.com/chef/chef/pull/13897)

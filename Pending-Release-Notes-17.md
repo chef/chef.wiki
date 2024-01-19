@@ -1,23 +1,22 @@
-## Compliance Phase Improvements
-
-## New Resources
 
 ## Resource Updates
-- Updating Inspec and its dependencies to overcome security (CVE) issues [#14147](https://github.com/chef/chef/pull/14147)
-- Refactoring Berkshelf - Berkshelf fails to install and run on MacOS during Test-Kitchen runs [#14149](https://github.com/chef/chef/pull/14149)
-- Backport pr14064 windows_service update - Specifying a description will trigger a change on every CCR [#14151](https://github.com/chef/chef/pull/14151)
-- Backport pr14011 invalid CPUQuota value - systemd does not accept integer values for a unit's CPU quota [#14152](https://github.com/chef/chef/pull/14152)
-- Backport homebrew prs - add arm64 support and fix a pathing issue  [#14153](https://github.com/chef/chef/pull/14153)
-- Backport PR #14150 - zypper error 104 when packages do not exist [#14160](https://github.com/chef/chef/pull/14160)
-- Updating net-ssh dependency [#14162](https://github.com/chef/chef/pull/14162)
-- Updating chef-17 EOL to November 2024 from April 2024 [#14168](https://github.com/chef/chef/pull/14168)
-- Adjust EOL date to EOM - [#14169](https://github.com/chef/chef/pull/14169)
-- Omnibus bump of Solaris bash update - downgrade Bash on Solaris to allow Chef to run correctly [#14177](https://github.com/chef/chef/pull/14177)
-- Updating FFI-YAJL [#14176](https://github.com/chef/chef/pull/14176)
-## Packaging
-- Account for multiple ansidecl.h files found. The location and number of these files creates problems for gem installation. [#14058](https://github.com/chef/chef/pull/14058)
-- Bump overridden Ruby version for Chef 17 to 3.0.6 [#14056](https://github.com/chef/chef/pull/14056)
-- Labeler update [#14127](https://github.com/chef/chef/pull/14127)
-- Overcoming Ruby linting error [#14182](https://github.com/chef/chef/pull/14182)
+
+- Backport [PR #14011](https://github.com/chef/chef/pull/14011) Fixed the chef_client_systemd_timer resource to accept integer values for a unit's CPU quota. [#14152](https://github.com/chef/chef/pull/14152)
+- Backport [PR #14064](https://github.com/chef/chef/pull/14064) Fixed the windows_service resource, which would trigger a change on every execution if you specify a service description. [#14151](https://github.com/chef/chef/pull/14151)
+- Backport [PR #14150](https://github.com/chef/chef/pull/14150) Fixed the zypper_package resource to properly handle error 104 when removing a non-existant package. [#14160](https://github.com/chef/chef/pull/14160)
+- Backport [PR #13669](https://github.com/chef/chef/pull/13669) and [PR #13937](https://github.com/chef/chef/pull/13937) Added support for homebrew_cask, homebrew_cask, and homebrew_tap on ARM64 systems and fixed a pathing issue. [#14153](https://github.com/chef/chef/pull/14153)
+
 ## Security
 
+- Updated inspec-core Gem to 5.22.36 and its dependencies to fix security (CVE) issues. [#14147](https://github.com/chef/chef/pull/14147)
+
+## Bug fixes
+
+- Refactored Berkshelf because it failed to install and run on macOS during Test Kitchen runs. [#14149](https://github.com/chef/chef/pull/14149)
+
+## Dependencies
+
+- Updated net-ssh from 7.1.0 to 7.2.1. [#14162](https://github.com/chef/chef/pull/14162)
+- Updated ffi-yajl. [#14176](https://github.com/chef/chef/pull/14176)
+- Bump overridden Ruby version for Chef 17 to 3.0.6. [#14056](https://github.com/chef/chef/pull/14056)
+- Bump Omnibus to 9.0.2, which downgrades Bash on Solaris to allow Chef to run correctly. [#14177](https://github.com/chef/chef/pull/14177)

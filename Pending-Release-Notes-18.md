@@ -1,33 +1,73 @@
-## Compliance Phase Improvements
+## Improvements
 
-## New Resources
-* Add installer for Chocolatey itself [PR #14043](https://github.com/chef/chef/pull/14043)
+- net/http statements are now logged with the Chef debug logger (`Chef::Log.debug`) instead of with `puts`. ([#13970](https://github.com/chef/chef/pull/13970))
 
-## Resource Updates
-* Account for Zypper throwing error 104 for missing packages [PR #14150](https://github.com/chef/chef/pull/14150)
-* Add support for `use_inline_powershell` for `powershell_script` [PR #14052](https://github.com/chef/chef/pull/14052) - adds the ability to use the PowerShell DLL instead of a shell out for uses of `powershell_script` in cookbooks. Thanks, [@jaymzjulian](https://github.com/jaymzjulian)
-* Add missing description to `windows_service` `load_current_resource` for idempotent check to be successful [PR #14064](https://github.com/chef/chef/pull/14064) Thanks, [@jakauppila](https://github.com/jakauppila)
-* Optimize chocolatey when doing large numbers of operations, by batching and caching. [PR #13972](https://github.com/chef/chef/pull/13972) Thanks, [@jaymzjulian](https://github.com/jaymzjulian)
-* `feat(ulimits)`: additional ulimit options: add `as`, `cpu`, `maxlogins`, `msgqueue`, `rss`, `sigpending` options to the `user_ulimit` resource. [PR #13394](https://github.com/chef/chef/pull/13394) Thanks, [@chrisminton](https://github.com/chrisminton)
-* Enable state tracking on mutating Array operations. [PR #13996](https://github.com/chef/chef/pull/13996) Thanks, [@Annih](https://github.com/Annih)
-* Update command aliases documentation [PR #14024](https://github.com/chef/chef/pull/14024) Thanks, [@hunter86bg](https://github.com/hunter86bg)
-* Fix invalid CPUQuota value [PR #14011](https://github.com/chef/chef/pull/14011) Thanks, [@blackknight36](https://github.com/blackknight36)
-* Adding rockylinux-9 [PR #13898](https://github.com/chef/chef/pull/13898)
-* Fix validation on locale-gen to account for the fact that Windows install does not have it on the path [PR #14014](https://github.com/chef/chef/pull/14014)
-* Move untag to the node to match tag [PR #13994](https://github.com/chef/chef/pull/13994) Thanks, [@aknarts](https://github.com/aknarts)
-* Updated the attribute splitting logic to use field_separator [PR #13956](https://github.com/chef/chef/pull/13956) Thanks, [@ashiqueps](https://github.com/ashiqueps)
-* Add new boolean property `anchor_package_regex` to resource `apt_package` resource to ensure the package specifier has to match the whole package name. [PR #13873](https://github.com/chef/chef/pull/13873)
-* Add hook to service resource for non-enable-able services [PR #13959](https://github.com/chef/chef/pull/13959) Thanks, [@jaymzh](https://github.com/jaymzh)
-* `Chef::CookbookSynchronizer#remove_deleted_files`: Use `Array` instead of `Set` [PR #13941](https://github.com/chef/chef/pull/13941) Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)
-* Change `net/http` monkey patch `puts` debug statements to `Chef::Log.debug` [PR #13970](https://github.com/chef/chef/pull/13970)
-* fix homebrew path when `which()` returns `false` [PR #13937](https://github.com/chef/chef/pull/13937)
-* Use constant for `ChefFS::PathUtils` `regexp_path_separator` [PR #13933](https://github.com/chef/chef/pull/13933) Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)
-* Inspect lazy result (was [#13570](https://github.com/chef/chef/pull/13570) started by @steakknife) [PR #13902](https://github.com/chef/chef/pull/13902)
+## New resources
 
-## Packaging
-* Update to Chef-Foundation 3.1.20 [PR #14183](https://github.com/chef/chef/pull/14183) - includes loosening of package dependency chain in Solaris to allow for clients with older patch versions than the Solaris builder to still be able to install.
+- Added the new chocolatey_installer resource which installs the Chocolatey package manager on a node.
+  
+  For additional information, see the [chocolatey_installer resource](https://docs.chef.io/resources/chocolatey_installer/) documentation. ([#14043](https://github.com/chef/chef/pull/14043))
+
+## Resource updates
+
+- Added the `use_inline_powershell` property to the powershell_script resource.
+  This adds the ability to use the PowerShell DLL on Windows instead of shelling out. Thanks [@jaymzjulian](https://github.com/jaymzjulian)! ([#14052](https://github.com/chef/chef/pull/14052))
+
+- Optimized Chocolatey resources when doing large numbers of operations. This includes adding the `bulk_query` and `use_choco_list` properties to the chocolatey_package resource.
+
+  The `bulk_query` property batches queries and significantly reduces the load on upstream package servers.
+  
+  The `use_choco_list` property uses the `choco list` command to return Chocolatey packages instead of querying for NuGet package files. This property is `false` by default because querying for NuGet package files is faster than executing the `choco list` command.
+  
+  For more information, see the [chocolatey_package resource documentation](https://docs.chef.io/resources/chocolatey_package/). Thanks [@jaymzjulian](https://github.com/jaymzjulian)! ([#13972](https://github.com/chef/chef/pull/13972)) 
+
+- Added the following properties to the user_ulimit resource:
+
+  - as_limit
+  - as_soft_limit
+  - as_hard_limit
+  - locks_limit
+  - maxlogins_limit
+  - maxlogins_soft_limit
+  - maxlogins_hard_limit
+  - msgqueue_limit
+  - msgqueue_soft_limit
+  - msgqueue_hard_limit
+  - cpu_limit
+  - cpu_soft_limit
+  - cpu_hard_limit
+  - sigpending_limit
+  - sigpending_soft_limit
+  - sigpending_hard_limit
+  - rss_limit
+  - rss_soft_limit
+  - rss_hard_limit
+   
+  For more information, see the [user_ulimit resource documentation](https://docs.chef.io/resources/user_ulimit/). Thanks [@chrisminton](https://github.com/chrisminton)! ([#13394](https://github.com/chef/chef/pull/13394)) 
+- Added the `anchor_package_regex` property to the apt_package resource. This property restricts or allows apt_package to match packages by regular expression if it can't find the exact package name that's specified.
+  For more information, see the [apt_package resource documentation](https://docs.chef.io/resources/apt_package/). [#13873](https://github.com/chef/chef/pull/13873))
+- Improved debug logging output when the service resource can't enable a service. ([#13959](https://github.com/chef/chef/pull/13959))
+
+## Resource bug fixes
+
+- Fixed the zypper_package resource to handle error 104 when removing a non-existent package properly. ([#14150](https://github.com/chef/chef/pull/14150))
+- Fixed the windows_service resource, which would trigger a change on every execution if you specify a service description. ([#14064](https://github.com/chef/chef/pull/14064)) Thanks [@jakauppila](https://github.com/jakauppila)!
+- Fixed the chef_client_systemd_timer resource to accept integer values for a unit's CPU quota. ([#14011](https://github.com/chef/chef/pull/14011)) Thanks [@blackknight36](https://github.com/blackknight36)!
+- Fixed the local resource on Windows machines, which now correctly validates if locale-gen is installed. ([#14014](https://github.com/chef/chef/pull/14014))
+- Fixed homebrew_cask, homebrew_tap, and homebrew_update resources error if Homebrew is not in the path. ([#13937](https://github.com/chef/chef/pull/13937))
+- Fixed the chef_client_config resource which was removing permissions to the `\chef` directory on Windows systems. ([#14173](https://github.com/chef/chef/pull/14173))
+
+## Dependencies
+
+- Updated Chef Foundation to 3.1.20. This includes loosening the package dependency chain in Solaris to allow clients with older patch versions than the Solaris builder to still be able to install. ([#14183](https://github.com/chef/chef/pull/14183))
 
 ## Security
-* Correcting sensitive items being written out [PR #13897](https://github.com/chef/chef/pull/13897)
-* Add support for OpenSSL 1.0.2zi [PR #14088](https://github.com/chef/chef/pull/14088)
-* `chef_client_config` breaks with `rights` in the current code base [Issue #14170](https://github.com/chef/chef/issues/14170) - [PR #14173](https://github.com/chef/chef/pull/14173)
+
+- Fixed an issue where sensitive items could be logged or displayed even if the sensitive attribute is set to `true`. ([#13897](https://github.com/chef/chef/pull/13897))
+- Updated OpenSSL to 1.0.2zi. ([#14088](https://github.com/chef/chef/pull/14088))
+
+## Bug fixes
+
+- Updated the `attribute_changed` event hook to handle changes in arrays. Thanks [@Annih](https://github.com/Annih)! ([#13996](https://github.com/chef/chef/pull/13996))
+- Fixed the `knife search` command to correctly handle attributes with a dot, for example, a SemVer version number. ([#13956](https://github.com/chef/chef/pull/13956))
+- Fixed chef-shell in Chef Infra Client mode when debugging a cookbook with attributes. Thanks [@dafyddcrosby](https://github.com/dafyddcrosby)! ([#13941](https://github.com/chef/chef/pull/13941))

@@ -8,4 +8,5 @@
 
 ## Packaging
 - switched to `proxifier2` gem to reflect changes in `ruby/uri`
+- finished removing support for Ruby 2.7. No further testing against that version. (chef#14260)
 

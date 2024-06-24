@@ -4,8 +4,8 @@
 
 ## Resource Updates
   * chef/chef:
-    * fix bug in chef_client_config resource template for client.rb [chef/chef#14255](https://github.com/chef/chef/pull/14255) - [Stromweld](https://github.com/Stromweld)
-fix bug in client.rb when listed property is a bool and checks for .empty? generates undefined method error.
+    * fix bug in `chef_client_config` resource template for `client.rb` [chef/chef#14255](https://github.com/chef/chef/pull/14255) - [Stromweld](https://github.com/Stromweld)
+fix bug in `client.rb` when listed property is a `bool` and checks for `.empty?` generate undefined method error.
     * Safeguard for undefined and fix reference to CHEF_FOUNDATION_VERSION [chef/chef#14252](https://github.com/chef/chef/pull/14252) - [tpowell-progress](https://github.com/tpowell-progress)
 Change to `pre-command` is to prevent:
 

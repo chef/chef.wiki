@@ -6,18 +6,8 @@
   * chef/chef:
     * fix bug in `chef_client_config` resource template for `client.rb` [chef/chef#14255](https://github.com/chef/chef/pull/14255) - [Stromweld](https://github.com/Stromweld)
 fix bug in `client.rb` when listed property is a `bool` and checks for `.empty?` generate undefined method error.
-    * Safeguard for undefined and fix reference to CHEF_FOUNDATION_VERSION [chef/chef#14252](https://github.com/chef/chef/pull/14252) - [tpowell-progress](https://github.com/tpowell-progress)
-Change to `pre-command` is to prevent:
-
-```
-C:/bk018dc96f97171dc5b89d/.buildkite/hooks/pre-command: line 19: [: ==: unary operator expected
-```
-
-The change in `prep_and_run_tests.ps1` is to match `omnibus_chef_build.ps1` in using `${env:CHEF_FOUNDATION_VERSION}` instead of `$CHEF_FOUNDATION_VERSION`. The environment variable `CHEF_FOUNDATION_VERSION` gets forwarded via `--env CHEF_FOUNDATION_VERSION` in the `docker` invocation, but that will population the `$env:` variable inside the container.
-
-    * add umask to chef_client_systemd_timer [chef/chef#14238](https://github.com/chef/chef/pull/14238) - [Stromweld](https://github.com/Stromweld)
+    * add `umask` to chef_client_systemd_timer [chef/chef#14238](https://github.com/chef/chef/pull/14238) - [Stromweld](https://github.com/Stromweld)
 Add property to modify the Service UMask directive in the SystemD unit content. This allows fixing of the chef-client umask for files and directories created by chef-client. Hardened systems change the system default which then breaks chef-client package installs and file creations for configuration management.
-
     * Fix requiring of chef-utils/version_string. [chef/chef#14256](https://github.com/chef/chef/pull/14256) - [tpowell-progress](https://github.com/tpowell-progress)
 Fixes a problem that most recently manifested in a `bundle install` in `chef/cheffish` but we've since other manifestations elsewhere. The problem is that the `eval(IO.read("chef-utils/lib/chef-utils/version_string.rb"))` doesn't fix the fact that `chef-utils/version_string` isn't in the load path for the later `require "chef-utils/version_string"` another solution might be to just `eval` or `require "chef-utils/version_string"` but the `eval` feels like unnecessary messiness.
 
@@ -31,8 +21,6 @@ Example error:
  #  
  #  -------------------------------------------
 ```
-
-
     * remove repetitive words [chef/chef#14281](https://github.com/chef/chef/pull/14281) - [carrychair](https://github.com/carrychair)
 
     * correct logic for `use_choco_list` in chocolatey_package provider [chef/chef#14227](https://github.com/chef/chef/pull/14227) - [jaymzjulian](https://github.com/jaymzjulian)

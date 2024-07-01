@@ -1,3 +1,7 @@
+## Security
+* OpenSSL 3.0.9 has been introduced for all platforms except macOS, Windows, and AIX
+* Amazon and Ubuntu now support FIPS for ARM.
+
 ## Resource Updates
 * `chef_client_systemd_timer`: add `umask` [chef/chef#14238](https://github.com/chef/chef/pull/14238) - [Stromweld](https://github.com/Stromweld)
 * `chocolatey_package`: correct logic for `use_choco_list` (regression + downcase fix) [chef/chef#14227](https://github.com/chef/chef/pull/14227) - [jaymzjulian](https://github.com/jaymzjulian)
@@ -49,6 +53,3 @@ There is some confusion about `add_account_right` and whether it can take immedi
 ## Packaging
 * Removing OSX 10.15 support per request from Build Services [chef/chef#14291](https://github.com/chef/chef/pull/14291) - [johnmccrae](https://github.com/johnmccrae)
 
-## Security
-* Amazon and Ubuntu now support FIPS for ARM.
-* OpenSSL 3.0.9 has been introduced for all platforms except macOS, Windows, and AIX

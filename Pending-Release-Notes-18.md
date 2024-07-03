@@ -52,4 +52,6 @@ There is some confusion about `add_account_right` and whether it can take immedi
 
 ## Packaging
 * Removing OSX 10.15 support per request from Build Services [chef/chef#14291](https://github.com/chef/chef/pull/14291) - [johnmccrae](https://github.com/johnmccrae)
+* Bump Ruby 3.1 from 3.1.2 to 3.1.4 to pick up `curl` version bump to curl 8.0.1 and perl 5, version 36 
+
 

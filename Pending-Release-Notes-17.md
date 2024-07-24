@@ -4,7 +4,9 @@
 
 ## Resource Updates
 Fix error due to method name conflict in Azure Secrets Manager [#14439](https://github.com/chef/chef/pull/14439)
+
 Updating win32-process [#14479](https://github.com/chef/chef/pull/14479)
+
 Backport of 14465 - client_config no method error [#14466](https://github.com/chef/chef/pull/14466)
 Backport fix for chef-client-config [#14431](https://github.com/chef/chef/pull/14431)
 Updating the Vault gem [#14424](https://github.com/chef/chef/pull/14424)

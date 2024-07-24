@@ -15,7 +15,7 @@ Backport: Chef-17 - Remove EOL warning [#14367](https://github.com/chef/chef/pul
 Revert backport PR14064 [#14335](https://github.com/chef/chef/pull/14335)\
 Updating Freebsd versions [#14307](https://github.com/chef/chef/pull/14307)\
 Updating train-core [#14480](https://github.com/chef/chef/pull/14480)\
-Updating gems [#14303](https://github.com/chef/chef/pull/14303\
+Updating gems [#14303](https://github.com/chef/chef/pull/14303)\
 Updating omnibus-software [#14304](https://github.com/chef/chef/pull/14304)\
 Pulling in updated Omnibus and Omnibus-Software [#14300](https://github.com/chef/chef/pull/14300)\
 Remove macos10.15 support [#14292](https://github.com/chef/chef/pull/14292)\

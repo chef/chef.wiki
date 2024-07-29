@@ -29,7 +29,7 @@ Chef-PowerShell to v18 [#14274](https://github.com/chef/chef/pull/14274)
 
 ## Packaging
 Updating build targets [#14501](https://github.com/chef/chef/pull/14501)\
-Bump artifactory from 3.0.15 to 3.0.17 in /omnibus [#14269](https://github.com/chef/chef/pull/14269)\
+Bump artifactory from 3.0.15 to 3.0.17 in /omnibus [#14269](https://github.com/chef/chef/pull/14269)
 
 ## Security
 

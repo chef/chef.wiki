@@ -25,7 +25,7 @@ Forcing bundle update to get the URI gem to load properly [#14270](https://githu
 Updating to properly load URI for Fedora [#14271](https://github.com/chef/chef/pull/14271)\
 Restricting kitchen-inspec to "~>2.5.2" [#14273](https://github.com/chef/chef/pull/14273)\
 Bumping inspec-core minimum version requirement [#14276](https://github.com/chef/chef/pull/14276)\
-Chef-PowerShell to v18 [#14274](https://github.com/chef/chef/pull/14274)\
+Chef-PowerShell to v18 [#14274](https://github.com/chef/chef/pull/14274)
 
 ## Packaging
 Updating build targets [#14501](https://github.com/chef/chef/pull/14501)\

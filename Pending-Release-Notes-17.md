@@ -3,6 +3,8 @@
 ## New Resources
 
 ## Resource Updates
+Freebsd testing updates to get past group_spec errors [#14528](https://github.com/chef/chef/pull/14528)\
+OpenSSL 3 bump for Chef 17 [#14403](https://github.com/chef/chef/pull/14403)\
 Fix error due to method name conflict in Azure Secrets Manager [#14439](https://github.com/chef/chef/pull/14439)\
 Updating win32-process [#14479](https://github.com/chef/chef/pull/14479)\
 Backport of 14465 - client_config no method error [#14466](https://github.com/chef/chef/pull/14466)\

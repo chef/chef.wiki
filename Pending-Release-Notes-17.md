@@ -1,6 +1,6 @@
 ## Compliance Phase Improvements
 
-## New Resources
+## New Features
 
 ## Resource Updates
 Freebsd testing updates to get past group_spec errors [#14528](https://github.com/chef/chef/pull/14528)\

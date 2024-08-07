@@ -1,1 +1,21 @@
- 
+ As of August 2024, we are directed to follow a new format for updating/writing release notes. Please use this format
+
+New Features
+
+Any new features are written in the form of "Added <new feature> so that <benefit>."
+
+Improvements
+That's usually in the form of "<Description of thing added/removed/updated>...<benefit to user>."
+For example, "We removed the EOL warning from Chef Infra Client because it's no longer released on a regular cadence.",
+or "We updated OpenSSL to 3.0 to fix <security bug>."
+Bug fixes
+That's usually in the form of "Chef Infra Client now correctly handles <broken feature that now works>."
+EG "Chef Infra Client now correctly fetches secrets from Azure Secrets Manager."
+Dependency updates
+If it's just a regular dependency update and not related to some security bug or customer bug, those can be added to a Dependency Updates section and just listed, like "- Updated <dependency> to <version>." or "Updated <dependency> from <old version> to <new version>."
+Packages
+That's just the platforms that we build Client to run on, like macos 10.15.
+That can be "We <now build>< or ><no longer build> Chef Infra Client packages for <platform and version>."
+Other things
+You can also skip things that don't directly affect customers like fixing broken pipelines/Expeditor, docs changes, testing etc...
+There's more details to writing release notes in this guide. They've got release note formulas that might be helpful. https://www.thegooddocsproject.dev/template/guide-release-notes

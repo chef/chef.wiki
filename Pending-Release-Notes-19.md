@@ -1,10 +1,12 @@
-## Compliance Phase Improvements
+## New Features
 
-## New Resources
+## Improvements
 
-## Resource Updates
+## Bug Fixes
 
-## Packaging
+## Dependency Updates
 
-## Security
+## Packages
+
+## Other Things
 

@@ -1,12 +1,11 @@
 ## New Features
 
 ## Improvements
-Freebsd testing updates to get past group_spec errors [#14528](https://github.com/chef/chef/pull/14528)\
-OpenSSL 3 bump for Chef 17 [#14403](https://github.com/chef/chef/pull/14403)\
-Fix error due to method name conflict in Azure Secrets Manager [#14439](https://github.com/chef/chef/pull/14439)\
-Updating win32-process [#14479](https://github.com/chef/chef/pull/14479)\
-Backport of 14465 - client_config no method error [#14466](https://github.com/chef/chef/pull/14466)\
-Backport fix for chef-client-config [#14431](https://github.com/chef/chef/pull/14431)\
+We updated Freebsd 13.3 tests to get past group_spec errors [#14528](https://github.com/chef/chef/pull/14528)\
+
+
+
+
 Updating the Vault gem [#14424](https://github.com/chef/chef/pull/14424)\
 Updating the FFI gem [#14430](https://github.com/chef/chef/pull/14430)\
 Update omnibus software [#14422](https://github.com/chef/chef/pull/14422)\
@@ -28,12 +27,17 @@ Bumping inspec-core minimum version requirement [#14276](https://github.com/chef
 Chef-PowerShell to v18 [#14274](https://github.com/chef/chef/pull/14274)
 
 ## Bug Fixes
+There was a method name conflict in the Azure Secrets Manager which we corrected [#14439](https://github.com/chef/chef/pull/14439)\
+We updated the client.erb file to correctly process boolean properties. Previously 2 of the properties threw No Method Errors when used [#14466](https://github.com/chef/chef/pull/14466)\
+This was a fix for a chef-client-config resource bug in client.rb when a listed property is a bool and the code checks for .empty?, it generates an undefined method error. [#14431](https://github.com/chef/chef/pull/14431)\
 
 ## Dependency Updates
+Updated chef-client to OpenSSL 3.0.9 for most supported OS's [#14403](https://github.com/chef/chef/pull/14403)\
+Updated the win32-process gem dependency. We were getting needless dependency errors in the Verify pipeline. [#14479](https://github.com/chef/chef/pull/14479)\
 
 ## Packaging
-Updating build targets [#14501](https://github.com/chef/chef/pull/14501)\
-Bump artifactory from 3.0.15 to 3.0.17 in /omnibus [#14269](https://github.com/chef/chef/pull/14269)
+We Updated build targets in the verify pipeline to remove support for Windows 8, 2012, 2012R2 and Ubuntu 16. We added support for Ubuntu 22.04, and 24.04 [#14501](https://github.com/chef/chef/pull/14501)\
+We now support Artifactory 3.0.17 in /omnibus [#14269](https://github.com/chef/chef/pull/14269)
 
 ## Other Things
 

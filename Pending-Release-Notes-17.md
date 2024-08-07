@@ -1,8 +1,6 @@
-## Compliance Phase Improvements
-
 ## New Features
 
-## Resource Updates
+## Improvements
 Freebsd testing updates to get past group_spec errors [#14528](https://github.com/chef/chef/pull/14528)\
 OpenSSL 3 bump for Chef 17 [#14403](https://github.com/chef/chef/pull/14403)\
 Fix error due to method name conflict in Azure Secrets Manager [#14439](https://github.com/chef/chef/pull/14439)\
@@ -29,9 +27,13 @@ Restricting kitchen-inspec to "~>2.5.2" [#14273](https://github.com/chef/chef/pu
 Bumping inspec-core minimum version requirement [#14276](https://github.com/chef/chef/pull/14276)\
 Chef-PowerShell to v18 [#14274](https://github.com/chef/chef/pull/14274)
 
+## Bug Fixes
+
+## Dependency Updates
+
 ## Packaging
 Updating build targets [#14501](https://github.com/chef/chef/pull/14501)\
 Bump artifactory from 3.0.15 to 3.0.17 in /omnibus [#14269](https://github.com/chef/chef/pull/14269)
 
-## Security
+## Other Things
 

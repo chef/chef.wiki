@@ -16,7 +16,7 @@
 
 - Removed Ruby 2.7 support. ([#14260](https://github.com/chef/chef/pull/14260))
 
-- Updated OpenSSL to 3.0.9 for most supported OS's. ([#14403](https://github.com/chef/chef/pull/14403))
+- Updated OpenSSL to 3.0.9 for most supported OSs. ([#14403](https://github.com/chef/chef/pull/14403))
 
 - Updated the win32-process gem dependency. We were getting needless dependency errors in the verify pipeline. ([#14479](https://github.com/chef/chef/pull/14479))
 
@@ -24,7 +24,7 @@
 
 - We constrained support for the FFI gem to prevent loading version 17, which is incompatible with Chef Infra Client 17. ([#14430](https://github.com/chef/chef/pull/14430))
 
-- We updated omnibus software to include v17 of the FFI gem. ([#14422](https://github.com/chef/chef/pull/14422))
+- Updated omnibus software to include FFI gem version 17. ([#14422](https://github.com/chef/chef/pull/14422))
 
 - Updated train-core to pin the version to one that supports Ruby 3.0.x. ([#14480](https://github.com/chef/chef/pull/14480))
 
@@ -32,15 +32,15 @@
 
 - This update is the precursor to the one just above that patches the resolv.rb file. We're pulling in updated Omnibus and Omnibus-Software. ([#14300](https://github.com/chef/chef/pull/14300))
 
-- Now loading the URI gem version 0.10.1 for Fedora ([#14271](https://github.com/chef/chef/pull/14271))
+- Now loading the URI gem version 0.10.1 for Fedora. ([#14271](https://github.com/chef/chef/pull/14271))
 
 - Updated Chef-PowerShell gem to version 18. ([#14274](https://github.com/chef/chef/pull/14274))
 
-- Restricted kitchen-inspec to "~>2.5.2" ([#14273](https://github.com/chef/chef/pull/14273))
+- Restricted kitchen-inspec to "~>2.5.2". ([#14273](https://github.com/chef/chef/pull/14273))
 
-- Bumped inspec-core minimum version requirement to get past a CVE ([#14276](https://github.com/chef/chef/pull/14276))
+- Bumped inspec-core minimum version requirement to get past a CVE. ([#14276](https://github.com/chef/chef/pull/14276))
 
-- We now support Artifactory 3.0.17 in omnibus ([#14269](https://github.com/chef/chef/pull/14269))
+- We now support Artifactory 3.0.17 in omnibus. ([#14269](https://github.com/chef/chef/pull/14269))
 
 ## Packaging
 

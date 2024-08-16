@@ -49,6 +49,7 @@ Added support for the following platforms:
 - Ubuntu 22.04
 - Ubuntu 24.04
 - FreeBSD 13
+- Amazon Linux 2023
 
 Removed support for the following platforms:
 

@@ -3,6 +3,9 @@
 ## Improvements
 
 - We removed the EOL (End Of Life) warning because major Chef Infra Client releases are no longer scheduled. ([#14367](https://github.com/chef/chef/pull/14367))
+- Chef-17 Updated OpenSSL to 3.0.9 for most supported OSs. ([#14403](https://github.com/chef/chef/pull/14403))
+- Added support to the openssl_helper for multiple versions of Openssl. [#14558](https://github.com/chef/chef/pull/14558)
+- Put an `install_if` on openssl to improve testing success on Macos[#14534](https://github.com/chef/chef/pull/14534)
 
 ## Bug Fixes
 
@@ -12,11 +15,16 @@
 
 - The chef_client_config resource now correctly handles boolean values in `policy_persist_run_list`, and `minimal_ohai` properties. Previously it returned an undefined method error. ([#14431](https://github.com/chef/chef/pull/14431))
 
+- NTP/AppArmor tests were failing in testing for Ubuntu 22.04 but not production. We blocked the testing in Test-Kitchen. [#14556](https://github.com/chef/chef/pull/14556)
+
+- Centos 7 and 8 are EOL but we still support them for a bit longer. We had to update the repositories they draw from to allow testing to complete. [#14552](https://github.com/chef/chef/pull/14552)
+
+- We updated Freebsd testing to get past group_spec errors [#14528](https://github.com/chef/chef/pull/14528)
+
+- 
 ## Dependency Updates
 
 - Removed Ruby 2.7 support. ([#14260](https://github.com/chef/chef/pull/14260))
-
-- Updated OpenSSL to 3.0.9 for most supported OSs. ([#14403](https://github.com/chef/chef/pull/14403))
 
 - Updated the win32-process gem dependency. We were getting needless dependency errors in the verify pipeline. ([#14479](https://github.com/chef/chef/pull/14479))
 
@@ -41,6 +49,12 @@
 - Bumped inspec-core minimum version requirement to get past a CVE. ([#14276](https://github.com/chef/chef/pull/14276))
 
 - We now support Artifactory 3.0.17 in omnibus. ([#14269](https://github.com/chef/chef/pull/14269))
+
+- Updated our RDOC dependency to get past a CVE [#14548](https://github.com/chef/chef/pull/14548)
+
+- Fix a regression in calling `choco --version` [#14523](https://github.com/chef/chef/pull/14523)
+
+- Cosmetic and Testing update for the Yum package provider [#14536](https://github.com/chef/chef/pull/14536)
 
 ## Packaging
 

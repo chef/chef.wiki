@@ -21,7 +21,6 @@
 
 - We updated Freebsd testing to get past group_spec errors [#14528](https://github.com/chef/chef/pull/14528)
 
-- 
 ## Dependency Updates
 
 - Removed Ruby 2.7 support. ([#14260](https://github.com/chef/chef/pull/14260))

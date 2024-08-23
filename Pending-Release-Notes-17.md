@@ -2,15 +2,15 @@
 
 ## Improvements
 
-- We removed the EOL (End Of Life) warning because major Chef Infra Client releases are no longer scheduled. [#14367](https://github.com/chef/chef/pull/14367)
+- We removed the EOL (End Of Life) warning because major Chef Infra Client releases are no longer scheduled. ([#14367](https://github.com/chef/chef/pull/14367))
 
-- Chef-17 Updated OpenSSL to 3.0.9 for most supported OSs. [#14403](https://github.com/chef/chef/pull/14403)
+- Chef-17 Updated OpenSSL to 3.0.9 for most supported OSs. ([#14403](https://github.com/chef/chef/pull/14403))
 
-- Updated OpenSSL support to include AIX as supported using 3.0.9 [#14567](https://github.com/chef/chef/pull/14567)
+- Updated OpenSSL support to include AIX as supported using 3.0.9. ([#14567](https://github.com/chef/chef/pull/14567))
 
-- Added support to the openssl_helper for multiple versions of Openssl. [#14558](https://github.com/chef/chef/pull/14558)
+- Added support to the openssl_helper for multiple versions of Openssl. ([#14558](https://github.com/chef/chef/pull/14558))
 
-- Put an `install_if` on openssl to improve testing success on Macos[#14534](https://github.com/chef/chef/pull/14534)
+- Put an `install_if` on openssl to improve testing success on Macos. ([#14534](https://github.com/chef/chef/pull/14534))
 
 ## Bug Fixes
 

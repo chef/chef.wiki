@@ -4,7 +4,7 @@
 
 - We removed the EOL (End Of Life) warning because major Chef Infra Client releases are no longer scheduled. ([#14367](https://github.com/chef/chef/pull/14367))
 
-- Chef-17 Updated OpenSSL to 3.0.9 for most supported OSs. ([#14403](https://github.com/chef/chef/pull/14403))
+- Chef-17 Updated OpenSSL to 3.0.9 for most supported OS's. ([#14403](https://github.com/chef/chef/pull/14403))
 
 - Added support to the openssl_helper for multiple versions of Openssl. ([#14558](https://github.com/chef/chef/pull/14558))
 

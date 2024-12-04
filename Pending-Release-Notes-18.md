@@ -25,7 +25,7 @@ Chef Infra Client now correctly handles the chef_client_config resource. Previou
 We corrected an issue with deleting Windows users that would cause a converge error. [14575](https://github.com/chef/chef/pull/14575)
 
 ## Dependency Updates
-Updated Ruby to 3.1.6 and updated OpenSSL to 3.2.0. [14627](https://github.com/chef/chef/pull/14627)\
+Updated Ruby to 3.1.6 and updated OpenSSL to 3.0.9. [14627](https://github.com/chef/chef/pull/14627)\
 Updated Ohai to 18.2. [14549](https://github.com/chef/chef/pull/14549) \
 We also Updated Ohai to 18.2.4. [14619](https://github.com/chef/chef/pull/14619) \
 We updated the rdoc gem in Ruby to overcome a CVE. [14550](https://github.com/chef/chef/pull/14550) \

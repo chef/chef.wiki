@@ -39,7 +39,6 @@ Chef-18 Updated it's dependency on Chef-Foundation to v 3.2.12. [14722](https://
 
 ## Packages
 Dropped support for Centos 6, 7, and 8. [14586](https://github.com/chef/chef/pull/14586) \
-We removed support for FreeBSD. [14574](https://github.com/chef/chef/pull/14574) \
 It was time to remove support for Chef-16, Windows Server 2012, Solaris2 5.11 and EL6. [14683](https://github.com/chef/chef/pull/14683)
 
 ## Other Things

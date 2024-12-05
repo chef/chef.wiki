@@ -38,7 +38,7 @@ Bundler 2.5.23 was behaving poorly. [14714](https://github.com/chef/chef/pull/14
 Chef-18 Updated it's dependency on Chef-Foundation to v 3.2.12. [14722](https://github.com/chef/chef/pull/14722)
 
 ## Packages
-It was time to remove support for Chef-16, Windows Server 2012, and EL6. [14683](https://github.com/chef/chef/pull/14683)
+It was time to remove support for Chef-16, and Windows Server 2012 [14683](https://github.com/chef/chef/pull/14683)
 
 ## Other Things
 We added a minor tweak for Windows logging. [14680](https://github.com/chef/chef/pull/14680) \

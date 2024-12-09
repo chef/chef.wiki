@@ -1,4 +1,12 @@
+## Release Date: 12 December, 2024
+
 ## New Features
+
+## CVE's
+We got past CVE's for perl, cgi and curl by upgrading Ruby, and the Ruby Devkit for Windows. [138](https://github.com/chef/chef-foundation/pull/138), also [1939](https://github.com/chef/omnibus-software/pull/1939)
+Rake had a CVE, we updated that here. [14604](https://github.com/chef/chef/pull/14604) \
+Webrick 1.8.1 has a CVE. We update to the correct version here. [14695](https://github.com/chef/chef/pull/14695) \
+We updated the rdoc gem in Ruby to overcome a CVE. [14550](https://github.com/chef/chef/pull/14550)
 
 ## Improvements
 We updated a number of tests to get the pipelines working. [14557](https://github.com/chef/chef/pull/14557) \
@@ -28,14 +36,11 @@ We corrected an issue with deleting Windows users that would cause a converge er
 Updated Ruby to 3.1.6 and updated OpenSSL to 3.0.9. [14627](https://github.com/chef/chef/pull/14627)\
 Updated Ohai to 18.2. [14549](https://github.com/chef/chef/pull/14549) \
 We also Updated Ohai to 18.2.4. [14619](https://github.com/chef/chef/pull/14619) \
-We updated the rdoc gem in Ruby to overcome a CVE. [14550](https://github.com/chef/chef/pull/14550) \
 Updated the Linter mechanism. [14566](https://github.com/chef/chef/pull/14566) \
 Digi Cert was updated for Windows. [14600](https://github.com/chef/chef/pull/14600) \
-Rake had a CVE, we updated that here. [14604](https://github.com/chef/chef/pull/14604) \
 License Scout needed an update. [14606](https://github.com/chef/chef/pull/14606) \
-Webrick 1.8.1 has a CVE. We update to the correct version here. [14695](https://github.com/chef/chef/pull/14695) \
 Bundler 2.5.23 was behaving poorly. [14714](https://github.com/chef/chef/pull/14714) \
-Chef-18 Updated it's dependency on Chef-Foundation to v 3.2.12. [14722](https://github.com/chef/chef/pull/14722)
+Chef-18 Updated it's dependency on Chef-Foundation to v3.2.12. [14722](https://github.com/chef/chef/pull/14722)
 
 ## Packages
 It was time to remove support for Chef-16, and Windows Server 2012 [14683](https://github.com/chef/chef/pull/14683)

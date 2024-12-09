@@ -3,7 +3,7 @@
 ## New Features
 
 ## CVE's
-We got past CVE's for perl, cgi and curl by upgrading Ruby, and the Ruby Devkit for Windows. [138](https://github.com/chef/chef-foundation/pull/138), also [1939](https://github.com/chef/omnibus-software/pull/1939)
+We got past CVE's for perl, cgi and curl by upgrading Ruby, and the Ruby Devkit for Windows. [138](https://github.com/chef/chef-foundation/pull/138), also [1939](https://github.com/chef/omnibus-software/pull/1939) \
 Rake had a CVE, we updated that here. [14604](https://github.com/chef/chef/pull/14604) \
 Webrick 1.8.1 has a CVE. We update to the correct version here. [14695](https://github.com/chef/chef/pull/14695) \
 We updated the rdoc gem in Ruby to overcome a CVE. [14550](https://github.com/chef/chef/pull/14550)

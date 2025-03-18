@@ -31,7 +31,7 @@
 
 ### Compliance phase
 
-- Updated Chef Inspec to v5.22.65. ([#14841](https://github.com/chef/chef/pull/14841))
+- Updated Chef Inspec to v5.22.72. ([#14841](https://github.com/chef/chef/pull/14841))
 - The `quiet` attribute in Compliance Phase now correctly suppresses CLI output when set to `true`. ([#14817](https://github.com/chef/chef/pull/14817))
 
 ## Bug Fixes

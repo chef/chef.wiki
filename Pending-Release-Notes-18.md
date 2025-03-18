@@ -4,26 +4,45 @@
 
 ## Improvements
 
-- Updated `Chef::Util::Powershell::PSCredential` to avoid leaking credentials as plain text on inspect. ([#14897](https://github.com/chef/chef/pull/14897))
-- Added a new `signed_by` option for `apt_repository` resource. ([#14131](https://github.com/chef/chef/pull/14131))
-- Updated the `only_record_changes` option for `registry_key` resource to be `true` by default for cleaner reports. ([#14883](https://github.com/chef/chef/pull/14883))
-- Improved manifest record search for `RemoteFileVendor`. ([#14829](https://github.com/chef/chef/pull/14829))
-- Updated the `whatinstalled` action for `dnf_package` resource to target package by name in situations it was previously target providers. ([#14821](https://github.com/chef/chef/pull/14821))
+- Updated `Chef::Util::Powershell::PSCredential` to avoid leaking credentials as plaintext in resources. ([#14897](https://github.com/chef/chef/pull/14897))
+- Improved performance when fetching remote cookbooks using `Chef::Cookbook::RemoteFileVendor`. Thanks [@dafyddcrosby](https://github.com/dafyddcrosby)! ([#14829](https://github.com/chef/chef/pull/14829))
+
+### Resource improvements
+
+- In the `apt_repository` resource, we added the `signed_by` property.
+
+  If set to `true` and a key is supplied, apt_repository uses the key in the Signed-By option to verify the authenticity of packages.
+  If set to a string, apt_repository passes it to the Signed-By option.
+  
+  The default value is `true`.
+  
+  Thanks @[tmccombs](https://github.com/tmccombs)! ([#14131](https://github.com/chef/chef/pull/14131))
+
+- In the `registry_key` resource, the `only_record_changes` option is now `true` by default for cleaner reports.
+  This option suppresses reporting of the current value of sibling values in a registry key.
+  ([#14883](https://github.com/chef/chef/pull/14883))
+
+- In the `dnf_package` resource, we updated the `:remove` action.
+  Previously, `:remove` would attempt to uninstall the package manager if the specified package is version locked. Thanks [@vmagro](https://github.com/vmagro)! ([#14821](https://github.com/chef/chef/pull/14821))
 
 ### Licensing
 
-- Updated the warning message for licensing with more information. ([#14795](https://github.com/chef/chef/pull/14795))
+- We updated the Chef licensing warning message with more information. ([#14795](https://github.com/chef/chef/pull/14795))
 
 ### Compliance phase
 
 - Updated Chef Inspec to v5.22.65. ([#14841](https://github.com/chef/chef/pull/14841))
-- Fixed the quiet mode in compliance phase that was failing to suppress CLI output when set to `true`. ([#14817](https://github.com/chef/chef/pull/14817))
+- The `quiet` attribute in Compliance Phase now correctly suppresses CLI output when set to `true`. ([#14817](https://github.com/chef/chef/pull/14817))
 
 ## Bug Fixes
 
-- Fixed missing Visual C++ dependency issue for windows habitat package when running Chef Client. ([#14906](https://github.com/chef/chef/pull/14906))
-- Fixed licensing issue while running knife bootstrap in airgapped environments. ([#14777](https://github.com/chef/chef/pull/14777))
-- Fixed gem installation on Windows which was failing due to long file names. ([#14780](https://github.com/chef/chef/pull/14780))
+- We fixed an error where the Windows Chef Infra Client Habitat package stated that Microsoft Visual C++ is missing and is a required dependency. ([#14906](https://github.com/chef/chef/pull/14906))
+- We fixed a licensing issue when running `knife bootstrap` in air-gapped environments. If a Chef Local Licensing Service or license isn't set, it would attempt to connect to Chef's licensing server and return an error instead of a warning. ([#14777](https://github.com/chef/chef/pull/14777))
+- We fixed a "No such file or directory" error when Chef Infra Client is installed as a gem on Windows. ([#14780](https://github.com/chef/chef/pull/14780))
+
+## Packages
+
+- We no longer build packages for macOS 11 Big Sur. ([#14782](https://github.com/chef/chef/pull/14782))
 
 ## Dependency updates
 
@@ -34,11 +53,7 @@
 - Updated Train-WinRM to ~> 0.2.17. ([#14842](https://github.com/chef/chef/pull/14842))
 - Limit `ffi` gem to be no later than 1.17.0. ([#14809](https://github.com/chef/chef/pull/14809))
 
-## Packages
-
-- We no longer build packages for MacOS 11 Big Sur. ([#14782](https://github.com/chef/chef/pull/14782))
-
-### Bundled Dependencies
+### Bundled dependencies
 
 - Bundled `ohai` updated from `18.2.4` to `18.2.5`.
 - Bundled `ffi (~> 1.9)` replaced with `ffi (~> 1.9, <= 1.17.0)`.

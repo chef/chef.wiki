@@ -51,7 +51,7 @@ Release Date: 12 December, 2024.
 - Bundled `aws-sdk-secretsmanager` updated from `1.108.0` to `1.112.0`.
 - Bundled `aws-sigv4` updated from `1.10.0` to `1.11.0`.
 - Bundled `bigdecimal` updated from `3.1.8` to `3.1.9`.
-- Bundled `gyoku (1.4.0)` replaced with `chef-gyoku` `1.4.1`.
+- Bundled `gyoku (1.4.0)` replaced with `chef-gyoku (1.4.1)`.
 - Bundled `winrm (2.3.9)` replaced with `chef-winrm (2.3.11)`.
 - Bundled `winrm-elevated (1.2.3)` replaced with `chef-winrm-elevated (1.2.5)`.
 - Bundled `winrm-fs (1.3.5)` replaced with `chef-winrm-fs (1.3.7)`.

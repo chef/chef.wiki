@@ -36,6 +36,8 @@
 
 ## Packages
 
+- We no longer build packages for MacOS 11 Big Sur. ([#14782](https://github.com/chef/chef/pull/14782))
+
 ### Bundled Dependencies
 
 - Bundled `ohai` updated from `18.2.4` to `18.2.5`.

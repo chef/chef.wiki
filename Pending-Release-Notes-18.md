@@ -67,7 +67,7 @@ Release Date: 12 December, 2024.
 - Bundled `mime-types` updated from `3.5.2` to `3.6.0`.
 - Bundled `mime-types-data` updated from `3.2024.0903` to `3.2025.0204`.
 - Bundled `mime-types` updated from `3.5.2` to `3.6.0`.
-- Bundled `minitest (5.25.5)`
+- Bundled `minitest (5.25.5)`.
 - Bundled `mixlib-log` updated from `3.0.9` to `3.1.1`.
 - Bundled `mixlib-shellout` updated from `3.2.8` to `3.3.6`.
 - Bundled `net-ftp` updated from `0.3.7` to `0.3.8`.
@@ -84,10 +84,10 @@ Release Date: 12 December, 2024.
 - Bundled `rubocop-ast` updated from `1.32.3` to `1.38.0`.
 - Bundled `rubyzip` updated from `2.3.2` to `2.4.1`.
 - Bundled `rubyzip` updated from `2.3.2` to `2.4.1`.
-- Removed `stringio (3.0.1.1)`
+- Removed `stringio (3.0.1.1)`.
 - Bundled `time` updated from `0.4.0` to `0.4.1`.
 - Bundled `timeout` updated from `0.4.1` to `0.4.3`.
-- Bundled `tzinfo (2.0.6)`
+- Bundled `tzinfo (2.0.6)`.
 - Bundled `uri` updated from `0.13.1` to `1.0.2`.
 - Bundled `webmock` updated from `3.23.1` to `3.25.0`.
 - Bundled `webrick` updated from `1.8.2` to `1.9.1`.

@@ -8,7 +8,7 @@ Release Date: 12 December, 2024.
 ## Improvements
 
 - Added a new `signed_by` option for `apt_repository` resource. ([#14131](https://github.com/chef/chef/pull/14131))
-- Updated the `only_record_changes` for `registry_key` resource to be `true` by default for cleaner reports. ([#14883](https://github.com/chef/chef/pull/14883))
+- Updated the `only_record_changes` option for `registry_key` resource to be `true` by default for cleaner reports. ([#14883](https://github.com/chef/chef/pull/14883))
 - Improved manifest record search for `RemoteFileVendor`. ([#14829](https://github.com/chef/chef/pull/14829))
 - Updated the `whatinstalled` action for `dnf_package` resource to target package by name in situations it was previously target providers. ([#14821](https://github.com/chef/chef/pull/14821))
 

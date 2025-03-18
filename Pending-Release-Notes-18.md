@@ -7,7 +7,7 @@ Release Date: 12 December, 2024.
 
 ## Improvements
 
-- Update `Chef::Util::Powershell::PSCredential` to avoid leaking credentials as plain text on inspect. ([#14897](https://github.com/chef/chef/pull/14897))
+- Updated `Chef::Util::Powershell::PSCredential` to avoid leaking credentials as plain text on inspect. ([#14897](https://github.com/chef/chef/pull/14897))
 - Added a new `signed_by` option for `apt_repository` resource. ([#14131](https://github.com/chef/chef/pull/14131))
 - Updated the `only_record_changes` option for `registry_key` resource to be `true` by default for cleaner reports. ([#14883](https://github.com/chef/chef/pull/14883))
 - Improved manifest record search for `RemoteFileVendor`. ([#14829](https://github.com/chef/chef/pull/14829))

@@ -51,6 +51,7 @@
 - Bundled `aws-sigv4` updated from `1.10.0` to `1.11.0`.
 - Bundled `bigdecimal` updated from `3.1.8` to `3.1.9`.
 - Bundled `gyoku (1.4.0)` replaced with `chef-gyoku (1.4.1)`.
+- Bundled `chef-zero` updated from `15.0.11` to `15.0.17`.
 - Bundled `winrm (2.3.9)` replaced with `chef-winrm (2.3.11)`.
 - Bundled `winrm-elevated (1.2.3)` replaced with `chef-winrm-elevated (1.2.5)`.
 - Bundled `winrm-fs (1.3.5)` replaced with `chef-winrm-fs (1.3.7)`.
@@ -62,6 +63,8 @@
 - Bundled `faraday-net_http` updated from `3.3.0` to `3.4.0`.
 - Bundled `http-cookie` updated from `1.0.7` to `1.0.8`.
 - Bundled `i18n (1.14.7)`.
+- Bundled `inspec-core` updated from `5.22.58` to `5.22.65`.
+- Bundled `inspec-core-bin` updated from `5.22.58` to `5.22.65`.
 - Bundled `json` updated from `2.7.2` to `2.10.0`.
 - Bundled `mime-types` updated from `3.5.2` to `3.6.0`.
 - Bundled `mime-types-data` updated from `3.2024.0903` to `3.2025.0204`.
@@ -86,6 +89,7 @@
 - Removed `stringio (3.0.1.1)`.
 - Bundled `time` updated from `0.4.0` to `0.4.1`.
 - Bundled `timeout` updated from `0.4.1` to `0.4.3`.
+- Bundled `train-winrm` updated from `0.2.13` to `0.2.17`.
 - Bundled `tzinfo (2.0.6)`.
 - Bundled `uri` updated from `0.13.1` to `1.0.2`.
 - Bundled `webmock` updated from `3.23.1` to `3.25.0`.

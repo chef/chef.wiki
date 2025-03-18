@@ -1,6 +1,3 @@
-
-Release Date: 12 December, 2024.
-
 ## Security
 
 - Updated REXML to 3.4.0 to address CVE-2024-49761. ([#14823](https://github.com/chef/chef/pull/14823))

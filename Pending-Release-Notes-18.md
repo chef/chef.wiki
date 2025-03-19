@@ -48,7 +48,7 @@
 
 - Pinned `mixlib-log` to  >= 2.0.3, <= 3.1.1. ([#14905](https://github.com/chef/chef/pull/14905))
 - Updated Chef Zero to 15.0.17. ([#14904](https://github.com/chef/chef/pull/14904))
-- Updated Chef Foundation to v3.2.14. ([#14894](https://github.com/chef/chef/pull/14894))
+- Updated Chef Foundation to v3.2.15. ([#14907](https://github.com/chef/chef/pull/14907))
 - Removed the RDoc pin for ~> 6.4.1 since Ruby 3.1.6 already has the updated version. ([#14857](https://github.com/chef/chef/pull/14857))
 - Updated Train-WinRM to ~> 0.2.17. ([#14842](https://github.com/chef/chef/pull/14842))
 - Limit `ffi` gem to be no later than 1.17.0. ([#14809](https://github.com/chef/chef/pull/14809))

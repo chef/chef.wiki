@@ -78,8 +78,8 @@
 - Bundled `faraday-net_http` updated from `3.3.0` to `3.4.0`.
 - Bundled `http-cookie` updated from `1.0.7` to `1.0.8`.
 - Bundled `i18n (1.14.7)`.
-- Bundled `inspec-core` updated from `5.22.58` to `5.22.65`.
-- Bundled `inspec-core-bin` updated from `5.22.58` to `5.22.65`.
+- Bundled `inspec-core` updated from `5.22.58` to `5.22.72`.
+- Bundled `inspec-core-bin` updated from `5.22.58` to `5.22.72`.
 - Bundled `json` updated from `2.7.2` to `2.10.0`.
 - Bundled `mime-types` updated from `3.5.2` to `3.6.0`.
 - Bundled `mime-types-data` updated from `3.2024.0903` to `3.2025.0204`.

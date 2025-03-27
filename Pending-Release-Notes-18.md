@@ -22,7 +22,7 @@
   This option suppresses reporting of the current value of sibling values in a registry key.
   ([#14883](https://github.com/chef/chef/pull/14883))
 
-- In the `dnf_package` resource, we updated the `:remove` action.
+- In the `dnf_package` resource, we fixed the `:remove` action in cases where a package is version locked.
   Previously, `:remove` would attempt to uninstall the package manager if the specified package is version locked. Thanks [@vmagro](https://github.com/vmagro)! ([#14821](https://github.com/chef/chef/pull/14821))
 
 ### Licensing

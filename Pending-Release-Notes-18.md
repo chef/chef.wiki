@@ -18,8 +18,7 @@
   
   Thanks @[tmccombs](https://github.com/tmccombs)! ([#14131](https://github.com/chef/chef/pull/14131))
 
-- In the `registry_key` resource, the `only_record_changes` option is now `true` by default for cleaner reports.
-  This option suppresses reporting of the current value of sibling values in a registry key.
+- In the `registry_key` resource, we added the `only_record_changes` option, which suppresses the reporting of the current value of sibling values in a registry key. The default value is `true`.
   ([#14883](https://github.com/chef/chef/pull/14883))
 
 - In the `dnf_package` resource, we fixed the `:remove` action in cases where a package is version locked.

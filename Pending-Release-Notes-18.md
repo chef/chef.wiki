@@ -1,16 +1,14 @@
-## Compliance Phase Improvements
+## Dependencies
 
-## New Resources
+- We fixed a regression in mixlib logging. ([#14951](https://github.com/chef/chef/pull/14951))
+- We updated ffi-libarchive to prevent potential man-in-the-middle attacks on Windows nodes. ([#91](https://github.com/chef/ffi-libarchive/pull/91))
+- In Ohai, we constrained the ffi version to <= 1.17.0. [1860](https://github.com/chef/ohai/pull/1860)
 
 ## Resource Updates
-* Fixed a regression in mixlib-logging. [14951](https://github.com/chef/chef/pull/14951)
-* Updated Windows to prevent unnecessarily logging extraneous registry keys. [14953](https://github.com/chef/chef/pull/14953)
-* We had erroneously included TargetIO code which was not intended for Chef-18.[14928](https://github.com/chef/chef/pull/14928)
-* Ohai in the 18-Stable branch as an ffi version limit now. [1860](https://github.com/chef/ohai/pull/1860)
-* FFI-Libarchive was updated to overcome a potential MITM attack, update it for Ruby 3.1 and later and upgrade to cookstyle [91](https://github.com/chef/ffi-libarchive/pull/91)
+
+- We improved the registry_key resource to prevent it from logging extraneous registry keys on Windows nodes. ([14953](https://github.com/chef/chef/pull/14953))
 
 ## Packaging
-* We have added support for MacOS 13 and 14 in the release pipeline. [14949](https://github.com/chef/chef/pull/14949)
 
-## Security
+- We now build packages for macOS 13 and 14. [14949](https://github.com/chef/chef/pull/14949)
 

@@ -6,7 +6,7 @@
 
 ## Resource Updates
 
-- We improved the registry_key resource to prevent it from logging extraneous registry keys on Windows nodes. ([14953](https://github.com/chef/chef/pull/14953))
+- We improved the registry_key resource to prevent it from logging extraneous registry keys on Windows nodes. ([14961](https://github.com/chef/chef/pull/14961))
 
 ## Packaging
 

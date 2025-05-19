@@ -3,7 +3,9 @@
 ## New Resources
 
 ## Resource Updates
-- We corrected a bug where apt_respository keys incorrectly armored [#14967](https://github.com/chef/chef/pull/14967)
+
+### `apt_repository` resource
+- We corrected a bug where `apt_repository` keys incorrectly armored [#14967](https://github.com/chef/chef/pull/14967)
 
 ## Packaging
 - We updated train-core to 3.2.13 for Chef Workstation [#15003](https://github.com/chef/chef/pull/15003)

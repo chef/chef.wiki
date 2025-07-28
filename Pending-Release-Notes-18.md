@@ -1,7 +1,7 @@
 ## Compliance Phase Improvements
 
 ## New Resources
-- Here, we add support for recipes in JSON format. [#15106](https://github.com/chef/chef/pull/15106)
+- We added support for recipes in JSON format. [#15106](https://github.com/chef/chef/pull/15106)
 
 ## Resource Updates
 - We're moving to Ruby 3.1.7 for Chef-18. This PR verifies that version and ensures that there are no pending CVE's. #15144](https://github.com/chef/chef/pull/15144)

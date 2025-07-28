@@ -1,4 +1,5 @@
 ## Compliance Phase Improvements
+- Update Inspec and Train in the Gemfile.lock. [#15042](https://github.com/chef/chef/pull/15042)
 
 ## New Resources
 - We added support for recipes in JSON format. [#15106](https://github.com/chef/chef/pull/15106)
@@ -21,7 +22,6 @@
 - Disable pre-build tasks for OpenSSL. [#15063](https://github.com/chef/chef/pull/15063)
 - Correct a bug when loading openssl on Windows during testing. [#15040](https://github.com/chef/chef/pull/15040)
 - Update chef-foundation to 3.2.23 [#15054](https://github.com/chef/chef/pull/15054)
-- Update Inspec and Train in the Gemfile.lock. [#15042](https://github.com/chef/chef/pull/15042)
 - Remove Resource Reporter testing on Windows. The test was broken and causing overwhelming output. [#15034](https://github.com/chef/chef/pull/15034)
 - We updated the testers to pull Chef-Foundation builds from the Stable channel, rather than the Current channel. [#15032](https://github.com/chef/chef/pull/15032)
 - We updated the builders as well to pull Chef-Foundation builds from the Stable channel, rather than the Current channel. [#15023](https://github.com/chef/chef/pull/15023)

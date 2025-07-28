@@ -3,17 +3,17 @@
 ## New Resources
 
 ## Resource Updates
-We're moving to Ruby 3.1.7 for Chef-18. This PR verifies that version and that there are no pending CVE's. #15144](https://github.com/chef/chef/pull/15144)
-Chef-18 previously was not handling Ohai custom plug-ins correctly. The plug name would cause an Attribute Not Found error. Correcting CHEF-11588 - busted custom ohai plugins [#15115](https://github.com/chef/chef/pull/15115)
-Chef-18 removed support for activesupport ".present?" method. [#15108](https://github.com/chef/chef/pull/15108)
+- We're moving to Ruby 3.1.7 for Chef-18. This PR verifies that version and ensures that there are no pending CVE's. #15144](https://github.com/chef/chef/pull/15144)
+- Chef-18 previously was not handling Ohai custom plug-ins correctly. The plug name would cause an Attribute Not Found error. Correcting CHEF-11588 - busted custom ohai plugins [#15115](https://github.com/chef/chef/pull/15115)
+- Chef-18 removed support for activesupport ".present?" method. [#15108](https://github.com/chef/chef/pull/15108)
 
 
 ## Packaging
 
 ## Security
-Chef-18 now supports the OpenSSL Ruby Gem version 3.3.0. [#15147](https://github.com/chef/chef/pull/15147)
-We updated our URI dependency to 1.0.3. [#15131](https://github.com/chef/chef/pull/15131)
-Chef-Zero was updated to pull in dependency changes to overcome CVEs. [#15117](https://github.com/chef/chef/pull/15117)
+- Chef-18 now supports the OpenSSL Ruby Gem version 3.3.0. [#15147](https://github.com/chef/chef/pull/15147)
+- We updated our URI dependency to 1.0.3. [#15131](https://github.com/chef/chef/pull/15131)
+- Chef-Zero was updated to pull in dependency changes to overcome CVEs. [#15117](https://github.com/chef/chef/pull/15117)
 
 
 

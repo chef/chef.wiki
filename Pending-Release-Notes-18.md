@@ -4,7 +4,7 @@
 - We added support for recipes in JSON format. [#15106](https://github.com/chef/chef/pull/15106)
 
 ## Resource Updates
-- We're moving to Ruby 3.1.7 for Chef-18. This PR verifies that version and ensures that there are no pending CVE's. #15144](https://github.com/chef/chef/pull/15144)
+- We're moving to Ruby 3.1.7 for Chef-18. This PR verifies that version and ensures that there are no pending CVE's. [#15144](https://github.com/chef/chef/pull/15144)
 - Chef-18 previously was not handling Ohai custom plug-ins correctly. The plug name would cause an Attribute Not Found error. Correcting CHEF-11588 - busted custom ohai plugins [#15115](https://github.com/chef/chef/pull/15115)
 - Chef-18 removed support for activesupport ".present?" method. [#15108](https://github.com/chef/chef/pull/15108)
 - Chef-18 added environment properties to apt_package, dnf_package and yum_package. [#15091](https://github.com/chef/chef/pull/15091)

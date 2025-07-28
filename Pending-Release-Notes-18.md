@@ -6,7 +6,7 @@
 ## Resource Updates
 - We're moving to Ruby 3.1.7 for Chef-18. This PR verifies that version and ensures that there are no pending CVE's. [#15144](https://github.com/chef/chef/pull/15144)
 - Chef-18 previously was not handling Ohai custom plug-ins correctly. The plug name would cause an Attribute Not Found error. Correcting CHEF-11588 - busted custom ohai plugins [#15115](https://github.com/chef/chef/pull/15115)
-- Chef-18 removed support for activesupport ".present?" method. [#15108](https://github.com/chef/chef/pull/15108)
+- Chef-18 removed support for the activesupport ".present?" method. [#15108](https://github.com/chef/chef/pull/15108)
 - Chef-18 added environment properties to apt_package, dnf_package and yum_package. [#15091](https://github.com/chef/chef/pull/15091)
 - We fixed a bug with the apt_repository resource where it was erroneously accepting empty keys. [#15043](https://github.com/chef/chef/pull/15043)
 - Chef-18 was using a splunkforwarder test in Habitat. The source package for it in builder had to be updated to the 'chef' origin. This PR updates Chef-18 to reflect the package name changes. [#15099](https://github.com/chef/chef/pull/15099)

@@ -36,66 +36,44 @@ The following CVE's are being listed here because they are being explicitly addr
 Corrected in this release:
 
 - [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)
---
-https://nvd.nist.gov/vuln/detail/cve-2022-24999
-https://nvd.nist.gov/vuln/detail/cve-2025-46727
-CVE-2023-5363
-https://nvd.nist.gov/vuln/detail/cve-2023-6237
-https://nvd.nist.gov/vuln/detail/cve-2022-23308https://nvd.nist.gov/vuln/detail/cve-2025-32414 https://nvd.nist.gov/vuln/detail/cve-2025-32415
-https://nvd.nist.gov/vuln/detail/cve-2022-30123
-https://nvd.nist.gov/vuln/detail/cve-2024-27281
-https://nvd.nist.gov/vuln/detail/cve-2024-5535
-https://nvd.nist.gov/vuln/detail/cve-2024-7264
-https://nvd.nist.gov/vuln/detail/cve-2023-3446
-https://nvd.nist.gov/vuln/detail/cve-2023-3817
-https://nvd.nist.gov/vuln/detail/cve-2023-5363
-https://nvd.nist.gov/vuln/detail/cve-2023-6237
-https://nvd.nist.gov/vuln/detail/cve-2024-25126
-https://nvd.nist.gov/vuln/detail/cve-2024-26141
-https://nvd.nist.gov/vuln/detail/cve-2024-26146
-https://nvd.nist.gov/vuln/detail/cve-2024-7264
-
-</div><div class="pm-table-with-right-shadow" style="visibility: hidden"></div><div class="pm-table-sticky-sentinel-bottom" data-testid="sticky-sentinel-bottom"></div></div></span></div></div></div></div><!--EndFragment-->
-</body>
-</html>[CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)
-
-https://nvd.nist.gov/vuln/detail/cve-2022-24999 
-
-https://nvd.nist.gov/vuln/detail/cve-2025-46727 
-
-[CVE-2023-5363 ](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
-
-https://nvd.nist.gov/vuln/detail/cve-2023-6237 
-
-https://nvd.nist.gov/vuln/detail/cve-2022-23308
-
-https://nvd.nist.gov/vuln/detail/cve-2025-32414 
-
-https://nvd.nist.gov/vuln/detail/cve-2025-32415  
-
-https://nvd.nist.gov/vuln/detail/cve-2022-30123 
-
-https://nvd.nist.gov/vuln/detail/cve-2024-27281 
-
-https://nvd.nist.gov/vuln/detail/cve-2024-5535 
-
-https://nvd.nist.gov/vuln/detail/cve-2024-7264 
-
-https://nvd.nist.gov/vuln/detail/cve-2023-3446 
-
-https://nvd.nist.gov/vuln/detail/cve-2023-3817 
-
-https://nvd.nist.gov/vuln/detail/cve-2023-5363 
-
-https://nvd.nist.gov/vuln/detail/cve-2023-6237 
-
-https://nvd.nist.gov/vuln/detail/cve-2024-25126 
-
-https://nvd.nist.gov/vuln/detail/cve-2024-26141 
-
-https://nvd.nist.gov/vuln/detail/cve-2024-26146 
-
-https://nvd.nist.gov/vuln/detail/cve-2024-7264
+- [cve-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999)
+- [cve-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727)
+- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)
+- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
+- [cve-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308)
+- [cve-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415)
+- [cve-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414) 
+- [cve-2022-30123](https://nvd.nist.gov/vuln/detail/cve-2022-30123)
+- [cve-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
+- [cve-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535)
+- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
+- [cve-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446)
+- [cve-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817)
+- [cve-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
+- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
+- [cve-2024-25126](https://nvd.nist.gov/vuln/detail/cve-2024-25126)
+- [cve-2024-26141](https://nvd.nist.gov/vuln/detail/cve-2024-26141)
+- [cve-2024-26146](https://nvd.nist.gov/vuln/detail/cve-2024-26146)
+- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
+- [cve-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999) 
+- [cve-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727)
+- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
+- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
+- [cve-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308)
+- [cve-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414)
+- [cve-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415)
+- [cve-2022-30123](https://nvd.nist.gov/vuln/detail/cve-2022-30123) 
+- [cve-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
+- [cve-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535)
+- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
+- [cve-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446)
+- [cve-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817)
+- [cve-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
+- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
+- [cve-2024-25126](https://nvd.nist.gov/vuln/detail/cve-2024-25126) 
+- [cve-2024-26141](https://nvd.nist.gov/vuln/detail/cve-2024-26141)
+- [cve-2024-26146](https://nvd.nist.gov/vuln/detail/cve-2024-26146)
+- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
 
 Corrected in a previous release:
 CVE-2019-0657 - affects .net framework up to 4.7.2., .net core 2 - we are on 4.8.1, core 8.0

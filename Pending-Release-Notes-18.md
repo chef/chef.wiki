@@ -34,10 +34,8 @@
 
 The following CVE's are being listed here because they are being explicitly addressed in this release or because a customer/community member asked about a specific CVE and we are confirming that Chef Infra is no longer impacted by it. 
 Corrected in this release:
-<html>
-<body>
-<!--StartFragment--><div class="tableView-content-wrap" data-prosemirror-initial-todom-render="true" data-prosemirror-content-type="node" data-prosemirror-node-name="table" data-prosemirror-node-block="true" data-pm-slice="1 1 []"><div data-testid="table-alignment-container" style="display: flex;justify-content: center"><div class="pm-table-resizer-container" style="width: min(calc(100cqw - 104px), 1800px);"><div class="resizer-item display-handle" style="--ak-editor-table-gutter-padding: 104px; --ak-editor-table-max-width: 1800px; --ak-editor-table-min-width: 49px; box-sizing: border-box; max-width: min(calc(100cqw - var(--ak-editor-table-gutter-padding)), var(--ak-editor-table-max-width)); min-width: var(--ak-editor-table-min-width); position: relative; user-select: auto; width: min(calc(100cqw - var(--ak-editor-table-gutter-padding)), 1800px);"><span class="resizer-hover-zone"><div class="pm-table-container" data-number-column="false" data-layout="center" data-testid="table-container"><div class="pm-table-sticky-sentinel-top" data-testid="sticky-sentinel-top"></div><div class="pm-table-row-controls-wrapper"><div></div></div><div class="pm-table-with-left-shadow" style="visibility: hidden"></div><div class="pm-table-wrapper">
-CVE-2024-49761
+
+- [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)
 --
 https://nvd.nist.gov/vuln/detail/cve-2022-24999
 https://nvd.nist.gov/vuln/detail/cve-2025-46727

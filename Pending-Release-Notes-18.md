@@ -35,11 +35,11 @@
 The following CVE's are being listed here because they are being explicitly addressed in this release or because a customer/community member asked about a specific CVE and we are confirming that Chef Infra is no longer impacted by it. 
 Corrected in this release:
 
-- [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)
-- [cve-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999)
-- [cve-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727)
-- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)
-- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
+- [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761) - Rexml vulnerability
+- [cve-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999) - QS
+- [cve-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727) - Rack
+- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363) - OpenSSL
+- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237) - 
 - [cve-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308)
 - [cve-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415)
 - [cve-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414) 
@@ -76,11 +76,11 @@ Corrected in this release:
 - [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
 
 Corrected in a previous release:
-CVE-2019-0657 - affects .net framework up to 4.7.2., .net core 2 - we are on 4.8.1, core 8.0
-CVE-2019-0980 - affects .net framework up to 4.8, .net core 2 - we are on 4.8.1, core 8.0
-CVE-2019-0981 - same as 0657
-CVE-2020-8130 - applies to OpenSUSE and Ruby 2.5. Chef 18 is bound to Ruby 3.1.7
-CVE-2021-24112 - applies to .net core up 6.x - we are on .net core 8
-CVE-2023-22796 - affects activesupport 7.0.0 - to 7.0.4.1 - We are on version 7.0.8.7
-CVE-2023-28120 - cross-site scripting bug in activesupport affects 7.0.4 - We are on version 7.0.8.7
-CVE-2023-38037 - affects activesupport 7.0.7.1 - We are on version 7.0.8.7
+- [CVE-2019-0657](https://nvd.nist.gov/vuln/detail/CVE-2019-0657)
+- [CVE-2019-0980](https://nvd.nist.gov/vuln/detail/CVE-2019-0980)
+- [CVE-2019-0981](https://nvd.nist.gov/vuln/detail/CVE-2019-0981)
+- [CVE-2020-8130](https://nvd.nist.gov/vuln/detail/CVE-2020-8130)
+- [CVE-2021-24112](https://nvd.nist.gov/vuln/detail/CVE-2021-24112)
+- [CVE-2023-22796](https://nvd.nist.gov/vuln/detail/CVE-2023-22796)
+- [CVE-2023-28120](https://nvd.nist.gov/vuln/detail/CVE-2023-28120)
+- [CVE-2023-38037](https://nvd.nist.gov/vuln/detail/CVE-2023-38037)

@@ -32,8 +32,7 @@
 - We updated our URI dependency to 1.0.3. [#15131](https://github.com/chef/chef/pull/15131)
 - Chef-Zero was updated to pull in dependency changes to overcome CVEs. [#15117](https://github.com/chef/chef/pull/15117)
 
-The following CVE's are being listed here because they are being explicitly addressed in this release or because a customer/community member asked about a specific CVE and we are confirming that Chef Infra is no longer impacted by it. 
-Corrected in this release:
+The following CVE's are addressed in this release:
 
 - [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)
 - [CVE-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999)

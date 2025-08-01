@@ -35,48 +35,33 @@
 The following CVE's are being listed here because they are being explicitly addressed in this release or because a customer/community member asked about a specific CVE and we are confirming that Chef Infra is no longer impacted by it. 
 Corrected in this release:
 
-- [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761) - Rexml vulnerability
-- [cve-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999) - QS
-- [cve-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727) - Rack
-- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363) - OpenSSL
-- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237) - 
-- [cve-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308)
-- [cve-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415)
-- [cve-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414) 
-- [cve-2022-30123](https://nvd.nist.gov/vuln/detail/cve-2022-30123)
-- [cve-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
-- [cve-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535)
-- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
-- [cve-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446)
-- [cve-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817)
-- [cve-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
-- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
-- [cve-2024-25126](https://nvd.nist.gov/vuln/detail/cve-2024-25126)
-- [cve-2024-26141](https://nvd.nist.gov/vuln/detail/cve-2024-26141)
-- [cve-2024-26146](https://nvd.nist.gov/vuln/detail/cve-2024-26146)
-- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
-- [cve-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999) 
-- [cve-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727)
-- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
-- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
-- [cve-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308)
-- [cve-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414)
-- [cve-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415)
-- [cve-2022-30123](https://nvd.nist.gov/vuln/detail/cve-2022-30123) 
-- [cve-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
-- [cve-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535)
-- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
-- [cve-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446)
-- [cve-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817)
-- [cve-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
-- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
-- [cve-2024-25126](https://nvd.nist.gov/vuln/detail/cve-2024-25126) 
-- [cve-2024-26141](https://nvd.nist.gov/vuln/detail/cve-2024-26141)
-- [cve-2024-26146](https://nvd.nist.gov/vuln/detail/cve-2024-26146)
-- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
+- [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761) - REXML ReDoS vulnerability
+- [cve-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999) - QS query string attackable
+- [cve-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727) - Rack query parser denial of service
+- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363) - OpenSSL bug in key and vector lengths
+- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237) - OpneSSL excessively long invalid RSA public vulnerability
+- [cve-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308) - Libxml2 bug in valid.c
+- [cve-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415) - Libxml2 heap under-read
+- [cve-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414) - Libxml2 Python out of bounds memory access
+- [cve-2022-30123](https://nvd.nist.gov/vuln/detail/cve-2022-30123) - Rack sequence injection attack
+- [cve-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281) - RDoc remote execution
+- [cve-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535) - OpenSSL buffer over-read
+- [cve-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264) - Libcurl parser defect
+- [cve-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446) - OpenSSL DOS vulnerability in DH keys
+- [cve-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817) - Another OpenSSL DH Key issue
+- [cve-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363) - OpenSSL key and vector length issues
+- [cve-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237) - OpenSSL RSA DOS exposure with long keys
+- [cve-2024-25126](https://nvd.nist.gov/vuln/detail/cve-2024-25126) - Rack ReDos 2nd degree polynomial
+- [cve-2024-26141](https://nvd.nist.gov/vuln/detail/cve-2024-26141) - Rack Header DOS vulnerability
+- [cve-2024-26146](https://nvd.nist.gov/vuln/detail/cve-2024-26146) - Rack Header parsing DOS
+- uri
+- nokogiri
+- cgi
+- rake
+- curl
 
 Corrected in a previous release:
-- [CVE-2019-0657](https://nvd.nist.gov/vuln/detail/CVE-2019-0657)
+- [CVE-2019-0657](https://nvd.nist.gov/vuln/detail/CVE-2019-0657) - 
 - [CVE-2019-0980](https://nvd.nist.gov/vuln/detail/CVE-2019-0980)
 - [CVE-2019-0981](https://nvd.nist.gov/vuln/detail/CVE-2019-0981)
 - [CVE-2020-8130](https://nvd.nist.gov/vuln/detail/CVE-2020-8130)

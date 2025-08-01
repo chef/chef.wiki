@@ -57,15 +57,14 @@ Corrected in this release:
 - uri
 - nokogiri
 - cgi
-- rake
 - curl
 
 Corrected in a previous release:
-- [CVE-2019-0657](https://nvd.nist.gov/vuln/detail/CVE-2019-0657) - 
-- [CVE-2019-0980](https://nvd.nist.gov/vuln/detail/CVE-2019-0980)
-- [CVE-2019-0981](https://nvd.nist.gov/vuln/detail/CVE-2019-0981)
-- [CVE-2020-8130](https://nvd.nist.gov/vuln/detail/CVE-2020-8130)
-- [CVE-2021-24112](https://nvd.nist.gov/vuln/detail/CVE-2021-24112)
-- [CVE-2023-22796](https://nvd.nist.gov/vuln/detail/CVE-2023-22796)
-- [CVE-2023-28120](https://nvd.nist.gov/vuln/detail/CVE-2023-28120)
-- [CVE-2023-38037](https://nvd.nist.gov/vuln/detail/CVE-2023-38037)
+- [CVE-2019-0657](https://nvd.nist.gov/vuln/detail/CVE-2019-0657) - .NET Framework and Visual Studio Spoofing Vulnerability
+- [CVE-2019-0980](https://nvd.nist.gov/vuln/detail/CVE-2019-0980) - .Net Framework and .Net Core Denial of Service Vulnerability
+- [CVE-2019-0981](https://nvd.nist.gov/vuln/detail/CVE-2019-0981) - .Net Framework and .Net Core Denial of Service Vulnerability'
+- [CVE-2020-8130](https://nvd.nist.gov/vuln/detail/CVE-2020-8130) - Rake OS command injection vulnerability
+- [CVE-2021-24112](https://nvd.nist.gov/vuln/detail/CVE-2021-24112) - .NET Core Remote Code Execution Vulnerability
+- [CVE-2023-22796](https://nvd.nist.gov/vuln/detail/CVE-2023-22796) - ActiveSupport Regex DOS vulnerability
+- [CVE-2023-28120](https://nvd.nist.gov/vuln/detail/CVE-2023-28120) - ActiveSupport bytesplice vulnerability
+- [CVE-2023-38037](https://nvd.nist.gov/vuln/detail/CVE-2023-38037) - ActiveSupport::EncryptedFile permissions issue

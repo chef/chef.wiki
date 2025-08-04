@@ -1,74 +1,101 @@
-## Compliance Phase Improvements
-- Update Inspec and Train in the Gemfile.lock. [#15042](https://github.com/chef/chef/pull/15042)
+## New features
 
-## New Resources
-- We added support for recipes in JSON format. [#15106](https://github.com/chef/chef/pull/15106)
+- We added support for recipes in JSON format. This builds on earlier work that allows you to define recipes in YAML. This provides a low-code syntax for simple use cases. To write recipes in JSON, Chef resources and any user-defined parameters can be added as elements in a resources object, such as the example below:
 
-## Resource Updates
-- We're moving to Ruby 3.1.7 for Chef-18. This PR verifies that version and ensures that there are no pending CVE's. [#15144](https://github.com/chef/chef/pull/15144)
-- Chef-18 previously was not handling Ohai custom plug-ins correctly. The plug name would cause an Attribute Not Found error. Correcting CHEF-11588 - busted custom ohai plugins [#15115](https://github.com/chef/chef/pull/15115)
-- Chef-18 removed support for the activesupport ".present?" method. [#15108](https://github.com/chef/chef/pull/15108)
-- Chef-18 added environment properties to apt_package, dnf_package and yum_package. [#15091](https://github.com/chef/chef/pull/15091)
-- We fixed a bug with the apt_repository resource where it was erroneously accepting empty keys. [#15043](https://github.com/chef/chef/pull/15043)
-- Chef-18 was using a splunkforwarder test in Habitat. The source package for it in builder had to be updated to the 'chef' origin. This PR updates Chef-18 to reflect the package name changes. [#15099](https://github.com/chef/chef/pull/15099)
-- [#15097](https://github.com/chef/chef/pull/15097) Corrects the error - "NameError: uninitialized constant Net::Protocol" during chef-zero external tests
-- We corrected a bug in the 'irb' prompt that caused the cursor to jump. [#15069](https://github.com/chef/chef/pull/15069)
-- We fixed an idempotency issue with a de-armoring bug in the apt_repository resource. [#15056](https://github.com/chef/chef/pull/15056) 
+	
+	```json
+	{
+	    "resources": [
+	        {
+	            "type": "package",
+	            "name": "httpd"
+	        },
+	        {
+	            "type": "template",
+	            "name": "/var/www/html/index.html",
+	            "source": "index.html.erb"
+	        },
+	        {
+	            "type": "service",
+	            "name": "httpd",
+	            "action": [
+	                "enable",
+	                "start"
+	            ]
+	        }
+	    ]
+	}
+	```
+
+   Thanks [dafyddcrosby](https://github.com/dafyddcrosby)! ([#15106](https://github.com/chef/chef/pull/15106))
+
+## Compliance Phase improvements
+
+- We updated the inspec-core and train-core gems. ([#15042](https://github.com/chef/chef/pull/15042))
+
+## Resource updates
+
+- We added the `environment` property to the `apt_package`, `dnf_package` and `yum_package` resources. This allows you to customize package installation using environment variables for packages that don’t use preseed files.
+
+  For example:
+  
+  ```ruby
+  apt_package "percona-xtradb-cluster-server" do
+      environemnt({"PERCONA_TELEMETRY_DISABLE" => "1"})
+  end
+  ```
+
+  Thanks [kristofvandam](https://github.com/kristofvandam)! ([#15091](https://github.com/chef/chef/pull/15091))
+
+- We fixed an idempotency bug when dearmoring keys in the `apt_repository` resource. ([#15056](https://github.com/chef/chef/pull/15056))
+- We fixed a bug with the `apt_repository` resource where it was erroneously accepting empty keys. ([#15043](https://github.com/chef/chef/pull/15043))
+
+## Bug fixes
+
+- We fixed a bug in the `irb` prompt that caused the cursor to jump. ([#15069](https://github.com/chef/chef/pull/15069))
+- We fixed a bug where Chef Infra Client was not handling Ohai custom plug-ins correctly. The plug-in name would return an `Ohai::Exceptions::AttributeNotFound` error. ([#15115](https://github.com/chef/chef/pull/15115))
+- We fixed the error `NoMethodError: undefined method 'present?' for nil:NilClass` when running `knife bootstrap`. ([#15108](https://github.com/chef/chef/pull/15108))
 
 ## Packaging
-- We dropped support for Windows Server 2019 in the Github workflows and added support for Windows Server 2025. [#15096](https://github.com/chef/chef/pull/15096)
-- We added support for Ubuntu 24.04 x86-64 and Arm64 platforms. [#15062](https://github.com/chef/chef/pull/15062)
-- Testing on Rocky 9 was being funky. We corrected that by forcing a refresh of the dnf cache and metadata. [#15072](https://github.com/chef/chef/pull/15072)
-- Disable pre-build tasks for OpenSSL. [#15063](https://github.com/chef/chef/pull/15063)
-- Correct a bug when loading openssl on Windows during testing. [#15040](https://github.com/chef/chef/pull/15040)
-- Update chef-foundation to 3.2.23 [#15054](https://github.com/chef/chef/pull/15054)
-- Remove Resource Reporter testing on Windows. The test was broken and causing overwhelming output. [#15034](https://github.com/chef/chef/pull/15034)
-- We updated the testers to pull Chef-Foundation builds from the Stable channel, rather than the Current channel. [#15032](https://github.com/chef/chef/pull/15032)
-- We updated the builders as well to pull Chef-Foundation builds from the Stable channel, rather than the Current channel. [#15023](https://github.com/chef/chef/pull/15023)
-- Chocolatey spec testing was failing due to an odd error with the date gem. Here we install an older version temporarily to overcome that. [#15005](https://github.com/chef/chef/pull/15005)
+
+- We now build packages for Ubuntu 24.04 on x86-64 and ARM64 platforms and no longer support packages for Ubuntu 16.04. ([#15062](https://github.com/chef/chef/pull/15062))
+
+## Dependencies
+
+- We updated chef-foundation to 3.2.23. ([#15054](https://github.com/chef/chef/pull/15054))
 
 ## Security
-- Chef-18 now supports the OpenSSL Ruby Gem version 3.3.0. [#15147](https://github.com/chef/chef/pull/15147)
-- We updated our URI dependency to 1.0.3. [#15131](https://github.com/chef/chef/pull/15131)
-- Chef-Zero was updated to pull in dependency changes to overcome CVEs. [#15117](https://github.com/chef/chef/pull/15117)
 
-The following CVE's are addressed in this release:
+- Chef Infra Client now supports the openssl Ruby gem version 3.3.0. ([#15147](https://github.com/chef/chef/pull/15147))
+- We updated the uri Ruby gem to 1.0.3. ([#15131](https://github.com/chef/chef/pull/15131))
+- We updated chef-zero to update dependencies and fix CVEs. ([#15117](https://github.com/chef/chef/pull/15117))
+- We addressed the following CVEs:
 
-- [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)
-- [CVE-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999)
-- [CVE-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727)
-- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)
-- [CVE-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
-- [CVE-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308)
-- [CVE-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415)
-- [CVE-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414)
-- [CVE-2022-30123](https://nvd.nist.gov/vuln/detail/cve-2022-30123)
-- [CVE-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
-- [CVE-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535)
-- [CVE-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
-- [CVE-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446)
-- [CVE-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817)
-- [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
-- [CVE-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
-- [CVE-2024-25126](https://nvd.nist.gov/vuln/detail/cve-2024-25126)
-- [CVE-2024-26141](https://nvd.nist.gov/vuln/detail/cve-2024-26141)
-- [CVE-2024-26146](https://nvd.nist.gov/vuln/detail/cve-2024-26146)
-- [CVE-2025-27788](https://nvd.nist.gov/vuln/detail/CVE-2025-27788)
-- [CVE-2025-24294](https://nvd.nist.gov/vuln/detail/CVE-2025-24294)
-- [CVE-2025-43857](https://nvd.nist.gov/vuln/detail/CVE-2025-43857)
-- [CVE-2025-54314](https://nvd.nist.gov/vuln/detail/CVE-2025-54314)
-- [CVE-2025-27221](https://nvd.nist.gov/vuln/detail/CVE-2025-27221)
-- [CVE-2022-29181](https://nvd.nist.gov/vuln/detail/CVE-2022-29181)
-- [CVE-2025-27220](https://www.cvedetails.com/cve/CVE-2025-27220/) 
-- [CVE-2025-27219](https://www.cvedetails.com/cve/CVE-2025-27219/)
-- [CVE-2024-7264](https://nvd.nist.gov/vuln/detail/CVE-2024-7264)
-
-Corrected in a previous release:
-- [CVE-2019-0657](https://nvd.nist.gov/vuln/detail/CVE-2019-0657) - .NET Framework and Visual Studio Spoofing Vulnerability
-- [CVE-2019-0980](https://nvd.nist.gov/vuln/detail/CVE-2019-0980) - .Net Framework and .Net Core Denial of Service Vulnerability
-- [CVE-2019-0981](https://nvd.nist.gov/vuln/detail/CVE-2019-0981) - .Net Framework and .Net Core Denial of Service Vulnerability'
-- [CVE-2020-8130](https://nvd.nist.gov/vuln/detail/CVE-2020-8130) - Rake OS command injection vulnerability
-- [CVE-2021-24112](https://nvd.nist.gov/vuln/detail/CVE-2021-24112) - .NET Core Remote Code Execution Vulnerability
-- [CVE-2023-22796](https://nvd.nist.gov/vuln/detail/CVE-2023-22796) - ActiveSupport Regex DOS vulnerability
-- [CVE-2023-28120](https://nvd.nist.gov/vuln/detail/CVE-2023-28120) - ActiveSupport bytesplice vulnerability
-- [CVE-2023-38037](https://nvd.nist.gov/vuln/detail/CVE-2023-38037) - ActiveSupport::EncryptedFile permissions issue
+  - [CVE-2024-49761](https://nvd.nist.gov/vuln/detail/CVE-2024-49761)
+  - [CVE-2022-24999](https://nvd.nist.gov/vuln/detail/cve-2022-24999)
+  - [CVE-2025-46727](https://nvd.nist.gov/vuln/detail/cve-2025-46727)
+  - [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/CVE-2023-5363)
+  - [CVE-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
+  - [CVE-2022-23308](https://nvd.nist.gov/vuln/detail/cve-2022-23308)
+  - [CVE-2025-32415](https://nvd.nist.gov/vuln/detail/cve-2025-32415)
+  - [CVE-2025-32414](https://nvd.nist.gov/vuln/detail/cve-2025-32414)
+  - [CVE-2022-30123](https://nvd.nist.gov/vuln/detail/cve-2022-30123)
+  - [CVE-2024-27281](https://nvd.nist.gov/vuln/detail/cve-2024-27281)
+  - [CVE-2024-5535](https://nvd.nist.gov/vuln/detail/cve-2024-5535)
+  - [CVE-2024-7264](https://nvd.nist.gov/vuln/detail/cve-2024-7264)
+  - [CVE-2023-3446](https://nvd.nist.gov/vuln/detail/cve-2023-3446)
+  - [CVE-2023-3817](https://nvd.nist.gov/vuln/detail/cve-2023-3817)
+  - [CVE-2023-5363](https://nvd.nist.gov/vuln/detail/cve-2023-5363)
+  - [CVE-2023-6237](https://nvd.nist.gov/vuln/detail/cve-2023-6237)
+  - [CVE-2024-25126](https://nvd.nist.gov/vuln/detail/cve-2024-25126)
+  - [CVE-2024-26141](https://nvd.nist.gov/vuln/detail/cve-2024-26141)
+  - [CVE-2024-26146](https://nvd.nist.gov/vuln/detail/cve-2024-26146)
+  - [CVE-2025-27788](https://nvd.nist.gov/vuln/detail/CVE-2025-27788)
+  - [CVE-2025-24294](https://nvd.nist.gov/vuln/detail/CVE-2025-24294)
+  - [CVE-2025-43857](https://nvd.nist.gov/vuln/detail/CVE-2025-43857)
+  - [CVE-2025-54314](https://nvd.nist.gov/vuln/detail/CVE-2025-54314)
+  - [CVE-2025-27221](https://nvd.nist.gov/vuln/detail/CVE-2025-27221)
+  - [CVE-2022-29181](https://nvd.nist.gov/vuln/detail/CVE-2022-29181)
+  - [CVE-2025-27220](https://www.cvedetails.com/cve/CVE-2025-27220/) 
+  - [CVE-2025-27219](https://www.cvedetails.com/cve/CVE-2025-27219/)
+  - [CVE-2024-7264](https://nvd.nist.gov/vuln/detail/CVE-2024-7264)

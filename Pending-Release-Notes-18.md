@@ -35,7 +35,7 @@
 
 ## Resource updates
 
-- We added the `environment` property to the `apt_package`, `dnf_package` and `yum_package` resources. This allows you to customize package installation using environment variables for packages that don’t use preseed files.
+- We added the `environment` property to the `apt_package`, `dnf_package`, `dpkg_package`, `package`, `rpm_package`, and `yum_package` resources. This allows you to customize package installation using environment variables for packages that don’t use preseed files.
 
   For example:
   

@@ -59,6 +59,7 @@
 ## Packaging
 
 - We now build packages for Ubuntu 24.04 on x86-64 and ARM64 platforms and no longer support packages for Ubuntu 16.04. ([#15062](https://github.com/chef/chef/pull/15062))
+- We now build packages for Windows Server 2025 on x86_64 platforms. ([#15165](https://github.com/chef/chef/pull/15165))
 
 ## Dependencies
 

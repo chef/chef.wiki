@@ -72,6 +72,7 @@
 - We updated the json gem to 0.13.0 ([7bc6001](https://github.com/chef/chef/commit/7bc60013646f47fb859e7d571de4d1b226efa07b))
 - We updated the thor gem to 1.4.0 ([#15196](https://github.com/chef/chef/pull/15196)
 - We updated chef-zero to update dependencies and fix CVEs. ([#15117](https://github.com/chef/chef/pull/15117))
+- We updated activesupport support in Chef for a CVE. ([#15189](https://github.com/chef/chef/pull/15189))
 - Via chef-foundation 3.2.23 update:
   - nokogiri gem updated to 1.18.9
   - cgi gem bumped to 0.3.7

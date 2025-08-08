@@ -69,3 +69,10 @@
 - Chef Infra Client now supports the openssl Ruby gem version 3.3.0. ([#15147](https://github.com/chef/chef/pull/15147))
 - We updated the uri Ruby gem to 1.0.3. ([#15131](https://github.com/chef/chef/pull/15131))
 - We updated chef-zero to update dependencies and fix CVEs. ([#15117](https://github.com/chef/chef/pull/15117))
+- Via chef-foundation 3.2.23 update:
+  - nokogiri gem updated to 1.18.9
+  - cgi gem bumped to 0.3.7
+  - libxml2 updated to 2.13.8
+  - libxslt updated to 1.1.43
+  - rbs and typeprof bundled gems removed to reduce attack surface
+  - OpenSSL 3.2.4 library and executables and OpenSSL 3.1.2 FIPS bump

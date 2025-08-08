@@ -63,7 +63,7 @@
 
 ## Dependencies
 
-- We updated chef-foundation to 3.2.23. ([#15054](https://github.com/chef/chef/pull/15054))
+- We updated chef-foundation to 3.2.32. ([#15178](https://github.com/chef/chef/pull/15178))
 
 ## Security
 

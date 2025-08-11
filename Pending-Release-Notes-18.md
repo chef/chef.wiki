@@ -61,10 +61,6 @@
 - We now build packages for Ubuntu 24.04 on x86-64 and ARM64 platforms and no longer support packages for Ubuntu 16.04. ([#15062](https://github.com/chef/chef/pull/15062))
 - We now build packages for Windows Server 2025 on x86_64 platforms. ([#15165](https://github.com/chef/chef/pull/15165))
 
-## Dependencies
-
-- We updated chef-foundation to 3.2.32. ([#15178](https://github.com/chef/chef/pull/15178))
-
 ## Security
 
 - Chef Infra Client now supports the openssl Ruby gem version 3.3.0. ([#15147](https://github.com/chef/chef/pull/15147))
@@ -73,8 +69,8 @@
 - We updated the json gem to 2.13.2 ([7bc6001](https://github.com/chef/chef/commit/7bc60013646f47fb859e7d571de4d1b226efa07b))
 - We updated the thor gem to 1.4.0 ([#15196](https://github.com/chef/chef/pull/15196)
 - We updated chef-zero to update dependencies and fix CVEs. ([#15117](https://github.com/chef/chef/pull/15117))
-- We updated activesupport support in Chef for a CVE. ([#15189](https://github.com/chef/chef/pull/15189))
-- Via chef-foundation 3.2.32 update:
+- We updated activesupport support in Chef to fix a CVE. ([#15189](https://github.com/chef/chef/pull/15189))
+- We updated chef-foundation to 3.2.32 to incorporate the following:
   - nokogiri gem updated to 1.18.9
   - cgi gem bumped to 0.3.7
   - libxml2 updated to 2.13.8

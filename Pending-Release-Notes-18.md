@@ -70,7 +70,7 @@
 - Chef Infra Client now supports the openssl Ruby gem version 3.3.0. ([#15147](https://github.com/chef/chef/pull/15147))
 - We updated the uri Ruby gem to 1.0.3. ([#15131](https://github.com/chef/chef/pull/15131))
 - We updated the rack gem in chef-zero because it was vulnerable to a CVE. ([#332](https://github.com/chef/chef-zero/pull/332))
-- We updated the json gem to 0.13.0 ([7bc6001](https://github.com/chef/chef/commit/7bc60013646f47fb859e7d571de4d1b226efa07b))
+- We updated the json gem to 2.13.2 ([7bc6001](https://github.com/chef/chef/commit/7bc60013646f47fb859e7d571de4d1b226efa07b))
 - We updated the thor gem to 1.4.0 ([#15196](https://github.com/chef/chef/pull/15196)
 - We updated chef-zero to update dependencies and fix CVEs. ([#15117](https://github.com/chef/chef/pull/15117))
 - We updated activesupport support in Chef for a CVE. ([#15189](https://github.com/chef/chef/pull/15189))

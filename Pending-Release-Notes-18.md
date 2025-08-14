@@ -1,4 +1,5 @@
 ## Updates
-This is a re-release of 18.8.9 to ensure that the metadata for the gem files allow the latest InSpec 5 (5.22.95) to be installed. 
 
-Due to this, **an AIX package will not be released** with this release. This is only a re-release, so AIX users can still use 18.8.9 to achieve the same functionality.
+This is a re-release of Chef Infra Client 18.8.9 to update the metadata in the chef gem, ensuring compatibility with the latest version of Chef InSpec (5.22.95).
+
+Please note: We are not producing an AIX package for this release. AIX users can continue using Infra Client 18.8.9 to access the same functionality.

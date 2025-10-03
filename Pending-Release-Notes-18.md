@@ -17,6 +17,8 @@
 * Remove specs from final builds [#15232](https://github.com/chef/chef/pull/15232)
 * Removed chef-powershell-shim files from the build as they are coming directly from the gem [#15190](https://github.com/chef/chef/pull/15190)
 * Adding Blackduck workflows for chef-18 [#15093](https://github.com/chef/chef/pull/15093)
+* Updating Workflows so the SBOM works correctly [#15319](https://github.com/chef/chef/pull/15319)
+* 5 PR's that updated the copyright notice and changed attribution from "Author:" to "Contributed by:". The last PR in the series is [#15326](https://github.com/chef/chef/pull/15326)
 
 ## Security
 * Update certs [#15223](https://github.com/chef/chef/pull/15223)

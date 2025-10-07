@@ -11,6 +11,7 @@
 * Updating knife to correct the chef dependency version [#15211](https://github.com/chef/chef/pull/15211)
 
 ## Packaging
+* NOTE: For this release only, we will not have a package for AIX. 
 * We added an SBOM (software bill of materials) to the builds now. [#15317](https://github.com/chef/chef/pull/15317)
 * We updated the Github runners to match recent updates to Chef Workstation. [#15313](https://github.com/chef/chef/pull/15313)
 * We had to add a new ubuntu fips tester [#15290](https://github.com/chef/chef/pull/15290)

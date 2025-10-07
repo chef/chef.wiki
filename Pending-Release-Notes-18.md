@@ -1,26 +1,27 @@
-## Compliance Phase Improvements
+## Improvements
 
-## New Resources
+- Chef Infra Client has improved performance when building large arrays of cookbooks. Thanks [@dafyddcrosby](https://github.com/dafyddcrosby)! [#15274](https://github.com/chef/chef/pull/15274)
+- We updated knife-ec-backup to include cookbooks with a frozen status. Before, this led to Chef Infra Server upgrades that didn't include frozen cookbooks. [#15217](https://github.com/chef/chef/pull/15217)
 
-## Resource Updates
-* Facebook gave us an update to increase performance on building arrays of cookbooks [#15274](https://github.com/chef/chef/pull/15274). 
-* We had a bug in the chocolatey install resource that bypassed the custom url option and downloaded the installer from Choco always. We correct that here. [#15306](https://github.com/chef/chef/pull/15306)
-* Updated the knife ec backup to preserve the frozen cookbook status [#15217](https://github.com/chef/chef/pull/15217)
-* Backport of apt_repository patches #15209, #15218, #15220 [#15235](https://github.com/chef/chef/pull/15235)
-* Correcting an issue with nils causing havoc on the ohai plug-in path[#15229](https://github.com/chef/chef/pull/15229)
-* Updating knife to correct the chef dependency version [#15211](https://github.com/chef/chef/pull/15211)
+## Resource updates
+
+- We fixed the ohai resource where a nil value could be assigned to the plug-in path in the reload action. [#15229](https://github.com/chef/chef/pull/15229)
+- We fixed a bug in the chocolatey_installer resource that always downloaded the installer from Choco and ignored the custom URL option. [#15306](https://github.com/chef/chef/pull/15306)
+- We updated the apt_repository resource with the following changes:
+
+  - apt_repository now correctly handles an array of key URLs in the `key` property when `signed_by` is true (the default).
+  - If you invoke apt_repository more than once with the same key URL, later instances of apt_repository now correctly import their keys.
+    Before, only the first instance would have its key imported.
+  - apt_repository can now handle GPG key imports on Debian version 13/Trixie.
+
+  [#15235](https://github.com/chef/chef/pull/15235)
 
 ## Packaging
-* NOTE: For this release only, we will not have a package for AIX. 
-* We added an SBOM (software bill of materials) to the builds now. [#15317](https://github.com/chef/chef/pull/15317)
-* We updated the Github runners to match recent updates to Chef Workstation. [#15313](https://github.com/chef/chef/pull/15313)
-* We had to add a new ubuntu fips tester [#15290](https://github.com/chef/chef/pull/15290)
-* Remove specs from final builds [#15232](https://github.com/chef/chef/pull/15232)
-* Removed chef-powershell-shim files from the build as they are coming directly from the gem [#15190](https://github.com/chef/chef/pull/15190)
-* Adding Blackduck workflows for chef-18 [#15093](https://github.com/chef/chef/pull/15093)
-* Updating Workflows so the SBOM works correctly [#15319](https://github.com/chef/chef/pull/15319)
-* 5 PR's that updated the copyright notice and changed attribution from "Author:" to "Contributed by:". The last PR in the series is [#15326](https://github.com/chef/chef/pull/15326)
+
+- We added a software bill of materials (SBOM) to all builds. [#15317](https://github.com/chef/chef/pull/15317) [#15319](https://github.com/chef/chef/pull/15319)
+- We removed old .NET version 5 DLL files from the build. We now use .NET 8 and these files now come directly from the chef-powershell gem. [#15190](https://github.com/chef/chef/pull/15190)
+- We added Black Duck workflows to scan for security vulnerabilities. [#15093](https://github.com/chef/chef/pull/15093)
 
 ## Security
-* Update certs [#15223](https://github.com/chef/chef/pull/15223)
-* Updated the activesupport dependency for CVE-2023-22796 [#15298](https://github.com/chef/chef/pull/15298)
+
+- We updated the activesupport gem to address CVE-2023-22796. [#15298](https://github.com/chef/chef/pull/15298)

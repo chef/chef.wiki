@@ -19,7 +19,6 @@
 ## Packaging
 
 - We aren't releasing an AIX package for this release.
-- We no longer support packages on macOS 12.x.
 - We added a software bill of materials (SBOM) to all builds. [#15317](https://github.com/chef/chef/pull/15317) [#15319](https://github.com/chef/chef/pull/15319)
 - We removed old .NET version 5 DLL files from the build. We now use .NET 8 and these files now come directly from the chef-powershell gem. [#15190](https://github.com/chef/chef/pull/15190)
 - We added Black Duck workflows to scan for security vulnerabilities. [#15093](https://github.com/chef/chef/pull/15093)

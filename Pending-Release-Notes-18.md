@@ -1,7 +1,7 @@
 ## Improvements
 
 - Chef Infra Client now has optimized property access with reduced instance variable name lookups for better performance. Thanks [@dafyddcrosby](https://github.com/dafyddcrosby)! [#15329](https://github.com/chef/chef/pull/15329)
-- We've enhanced recipe loading capabilities by adding support for include_recipes key in recipe hash processing. Thanks [@dafyddcrosby](https://github.com/dafyddcrosby)! [#15315](https://github.com/chef/chef/pull/15315)
+- We've enhanced recipe loading capabilities by adding support for the include_recipes key in recipe hash processing. Thanks [@dafyddcrosby](https://github.com/dafyddcrosby)! [#15315](https://github.com/chef/chef/pull/15315)
 
 ## Resource Updates
 

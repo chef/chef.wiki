@@ -5,6 +5,11 @@
 * added nil check for current_record in resource skipped [#14582](https://github.com/chef/chef/pull/14582)
 * Add cgroup attribute to execute module [#14848](https://github.com/chef/chef/pull/14848)
 * feat: Support Signed-By option for apt repository [#14131](https://github.com/chef/chef/pull/14131)
+* Added deb installer for chef infra-client [#14775](https://github.com/chef/chef/pull/14775)
+* Update mixlib-shellout to fully support Target Mode [#14807](https://github.com/chef/chef/pull/14807)
+* Fixes for yum packages and various other failing resources for Target Mode [#14786](https://github.com/chef/chef/pull/14786)
+* performance improvement [RemoteFileVendor#get_filename] only do one files_for [#14705](https://github.com/chef/chef/pull/14705)
+* Generic Target Mode [#14397](https://github.com/chef/chef/pull/14397)
 
 ## Bug fixes
 * [Target Mode] Correcting missing guids [#15467](https://github.com/chef/chef/pull/15467)
@@ -20,10 +25,17 @@
 * Fix dearmoring idempotency [[#15044](https://github.com/chef/chef/pull/15044)](https://github.com/chef/chef/pull/15044)
 * Bug fix for apt_repository when creating a new keyring [#15008](https://github.com/chef/chef/pull/15008)
 * fix: ensure apt_repository keys are always dearmored [#14944](https://github.com/chef/chef/pull/14944)
-*Knife supermarket share error when cookbook exists [#14876](https://github.com/chef/chef/pull/14876)
+* Knife supermarket share error when cookbook exists [#14876](https://github.com/chef/chef/pull/14876)
+* prevent reporting of enormous registry key values. Allow the suppression of other values in a key for the &quot;before&quot; report [#14767](https://github.com/chef/chef/pull/14767)
+* dnf: ignore sack excludes in &#39;whatinstalled&#39; [#14821](https://github.com/chef/chef/pull/14821)
+* ohai resource: ensure fix_automatic_attributes is called [#14761](https://github.com/chef/chef/pull/14761) 
+* fix: file lock on archive_file. Release file handles after extraction [#14770](https://github.com/chef/chef/pull/14770)
+* Fix for error when &#39;chef-vault&#39; attr undefined [#14811](https://github.com/chef/chef/pull/14811)
+* Fix `knife user create` with provided `--user-key` [#14682](https://github.com/chef/chef/pull/14682)
 
 ## Compliance Phase
 * Fix handling of frozen_string_literals [#15363](https://github.com/chef/chef/pull/15363)
+* fix compliance phase reporting when quiet mode is set to true [#14779](https://github.com/chef/chef/pull/14779)
 
 ## Other Things
 * Only run docker TKE and -fips builds if a non-forked repo [#15487](https://github.com/chef/chef/pull/15487)
@@ -40,6 +52,7 @@
 * adds environment properties to apt_package, dnf_package and yum_package [[#14868](https://github.com/chef/chef/pull/14868)](https://github.com/chef/chef/pull/14868)
 * Use in-place mutations [#15061](https://github.com/chef/chef/pull/15061)
 * [ChefRepositoryFileSystemCookbookEntry#can_have_child] Save an allocation [#15060](https://github.com/chef/chef/pull/15060)
+* performance improvement - [RemoteFileVendor#get_filename] Do O(1) search for filename [#14829](https://github.com/chef/chef/pull/14829)
 
 ## Packages
 * Catch accidental changes to the chef gems in Gemfile.lock [#15446](https://github.com/chef/chef/pull/15446). Occasionally chef gem specs in the Gemfile.lock get modified to be out of sync with the current version. This will flag PRs that have that problem. Can be appeased by manual-update in the PR description.
@@ -59,5 +72,8 @@
 * Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
 * Add support for secrets in credentials file [#15064](https://github.com/chef/chef/pull/15064)
 * Chef::Util::Powershell::PSCredential leaks plaintext on .inspect [#14887](https://github.com/chef/chef/pull/14887)
+* updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
+* port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
+* CVE update [#14596](https://github.com/chef/chef/pull/14596)
 
 

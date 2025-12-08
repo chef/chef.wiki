@@ -8,7 +8,7 @@
 
 ## Packages
 
-## Other Things
+## Dependency Updates
 
 ## Security
 

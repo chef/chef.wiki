@@ -2,7 +2,7 @@
 
 ## Bug fixes
 
-## Dependency updates
+## Resource updates
 
 ## Packages
 

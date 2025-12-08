@@ -1,25 +1,25 @@
 ## Improvements
 
 ## Bug fixes
-* [Target Mode] Correcting missing guids [[#15467](https://github.com/chef/chef/pull/15467)](https://github.com/chef/chef/pull/15467)
+* [Target Mode] Correcting missing guids [[#15467](https://github.com/chef/chef/pull/15467)]
 
 ## Compliance Phase
 
 ## Other Things
-* Only run docker TKE and -fips builds if a non-forked repo [[#15487](https://github.com/chef/chef/pull/15487)](https://github.com/chef/chef/pull/15487)
+* Only run docker TKE and -fips builds if a non-forked repo [[#15487](https://github.com/chef/chef/pull/15487)]
 
 ## Resource updates
-* CHEF-20594: Add comprehensive documentation for REST resource [#15461](https://github.com/chef/chef/pull/15461) 
+* CHEF-20594: Add comprehensive documentation for REST resource [#15461]
 
 ## Packages
-* Catch accidental changes to the chef gems in Gemfile.lock [[#15446](https://github.com/chef/chef/pull/15446)](https://github.com/chef/chef/pull/15446). Occasionally chef gem specs in the Gemfile.lock get modified to be out of sync with the current version. This will flag PRs that have that problem. Can be appeased by manual-update in the PR description.
-* Updating the OpenSSL gem to 3.3.2 [[#15448](https://github.com/chef/chef/pull/15448)](https://github.com/chef/chef/pull/15448)
+* Catch accidental changes to the chef gems in Gemfile.lock [[#15446](https://github.com/chef/chef/pull/15446)]. Occasionally chef gem specs in the Gemfile.lock get modified to be out of sync with the current version. This will flag PRs that have that problem. Can be appeased by manual-update in the PR description.
+* Updating the OpenSSL gem to 3.3.2 [[#15448](https://github.com/chef/chef/pull/15448)]
 
 ## Dependency Updates
-* Rebased and squashed Ruby 3.4 Upgrade (from 15148) with unrelated/separable changes extracted to main [[#15379](https://github.com/chef/chef/pull/15379)](https://github.com/chef/chef/pull/15379)
+* Rebased and squashed Ruby 3.4 Upgrade (from 15148) with unrelated/separable changes extracted to main [[#15379](https://github.com/chef/chef/pull/15379)]
 
 ## Security
 * CHEF-3854: Replace YAML.load_stream with regex for security [#15477](https://github.com/chef/chef/pull/15477)
-* bundle update --conservative rack to 3.2.4 [[#15441](https://github.com/chef/chef/pull/15441)](https://github.com/chef/chef/pull/15441)
+* bundle update --conservative rack to 3.2.4 [[#15441](https://github.com/chef/chef/pull/15441)]
 
 

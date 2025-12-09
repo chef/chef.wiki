@@ -14,7 +14,6 @@
 * Strip spaces from apt_repository repo_name. [#14470](https://github.com/chef/chef/pull/14470)
 * Support JSON recipes [#15094](https://github.com/chef/chef/pull/15094)
 * Support multiple target nodes in Target Node [#15467](https://github.com/chef/chef/pull/15467)
-* Upgrade to ruby 3.4.2
 * Added Vault support for Target Mode. [#15064](https://github.com/chef/chef/pull/15064)
 * Updated Ruby support to Ruby 3.4.2 [#15379](https://github.com/chef/chef/pull/15379)
 

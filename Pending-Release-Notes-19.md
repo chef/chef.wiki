@@ -1,10 +1,10 @@
 ## Improvements
-* Add sudo capabilities to Target Mode; Cleanups [#15015](https://github.com/chef/chef/pull/15015) 
+* Add sudo capabilities to Target Mode [#15015](https://github.com/chef/chef/pull/15015) 
 * Support arbitrary channel names in snap_package [#14950](https://github.com/chef/chef/pull/14950) 
-* Add oci? helper [#14902](https://github.com/chef/chef/pull/14902)
-* added nil check for current_record in resource skipped [#14582](https://github.com/chef/chef/pull/14582)
+* Add oci? (Oracle Cloud) helper [#14902](https://github.com/chef/chef/pull/14902)
+* Added nil check for current_record in resource skipped [#14582](https://github.com/chef/chef/pull/14582)
 * Add cgroup attribute to execute module [#14848](https://github.com/chef/chef/pull/14848)
-* feat: Support Signed-By option for apt repository [#14131](https://github.com/chef/chef/pull/14131)
+* Support Signed-By option for apt repository [#14131](https://github.com/chef/chef/pull/14131)
 * Added deb installer for chef infra-client [#14775](https://github.com/chef/chef/pull/14775)
 * Update mixlib-shellout to fully support Target Mode [#14807](https://github.com/chef/chef/pull/14807)
 * Fixes for yum packages and various other failing resources for Target Mode [#14786](https://github.com/chef/chef/pull/14786)
@@ -12,12 +12,13 @@
 * Generic Target Mode [#14397](https://github.com/chef/chef/pull/14397)
 * Enhance resource inspector to understand LWRP files containing multiple resources [#14546](https://github.com/chef/chef/pull/14546)
 * Strip spaces from apt_repository repo_name. [#14470](https://github.com/chef/chef/pull/14470)
+* Support JSON recipes [#15094](https://github.com/chef/chef/pull/15094)
+* Support multiple target nodes in Target Node [#15467](https://github.com/chef/chef/pull/15467)
 
 ## Bug fixes
-* [Target Mode] Correcting missing guids [#15467](https://github.com/chef/chef/pull/15467)
 * Fix JSON::GeneratorError if a large binary file fed to ResourceReporter [#15332](https://github.com/chef/chef/pull/15332)
 * Only call instance_variable_name once [#15328](https://github.com/chef/chef/pull/15328)]
-* ohai.config is an empty hash the first time a reload is called [#15295](https://github.com/chef/chef/pull/15295)
+* Ohai.config is an empty hash the first time a reload is called [#15295](https://github.com/chef/chef/pull/15295)
 * Ohai custom plug-ins Chef-11588 [#15090](https://github.com/chef/chef/pull/15090)
 * fix: apt_repository gpg key import for newer APT versions [#15220](https://github.com/chef/chef/pull/15220)
 * fix: multiple apt_repos with same key url should be signed-by [#15218](https://github.com/chef/chef/pull/15218)

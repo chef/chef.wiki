@@ -16,6 +16,7 @@
 * Support multiple target nodes in Target Node [#15467](https://github.com/chef/chef/pull/15467)
 * Added Vault support for Target Mode. [#15064](https://github.com/chef/chef/pull/15064)
 * Updated Ruby support to Ruby 3.4.2 [#15379](https://github.com/chef/chef/pull/15379)
+* Updating the OpenSSL gem to 3.3.2 [#15448](https://github.com/chef/chef/pull/15448)
 
 ## Bug fixes
 * Fix JSON::GeneratorError if a large binary file fed to ResourceReporter [#15332](https://github.com/chef/chef/pull/15332)
@@ -28,11 +29,11 @@
 * fix(apt_repository): Don&#39;t set signed-by if there is no key to use [#15207](https://github.com/chef/chef/pull/15207)
 * Fix ffi-libarchive load error from habitat package on windows [#15149](https://github.com/chef/chef/pull/15149)
 * Fix dearmoring idempotency [[#15044](https://github.com/chef/chef/pull/15044)](https://github.com/chef/chef/pull/15044)
-* Bug fix for apt_repository when creating a new keyring [#15008](https://github.com/chef/chef/pull/15008)
+* Bug fix for apt_repository falsely returning true when creating a new keyring [#15008](https://github.com/chef/chef/pull/15008)
 * fix: ensure apt_repository keys are always dearmored [#14944](https://github.com/chef/chef/pull/14944)
 * Knife supermarket share error when cookbook exists [#14876](https://github.com/chef/chef/pull/14876)
 * prevent reporting of enormous registry key values. Allow the suppression of other values in a key for the &quot;before&quot; report [#14767](https://github.com/chef/chef/pull/14767)
-* dnf: ignore sack excludes in &#39;whatinstalled&#39; [#14821](https://github.com/chef/chef/pull/14821)
+* fix: Whatsinstalled returning erroneous package names [#14821](https://github.com/chef/chef/pull/14821)
 * ohai resource: ensure fix_automatic_attributes is called [#14761](https://github.com/chef/chef/pull/14761) 
 * fix: file lock on archive_file. Release file handles after extraction [#14770](https://github.com/chef/chef/pull/14770)
 * Fix for error when &#39;chef-vault&#39; attr undefined [#14811](https://github.com/chef/chef/pull/14811)
@@ -50,37 +51,34 @@
 
 ## Resource updates
 * CHEF-20594: Add comprehensive documentation for REST resource [#15461](https://github.com/chef/chef/pull/15461)
-* remove uuidtools from lockfile [#15351](https://github.com/chef/chef/pull/15351)
+* remove uuidtools [#15351](https://github.com/chef/chef/pull/15351)
 * Delete osx_profile resource. [#15184](https://github.com/chef/chef/pull/15184)
 * json/yml recipes - [recipe#from_hash] Add include_recipes key [#15299](https://github.com/chef/chef/pull/15299)
 * Dedupe membership when modifying group. [#14987](https://github.com/chef/chef/pull/14987)
-* performance improvement - [ChefRepositoryFileSystemCookbookEntry] Add `any_children?` method [#15244](https://github.com/chef/chef/pull/15244)
-* [CHEF-21785] Updated the knife ec backup to preserve the frozen cookbook status [#15204](https://github.com/chef/chef/pull/15204)
-* adds environment properties to apt_package, dnf_package and yum_package [[#14868](https://github.com/chef/chef/pull/14868)](https://github.com/chef/chef/pull/14868)
-* Use in-place mutations [#15061](https://github.com/chef/chef/pull/15061)
-* [ChefRepositoryFileSystemCookbookEntry#can_have_child] Save an allocation [#15060](https://github.com/chef/chef/pull/15060)
-* performance improvement - [RemoteFileVendor#get_filename] Do O(1) search for filename [#14829](https://github.com/chef/chef/pull/14829)
+* performance improvement - Add `any_children?` method when looking up cookbook dependencies [#15244](https://github.com/chef/chef/pull/15244)
+* Updated the knife ec backup to preserve the frozen cookbook status [#15204](https://github.com/chef/chef/pull/15204)
+* adds environment properties to apt_package, dnf_package and yum_package [#14868](https://github.com/chef/chef/pull/14868)
+* performance improvement - searching for manifest records [#14829](https://github.com/chef/chef/pull/14829)
 
 ## Packages
 * Catch accidental changes to the chef gems in Gemfile.lock [#15446](https://github.com/chef/chef/pull/15446). Occasionally chef gem specs in the Gemfile.lock get modified to be out of sync with the current version. This will flag PRs that have that problem. Can be appeased by manual-update in the PR description.
-* Updating the OpenSSL gem to 3.3.2 [#15448](https://github.com/chef/chef/pull/15448)
 * Test recipes using test-kitchen-enterprise on docker containers [#15401](https://github.com/chef/chef/pull/15401)
 * No longer supporting Intel-based Macs. Remove macos-15-intel due to corefoundation gem issue [#15352](https://github.com/chef/chef/pull/15352)
 * Move build_query outside of with_helper block [#15059](https://github.com/chef/chef/pull/15059)
-* removing kernel 2 support [#14595](https://github.com/chef/chef/pull/14595)
+* Removing kernel 2 support [#14595](https://github.com/chef/chef/pull/14595)
 * Reducing the list of esoteric platforms [#14586](https://github.com/chef/chef/pull/14586)
 
 ## Dependency Updates
-* update chef-powershell gem to 18.6.6 [#15426](https://github.com/chef/chef/pull/15426)
+* Update chef-powershell gem to 18.6.6 [#15426](https://github.com/chef/chef/pull/15426)
 * Updating chef-zero, and rest-client [#15419](https://github.com/chef/chef/pull/15419)
 
 ## Security
-* CHEF-3854: Replace YAML.load_stream with regex for security [#15477](https://github.com/chef/chef/pull/15477)
-* bundle update --conservative rack to 3.2.4 [#15441](https://github.com/chef/chef/pull/15441)
-* Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
+* Replace YAML.load_stream with regex for security [#15477](https://github.com/chef/chef/pull/15477)
+* CVE-2025-61770 - Bundle update --conservative rack to 3.2.4 [#15441](https://github.com/chef/chef/pull/15441)
+* CVE-2025-61594 - Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
 * Chef::Util::Powershell::PSCredential leaks plaintext on .inspect [#14887](https://github.com/chef/chef/pull/14887)
-* updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
-* port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
-* CVE update [#14596](https://github.com/chef/chef/pull/14596)
+* CVE-2024-47220 - Updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
+* CVE-2024-27281 - Port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
+* CVE-2020-8130 - Update for Rake [#14596](https://github.com/chef/chef/pull/14596)
 
 

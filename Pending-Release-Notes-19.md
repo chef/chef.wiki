@@ -10,6 +10,8 @@
 * Fixes for yum packages and various other failing resources for Target Mode [#14786](https://github.com/chef/chef/pull/14786)
 * performance improvement [RemoteFileVendor#get_filename] only do one files_for [#14705](https://github.com/chef/chef/pull/14705)
 * Generic Target Mode [#14397](https://github.com/chef/chef/pull/14397)
+* Enhance resource inspector to understand LWRP files containing multiple resources [#14546](https://github.com/chef/chef/pull/14546)
+* Strip spaces from apt_repository repo_name. [#14470](https://github.com/chef/chef/pull/14470)
 
 ## Bug fixes
 * [Target Mode] Correcting missing guids [#15467](https://github.com/chef/chef/pull/15467)
@@ -32,6 +34,8 @@
 * fix: file lock on archive_file. Release file handles after extraction [#14770](https://github.com/chef/chef/pull/14770)
 * Fix for error when &#39;chef-vault&#39; attr undefined [#14811](https://github.com/chef/chef/pull/14811)
 * Fix `knife user create` with provided `--user-key` [#14682](https://github.com/chef/chef/pull/14682)
+* Clear user privileges before deleting user in Windows (#14575) [#14581](https://github.com/chef/chef/pull/14581)]
+* ARM Fix issues with multiple homebrew binaries [#14544](https://github.com/chef/chef/pull/14544)
 
 ## Compliance Phase
 * Fix handling of frozen_string_literals [#15363](https://github.com/chef/chef/pull/15363)
@@ -60,6 +64,8 @@
 * Test recipes using test-kitchen-enterprise on docker containers [#15401](https://github.com/chef/chef/pull/15401)
 * No longer supporting Intel-based Macs. Remove macos-15-intel due to corefoundation gem issue [#15352](https://github.com/chef/chef/pull/15352)
 * Move build_query outside of with_helper block [#15059](https://github.com/chef/chef/pull/15059)
+* removing kernel 2 support [#14595](https://github.com/chef/chef/pull/14595)
+* Reducing the list of esoteric platforms [#14586](https://github.com/chef/chef/pull/14586)
 
 ## Dependency Updates
 * Rebased and squashed Ruby 3.4 Upgrade (from 15148) with unrelated/separable changes extracted to main [#15379](https://github.com/chef/chef/pull/15379)

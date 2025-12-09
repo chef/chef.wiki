@@ -15,7 +15,8 @@
 * Support JSON recipes [#15094](https://github.com/chef/chef/pull/15094)
 * Support multiple target nodes in Target Node [#15467](https://github.com/chef/chef/pull/15467)
 * Upgrade to ruby 3.4.2
-* Added Vault support for Target Mode
+* Added Vault support for Target Mode. [#15064](https://github.com/chef/chef/pull/15064)
+* Updated Ruby support to Ruby 3.4.2 [#15379](https://github.com/chef/chef/pull/15379)
 
 ## Bug fixes
 * Fix JSON::GeneratorError if a large binary file fed to ResourceReporter [#15332](https://github.com/chef/chef/pull/15332)
@@ -71,7 +72,6 @@
 * Reducing the list of esoteric platforms [#14586](https://github.com/chef/chef/pull/14586)
 
 ## Dependency Updates
-* Rebased and squashed Ruby 3.4 Upgrade (from 15148) with unrelated/separable changes extracted to main [#15379](https://github.com/chef/chef/pull/15379)
 * update chef-powershell gem to 18.6.6 [#15426](https://github.com/chef/chef/pull/15426)
 * Updating chef-zero, and rest-client [#15419](https://github.com/chef/chef/pull/15419)
 
@@ -79,7 +79,6 @@
 * CHEF-3854: Replace YAML.load_stream with regex for security [#15477](https://github.com/chef/chef/pull/15477)
 * bundle update --conservative rack to 3.2.4 [#15441](https://github.com/chef/chef/pull/15441)
 * Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
-* Add support for secrets in credentials file [#15064](https://github.com/chef/chef/pull/15064)
 * Chef::Util::Powershell::PSCredential leaks plaintext on .inspect [#14887](https://github.com/chef/chef/pull/14887)
 * updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
 * port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)

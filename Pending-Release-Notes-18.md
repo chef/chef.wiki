@@ -10,7 +10,7 @@
 
 ## Packaging
 * Ensure that changes to the Gemfile.lock are reported to the user [#15429](https://github.com/chef/chef/pull/15429)
-* Catch accidental changes to the chef gems in Gemfile.lock (#15446) [#15453](https://github.com/chef/chef/pull/15453)
+* Catch accidental changes to the chef gems in Gemfile.lock [#15453](https://github.com/chef/chef/pull/15453)
 * Deprecate MacOS 12 x86 and use MacOS 13 ARM as builders [#15415](https://github.com/chef/chef/pull/15415)
 * Remove direct dependency on activesupport [#15472](https://github.com/chef/chef/pull/15472) 
 

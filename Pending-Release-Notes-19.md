@@ -1,3 +1,10 @@
+## Key New Features
+* Now supporting Ruby 3.4.2
+* Updated support for Openssl - version 3.3.2
+* NEW - Adding "Target Mode" to let you run chef on nodes that don't have the client already loaded
+* Chef-19 is built entirely on Habitat, no more legacy build tools
+* Chef-19 Supports x86_64 builds for Linux and Windows only. Other OS and Processor support is coming soon.
+
 ## Improvements
 * Add sudo capabilities to Target Mode [#15015](https://github.com/chef/chef/pull/15015) 
 * Support arbitrary channel names in snap_package [#14950](https://github.com/chef/chef/pull/14950) 

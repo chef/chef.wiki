@@ -74,11 +74,11 @@
 
 ## Security
 * Replace YAML.load_stream with regex for security [#15477](https://github.com/chef/chef/pull/15477)
-* CVE-2025-61770 - Bundle update --conservative rack to 3.2.4 [#15441](https://github.com/chef/chef/pull/15441)
-* CVE-2025-61594 - Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
+* Bundle update --conservative rack to 3.2.4 [#15441](https://github.com/chef/chef/pull/15441)
+* Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
 * Chef::Util::Powershell::PSCredential leaks plaintext on .inspect [#14887](https://github.com/chef/chef/pull/14887)
-* CVE-2024-47220 - Updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
-* CVE-2024-27281 - Port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
-* CVE-2020-8130 - Update for Rake [#14596](https://github.com/chef/chef/pull/14596)
+* Updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
+* Port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
+* Update for Rake [#14596](https://github.com/chef/chef/pull/14596)
 
 

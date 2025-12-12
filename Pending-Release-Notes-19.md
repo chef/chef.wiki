@@ -1,9 +1,16 @@
-## Key New Features
+## Key Features
 * Now supporting Ruby 3.4.2
 * Updated support for Openssl - version 3.3.2
 * NEW - Adding "Target Mode" to let you run chef on nodes that don't have the client already loaded
-* Chef-19 is built entirely on Habitat, no more legacy build tools
+* Chef-19 is built entirely on Habitat, no more traditional omnibus builds.
 * Chef-19 Supports x86_64 builds for Linux and Windows only. Other OS and Processor support is coming soon.
+* Chef Infra Client 19 will be the long-term support (LTS) version
+* Test Kitchen Enterprise will be a foundational development tool for testing cookbooks and profiles across versions of Chef Infra Client. Chef InSpec will be fully supported by Chef in a modularized Chef Workstation toolkit.
+* Infra Client 19 and Test Kitchen Enterprise will utilize standard licensing for commercial, community, and trial customers.
+* Chef InSpec resource packs will be modularized to yield enhanced performance
+* The Chef Infra Client migration tool installs and upgrades from previous versions to Chef Infra 19, supporting side-by-side installations.
+* Omnibus builds aren’t provided for Infra Client and associated tools.
+* OS-native and Habitat-based packaging are provided.
 
 ## Improvements
 * Add sudo capabilities to Target Mode [#15015](https://github.com/chef/chef/pull/15015) 

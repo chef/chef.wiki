@@ -19,6 +19,7 @@
 - Removed vulnerable bundled versions of the uri gem to address CVE-2025-27221. ([#15475](https://github.com/chef/chef/pull/15475))
 - Improved how Chef Infra Client and Knife extract YAML documents. The new method is no longer vulnerable to malicious YAML files. ([#15466](https://github.com/chef/chef/pull/15466))
 - Improved software bill of materials (SBOM) generation and security scanning in the CI pipeline to improve traceability, auditability, and transparency in dependency management. ([#15502](https://github.com/chef/chef/pull/15502))
+- Updated OpenSSL library to 3.2.6 to address [CVE-2025-9230](https://nvd.nist.gov/vuln/detail/CVE-2025-9230)
 
 ## Dependency updates
 

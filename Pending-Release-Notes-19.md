@@ -13,6 +13,7 @@
 * OS-native and Habitat-based packaging are provided.
 
 ## Improvements
+* Added support for Ruby 3.4.8 [#15542](https://github.com/chef/chef/pull/15542)
 * Add sudo capabilities to Target Mode [#15015](https://github.com/chef/chef/pull/15015) 
 * Support arbitrary channel names in snap_package [#14950](https://github.com/chef/chef/pull/14950) 
 * Add oci? (Oracle Cloud) helper [#14902](https://github.com/chef/chef/pull/14902)
@@ -52,10 +53,11 @@
 * fix: file lock on archive_file. Release file handles after extraction [#14770](https://github.com/chef/chef/pull/14770)
 * Fix for error when &#39;chef-vault&#39; attr undefined [#14811](https://github.com/chef/chef/pull/14811)
 * Fix `knife user create` with provided `--user-key` [#14682](https://github.com/chef/chef/pull/14682)
-* Clear user privileges before deleting user in Windows (#14575) [#14581](https://github.com/chef/chef/pull/14581)]
+* Clear user privileges before deleting user in Windows (#14575) [#14581](https://github.com/chef/chef/pull/14581)
 * ARM Fix issues with multiple homebrew binaries [#14544](https://github.com/chef/chef/pull/14544)
 
 ## Compliance Phase
+* Updated support for openssl and use Test-Kitchen locally for testing until Test-Kitchen Enterprise is ready [#15571] (https://github.com/chef/chef/pull/14581)
 * Fix handling of frozen_string_literals [#15363](https://github.com/chef/chef/pull/15363)
 * fix compliance phase reporting when quiet mode is set to true [#14779](https://github.com/chef/chef/pull/14779)
 

@@ -57,7 +57,7 @@
 * ARM Fix issues with multiple homebrew binaries [#14544](https://github.com/chef/chef/pull/14544)
 
 ## Compliance Phase
-* Updated support for openssl and use Test-Kitchen locally for testing until Test-Kitchen Enterprise is ready [#15571](https://github.com/chef/chef/pull/14581)
+* Updated support for openssl and use Test-Kitchen locally for testing until Test-Kitchen Enterprise is ready [#15571](https://github.com/chef/chef/pull/15571), and [#15468](https://github.com/chef/chef/pull/15468)
 * Fix handling of frozen_string_literals [#15363](https://github.com/chef/chef/pull/15363)
 * fix compliance phase reporting when quiet mode is set to true [#14779](https://github.com/chef/chef/pull/14779)
 

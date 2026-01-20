@@ -1,5 +1,5 @@
 ## Key Features
-* Now supporting Ruby 3.4.2
+* Now supporting Ruby 3.4.8
 * Updated support for Openssl - version 3.3.2
 * NEW - Adding "Target Mode" to let you run chef on nodes that don't have the client already installed, can work against that only have ssh access
 * Chef-19 is built entirely on Habitat, no more traditional omnibus builds.

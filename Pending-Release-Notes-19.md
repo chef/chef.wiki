@@ -87,6 +87,7 @@
 * Updating chef-zero, and rest-client [#15419](https://github.com/chef/chef/pull/15419)
 
 ## Security
+* This initial release of Chef-19 DOES NOT include FIPS support. We expect to have that ready in the immediate near future, however.
 * Replace YAML.load_stream with regex for security [#15477](https://github.com/chef/chef/pull/15477)
 * Bundle update --conservative rack to 3.2.4 [#15441](https://github.com/chef/chef/pull/15441)
 * Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 

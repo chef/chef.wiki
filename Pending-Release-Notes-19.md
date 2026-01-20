@@ -58,7 +58,7 @@
 
 ## Compliance Phase
 * Updated support for openssl and use Test-Kitchen locally for testing until Test-Kitchen Enterprise is ready [#15571](https://github.com/chef/chef/pull/15571), and [#15468](https://github.com/chef/chef/pull/15468)
-* Fix handling of frozen_string_literals [#15363](https://github.com/chef/chef/pull/15363)
+* Fix handling of frozen_string_literals [#15363](https://github.com/chef/chef/pull/15363), and [#15580](https://github.com/chef/chef/pull/15580)
 * fix compliance phase reporting when quiet mode is set to true [#14779](https://github.com/chef/chef/pull/14779)
 
 ## Other Things

@@ -65,7 +65,7 @@
 * Correcting Frozen Hash errors [#15539](https://github.com/chef/chef/pull/15539)
 * Raise FileTypeMismatch when directory :create encounters a file [#15559](https://github.com/chef/chef/pull/15559)
 * Escape interpolation in git resource doc examples [#15521](https://github.com/chef/chef/pull/15521)
-* fix: ensure load_all_files ignores broken links in the cookbook dir CHEF-1958 [#15006](https://github.com/chef/chef/pull/15006)
+* fix: ensure load_all_files ignores broken links in the cookbook dir [#15006](https://github.com/chef/chef/pull/15006)
 
 ## Compliance Phase
 * Updated support for openssl and use Test-Kitchen locally for testing until Test-Kitchen Enterprise is ready [#15571](https://github.com/chef/chef/pull/15571), and [#15468](https://github.com/chef/chef/pull/15468)
@@ -78,7 +78,7 @@
 * Enforce description content for PRs [#15456](https://github.com/chef/chef/pull/15456)
 
 ## Resource updates
-* CHEF-20594: Add comprehensive documentation for REST resource [#15461](https://github.com/chef/chef/pull/15461)
+* Add comprehensive documentation for REST resource [#15461](https://github.com/chef/chef/pull/15461)
 * remove uuidtools [#15351](https://github.com/chef/chef/pull/15351)
 * Delete osx_profile resource. [#15184](https://github.com/chef/chef/pull/15184)
 * json/yml recipes - [recipe#from_hash] Add include_recipes key [#15299](https://github.com/chef/chef/pull/15299)

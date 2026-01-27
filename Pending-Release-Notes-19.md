@@ -105,5 +105,4 @@
 * Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
 * Chef::Util::Powershell::PSCredential leaks plaintext on .inspect [#14887](https://github.com/chef/chef/pull/14887) (Thanks, [@jaymzjulian](https://github.com/jaymzjulian)!)
 * Updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
-* Port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
-* Update Rake version [#14596](https://github.com/chef/chef/pull/14596)
+* Update Rake version for CVE [#14596](https://github.com/chef/chef/pull/14596)

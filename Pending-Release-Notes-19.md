@@ -35,7 +35,7 @@
 * [File#load_current_resource] assign #path call to variable [#15484](https://github.com/chef/chef/pull/15484) (Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)!)
 * Added -a or --all-users to show all user details in user list command [#15493](https://github.com/chef/chef/pull/15493)
 * add property to specify strings used to determine registration status in rhsm_register [#15513](https://github.com/chef/chef/pull/15513) (Thanks, [@dschlenk](https://github.com/dschlenk)!)
-* remove activesupport from chef main [#15492](https://github.com/chef/chef/pull/15492)
+* remove activesupport [#15492](https://github.com/chef/chef/pull/15492)
 * cleaning up lint_roller after cookstyle installs [#15509](https://github.com/chef/chef/pull/15509)
 
 ## Bug fixes

@@ -87,8 +87,6 @@
 * performance improvement - searching for manifest records [#14829](https://github.com/chef/chef/pull/14829)
 
 ## Packages
-* Catch accidental changes to the chef gems in Gemfile.lock [#15446](https://github.com/chef/chef/pull/15446). Occasionally chef gem specs in the Gemfile.lock get modified to be out of sync with the current version. This will flag PRs that have that problem. Can be appeased by manual-update in the PR description.
-* Test recipes using test-kitchen-enterprise on docker containers [#15401](https://github.com/chef/chef/pull/15401)
 * No longer supporting Intel-based Macs. Remove macos-15-intel due to corefoundation gem issue [#15352](https://github.com/chef/chef/pull/15352)
 * Move build_query outside of with_helper block [#15059](https://github.com/chef/chef/pull/15059) (Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)!)
 * Removing kernel 2 support [#14595](https://github.com/chef/chef/pull/14595)
@@ -102,7 +100,7 @@
 
 ## Security
 * This initial release of Chef-19 DOES NOT include FIPS support. We expect to have that ready in the immediate near future, however.
-* Replace YAML.load_stream with regex for security [#15477](https://github.com/chef/chef/pull/15477) (Thanks, [@nikhil2611](https://github.com/nikhil2611)!)
+* Replace `YAML.load_stream` with regex for security [#15477](https://github.com/chef/chef/pull/15477)
 * Bundle update --conservative rack to 3.2.4 [#15441](https://github.com/chef/chef/pull/15441)
 * Updating uri to get past a CVE [#15138](https://github.com/chef/chef/pull/15138) 
 * Chef::Util::Powershell::PSCredential leaks plaintext on .inspect [#14887](https://github.com/chef/chef/pull/14887) (Thanks, [@jaymzjulian](https://github.com/jaymzjulian)!)

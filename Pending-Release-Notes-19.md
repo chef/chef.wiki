@@ -32,6 +32,13 @@
 * Added Vault support for Target Mode. [#15064](https://github.com/chef/chef/pull/15064)
 * Updated Ruby support to Ruby 3.4.2 [#15379](https://github.com/chef/chef/pull/15379)
 * Updating the OpenSSL gem to 3.3.2 [#15448](https://github.com/chef/chef/pull/15448)
+* Clean up prompt_n deprecation warnings on newer ruby [#15574](https://github.com/chef/chef/pull/15574)
+* [FileAccessControl] Reduce Securable object usage [#15457](https://github.com/chef/chef/pull/15457)
+* [File#load_current_resource] assign #path call to variable [#15484](https://github.com/chef/chef/pull/15484)
+* Added -a or --all-users to show all user details in user list command [#15493](https://github.com/chef/chef/pull/15493)
+* add property to specify strings used to determine registration status in rhsm_register [#15513](https://github.com/chef/chef/pull/15513)
+* remove activesupport from chef main [#15492](https://github.com/chef/chef/pull/15492)
+* cleaning up lint_roller after cookstyle installs [#15509](https://github.com/chef/chef/pull/15509)
 
 ## Bug fixes
 * Fix JSON::GeneratorError if a large binary file fed to ResourceReporter [#15332](https://github.com/chef/chef/pull/15332)
@@ -55,11 +62,16 @@
 * Fix `knife user create` with provided `--user-key` [#14682](https://github.com/chef/chef/pull/14682)
 * Clear user privileges before deleting user in Windows (#14575) [#14581](https://github.com/chef/chef/pull/14581)
 * ARM Fix issues with multiple homebrew binaries [#14544](https://github.com/chef/chef/pull/14544)
+* Correcting Frozen Hash errors [#15539](https://github.com/chef/chef/pull/15539)
+* Raise FileTypeMismatch when directory :create encounters a file [#15559](https://github.com/chef/chef/pull/15559)
+* Escape interpolation in git resource doc examples [#15521](https://github.com/chef/chef/pull/15521)
+* fix: ensure load_all_files ignores broken links in the cookbook dir CHEF-1958 [#15006](https://github.com/chef/chef/pull/15006)
 
 ## Compliance Phase
 * Updated support for openssl and use Test-Kitchen locally for testing until Test-Kitchen Enterprise is ready [#15571](https://github.com/chef/chef/pull/15571), and [#15468](https://github.com/chef/chef/pull/15468)
 * Fix handling of frozen_string_literals [#15363](https://github.com/chef/chef/pull/15363), and [#15580](https://github.com/chef/chef/pull/15580)
 * fix compliance phase reporting when quiet mode is set to true [#14779](https://github.com/chef/chef/pull/14779)
+* Updating cert pathing for hab [#15504](https://github.com/chef/chef/pull/15504)
 
 ## Other Things
 * Only run docker TKE and -fips builds if a non-forked repo [#15487](https://github.com/chef/chef/pull/15487)
@@ -83,6 +95,8 @@
 * Move build_query outside of with_helper block [#15059](https://github.com/chef/chef/pull/15059)
 * Removing kernel 2 support [#14595](https://github.com/chef/chef/pull/14595)
 * Reducing the list of esoteric platforms [#14586](https://github.com/chef/chef/pull/14586)
+* don't ship specs [#15231](https://github.com/chef/chef/pull/15231)
+* forward port of old chef-powershell dll removal change from #15190 [#15215](https://github.com/chef/chef/pull/15215)
 
 ## Dependency Updates
 * Update chef-powershell gem to 18.6.6 [#15426](https://github.com/chef/chef/pull/15426)
@@ -97,5 +111,3 @@
 * Updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
 * Port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
 * Update for Rake [#14596](https://github.com/chef/chef/pull/14596)
-
-

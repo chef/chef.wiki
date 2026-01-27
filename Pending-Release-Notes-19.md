@@ -91,8 +91,8 @@
 * Move build_query outside of with_helper block [#15059](https://github.com/chef/chef/pull/15059) (Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)!)
 * Removing kernel 2 support [#14595](https://github.com/chef/chef/pull/14595)
 * Reducing the list of esoteric platforms [#14586](https://github.com/chef/chef/pull/14586)
-* don't ship specs [#15231](https://github.com/chef/chef/pull/15231)
-* forward port of old chef-powershell dll removal change from #15190 [#15215](https://github.com/chef/chef/pull/15215)
+* Don't ship specs in the gem [#15231](https://github.com/chef/chef/pull/15231)
+* chef-powershell dll removal change [#15215](https://github.com/chef/chef/pull/15215)
 
 ## Dependency Updates
 * Update chef-powershell gem to 18.6.6 [#15426](https://github.com/chef/chef/pull/15426)
@@ -106,4 +106,4 @@
 * Chef::Util::Powershell::PSCredential leaks plaintext on .inspect [#14887](https://github.com/chef/chef/pull/14887) (Thanks, [@jaymzjulian](https://github.com/jaymzjulian)!)
 * Updating webrick to overcome a CVE [#14698](https://github.com/chef/chef/pull/14698) 
 * Port rdoc vulnerability update from chef 18 [#14648](https://github.com/chef/chef/pull/14648)
-* Update for Rake [#14596](https://github.com/chef/chef/pull/14596)
+* Update Rake version [#14596](https://github.com/chef/chef/pull/14596)

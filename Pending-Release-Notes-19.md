@@ -50,7 +50,7 @@
 * fix(apt_repository): Use import instead of dearmor to import key from url [#15209](https://github.com/chef/chef/pull/15209)
 * fix(apt_repository): Don&#39;t set signed-by if there is no key to use [#15207](https://github.com/chef/chef/pull/15207)
 * Fix ffi-libarchive load error from habitat package on windows [#15149](https://github.com/chef/chef/pull/15149)
-* Fix dearmoring idempotency [[#15044](https://github.com/chef/chef/pull/15044)](https://github.com/chef/chef/pull/15044)
+* Fix dearmoring idempotency [#15044](https://github.com/chef/chef/pull/15044)
 * Bug fix for apt_repository falsely returning true when creating a new keyring [#15008](https://github.com/chef/chef/pull/15008)
 * fix: ensure apt_repository keys are always dearmored [#14944](https://github.com/chef/chef/pull/14944)
 * Knife supermarket share error when cookbook exists [#14876](https://github.com/chef/chef/pull/14876)

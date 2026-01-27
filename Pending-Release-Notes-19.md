@@ -78,7 +78,7 @@
 * json/yml recipes - [recipe#from_hash] Add include_recipes key [#15299](https://github.com/chef/chef/pull/15299) (Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)!)
 * Dedupe membership when modifying group. [#14987](https://github.com/chef/chef/pull/14987) (Thanks, [@williamtheaker](https://github.com/williamtheaker)!)
 * performance improvement - Add `any_children?` method when looking up cookbook dependencies [#15244](https://github.com/chef/chef/pull/15244) (Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)!)
-* Updated the knife ec backup to preserve the frozen cookbook status [#15204](https://github.com/chef/chef/pull/15204) (Thanks, [@ashiqueps](https://github.com/ashiqueps)!)
+* Updated the knife ec backup to preserve the frozen cookbook status [#15204](https://github.com/chef/chef/pull/15204)
 * adds environment properties to apt_package, dnf_package and yum_package [#14868](https://github.com/chef/chef/pull/14868) (Thanks, [@kristofvandam](https://github.com/kristofvandam)!)
 * performance improvement - searching for manifest records [#14829](https://github.com/chef/chef/pull/14829)
 

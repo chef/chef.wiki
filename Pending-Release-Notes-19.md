@@ -71,10 +71,6 @@
 * fix compliance phase reporting when quiet mode is set to true [#14779](https://github.com/chef/chef/pull/14779)
 * Updating cert pathing for hab [#15504](https://github.com/chef/chef/pull/15504)
 
-## Other Things
-* Only run docker TKE and -fips builds if a non-forked repo [#15487](https://github.com/chef/chef/pull/15487) (Thanks, [@stringsn88keys](https://github.com/stringsn88keys)!)
-* Enforce description content for PRs [#15456](https://github.com/chef/chef/pull/15456)
-
 ## Resource updates
 * Add comprehensive documentation for REST resource [#15461](https://github.com/chef/chef/pull/15461)
 * remove uuidtools [#15351](https://github.com/chef/chef/pull/15351)

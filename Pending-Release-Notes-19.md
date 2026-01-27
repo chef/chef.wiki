@@ -42,7 +42,7 @@
 * Fix JSON::GeneratorError if a large binary file fed to ResourceReporter [#15332](https://github.com/chef/chef/pull/15332)
 * Only call instance_variable_name once [#15328](https://github.com/chef/chef/pull/15328) (Thanks, [@dafyddcrosby](https://github.com/dafyddcrosby)!)]
 * Ohai.config is an empty hash the first time a reload is called [#15295](https://github.com/chef/chef/pull/15295) (Thanks, [@dschlenk](https://github.com/dschlenk)!)
-* Ohai custom plug-ins Chef-11588 [#15090](https://github.com/chef/chef/pull/15090)
+* fix:chef ohai resource has an issue where it does not load custom ohai plug-ins. [#15090](https://github.com/chef/chef/pull/15090)
 * fix: apt_repository gpg key import for newer APT versions [#15220](https://github.com/chef/chef/pull/15220) (Thanks, [@fretb](https://github.com/fretb)!)
 * fix: multiple apt_repos with same key url should be signed-by [#15218](https://github.com/chef/chef/pull/15218) (Thanks, [@fretb](https://github.com/fretb)!)
 * fix(apt_repository): Use import instead of dearmor to import key from url [#15209](https://github.com/chef/chef/pull/15209) (Thanks, [@tmccombs](https://github.com/tmccombs)!)

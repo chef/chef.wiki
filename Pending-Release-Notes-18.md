@@ -16,7 +16,7 @@
 * Update Omnibus to get latest license_scout [#15641](https://github.com/chef/chef/pull/15641)
 * Downgrade Docker to overcome build failures with newer version [#15639](https://github.com/chef/chef/pull/15639)
 * Bump train-core to 3.16.0 [#15572](https://github.com/chef/chef/pull/15572)
-
+* Fix rubygem version parsing [#15662](https://github.com/chef/chef/pull/15662)
 
 ## Security
 * Updating uri to 1.0.4 [#15645](https://github.com/chef/chef/pull/15645)
